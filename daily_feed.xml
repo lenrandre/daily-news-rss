@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dn="urn:daily-news-brief">
+  <channel>
+    <title>Daily News 简报</title>
+    <link>https://lenrandre.github.io/daily-news-rss/</link>
+    <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
+    <lastBuildDate>Wed, 02 Dec 2026 20:21:13 +0800</lastBuildDate>
+    <language>zh-cn</language>
+    <item>
+      <title>路透：美国司法部就芯片走私调查向英伟达发出传票</title>
+      <link>https://x.com/Reuters/status/2128075485720506448</link>
+      <guid isPermaLink="true">https://x.com/Reuters/status/2128075485720506448</guid>
+      <pubDate>Wed, 02 Dec 2026 10:35:08 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：路透援引消息人士称，美国司法部向英伟达发出传票，要求英伟达协助芯片走私相关调查。这条帖子没有写明传票涉及哪些案件、要求提供什么材料，也没有英伟达的回应。</p><p><strong>30 秒速读</strong></p><ul><li>路透称美国司法部向英伟达发出传票。</li><li>传票目的是协助芯片走私调查。</li><li>涉及案件范围和英伟达回应均未披露。</li></ul><p>路透在 X 上发帖称，美国司法部向英伟达发出传票，要求其协助芯片走私调查，并注明消息来自一名消息人士。</p><p>帖子只有这一句事实。传票数量、调查对象是否包括英伟达自身、以及是否已有执法结果，原文都没有写。</p><p>后续要看司法部或英伟达是否公开说明调查范围。在此之前，不宜把这条快讯理解成已经认定英伟达违规。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128075485720506448">原文</a></p>]]></description>
+      <dn:summary>路透援引消息人士称，美国司法部向英伟达发出传票，要求英伟达协助芯片走私相关调查。这条帖子没有写明传票涉及哪些案件、要求提供什么材料，也没有英伟达的回应。</dn:summary>
+      <dn:tldr>路透称美国司法部向英伟达发出传票。</dn:tldr>
+      <dn:tldr>传票目的是协助芯片走私调查。</dn:tldr>
+      <dn:tldr>涉及案件范围和英伟达回应均未披露。</dn:tldr>
+      <dn:content>路透在 X 上发帖称，美国司法部向英伟达发出传票，要求其协助芯片走私调查，并注明消息来自一名消息人士。</dn:content>
+      <dn:content>帖子只有这一句事实。传票数量、调查对象是否包括英伟达自身、以及是否已有执法结果，原文都没有写。</dn:content>
+      <dn:content>后续要看司法部或英伟达是否公开说明调查范围。在此之前，不宜把这条快讯理解成已经认定英伟达违规。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Reuters</dn:source>
+      <dn:sourceUrl>https://x.com/Reuters/status/2128075485720506448</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 18:35</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>晚点：AI 办公需要大力投入，但大力不再只属于大公司</title>
+      <link>https://x.com/latepostnews/status/2128072565885440388</link>
+      <guid isPermaLink="true">https://x.com/latepostnews/status/2128072565885440388</guid>
+      <pubDate>Wed, 02 Dec 2026 10:23:32 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《晚点 LatePost》写到，企业买下 AI 办公软件后，仍要自己改造接口和数据。一位 AI 创业者用 1 个月为一家财税服务商串起 15 个环节，称所需人力约为原来的 1/6，对方每月多得 7 到 8 个新客户，月费 2980 元。</p><p><strong>30 秒速读</strong></p><ul><li>一家消费企业选出电商广告投放、企业客户运营支持和私域运营 3 类岗位，让 AI 接手部分重复操作。</li><li>一位腾讯云销售称，上万人企业起初可能只买 100 个席位，小企业可能只要 10 到 20 个。</li><li>财税服务商案例：1 个月串起 15 个环节，人力约为原来的 1/6，每月多 7 到 8 个新客户，月费 2980 元。</li></ul><p>《晚点 LatePost》这篇稿子的判断是：AI 办公需要大力投入，但大力不再只属于大公司。一家消费企业在 2025 年组建 AI 项目团队，到 2026 年初由 IT 和人力一起梳理工作，选出 3 类岗位让 AI 接手部分重复操作：电商广告投放、企业客户运营支持、私域运营。</p><p>采购并不等于马上用起来。这家企业花了约一年才决定把办公平台从钉钉换成飞书。另一家大型消费企业同时用飞书和企业微信，并仍在比较价格。一位腾讯云销售说，上万人的企业起初可能只买 100 个席位，小企业可能只需要 10 到 20 个席位。买了现成软件后，接口、权限和散落的数据往往还要企业自己的 IT 或外部服务商来改。</p><p>稿子里的落地数字来自一位 AI 创业者。他花了 1 个月，和一家过去几乎没在线上做过生意的财税服务商老板一起，把 15 个环节连成一套系统。他测算，这套系统相当于一个有三四个岗位的项目组，所需人力约为原来的 1/6；这家服务商每月能因此多得 7 到 8 个新客户；他每月只收 2980 元。另一位创业者花几周为一家年收入数十亿元的制造业公司做内部工具改造，一次性收入 30 万元。</p><p>这些是报道中的个案，不是行业统计。稿子也写到，单独提高做 PPT、整理表格这类环节的效率，未必构成企业持续付费的理由。后面要看的是，定制交付能不能从个案变成可重复的生意。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2128072565885440388">原文</a></p>]]></description>
+      <dn:summary>《晚点 LatePost》写到，企业买下 AI 办公软件后，仍要自己改造接口和数据。一位 AI 创业者用 1 个月为一家财税服务商串起 15 个环节，称所需人力约为原来的 1/6，对方每月多得 7 到 8 个新客户，月费 2980 元。</dn:summary>
+      <dn:tldr>一家消费企业选出电商广告投放、企业客户运营支持和私域运营 3 类岗位，让 AI 接手部分重复操作。</dn:tldr>
+      <dn:tldr>一位腾讯云销售称，上万人企业起初可能只买 100 个席位，小企业可能只要 10 到 20 个。</dn:tldr>
+      <dn:tldr>财税服务商案例：1 个月串起 15 个环节，人力约为原来的 1/6，每月多 7 到 8 个新客户，月费 2980 元。</dn:tldr>
+      <dn:content>《晚点 LatePost》这篇稿子的判断是：AI 办公需要大力投入，但大力不再只属于大公司。一家消费企业在 2025 年组建 AI 项目团队，到 2026 年初由 IT 和人力一起梳理工作，选出 3 类岗位让 AI 接手部分重复操作：电商广告投放、企业客户运营支持、私域运营。</dn:content>
+      <dn:content>采购并不等于马上用起来。这家企业花了约一年才决定把办公平台从钉钉换成飞书。另一家大型消费企业同时用飞书和企业微信，并仍在比较价格。一位腾讯云销售说，上万人的企业起初可能只买 100 个席位，小企业可能只需要 10 到 20 个席位。买了现成软件后，接口、权限和散落的数据往往还要企业自己的 IT 或外部服务商来改。</dn:content>
+      <dn:content>稿子里的落地数字来自一位 AI 创业者。他花了 1 个月，和一家过去几乎没在线上做过生意的财税服务商老板一起，把 15 个环节连成一套系统。他测算，这套系统相当于一个有三四个岗位的项目组，所需人力约为原来的 1/6；这家服务商每月能因此多得 7 到 8 个新客户；他每月只收 2980 元。另一位创业者花几周为一家年收入数十亿元的制造业公司做内部工具改造，一次性收入 30 万元。</dn:content>
+      <dn:content>这些是报道中的个案，不是行业统计。稿子也写到，单独提高做 PPT、整理表格这类环节的效率，未必构成企业持续付费的理由。后面要看的是，定制交付能不能从个案变成可重复的生意。</dn:content>
+      <dn:tags>落地实践</dn:tags>
+      <dn:tags>政企服务</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>晚点 LatePost</dn:source>
+      <dn:sourceUrl>https://x.com/latepostnews/status/2128072565885440388</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 18:23</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>晚点：字节、阿里、腾讯半年为 AI 办公准备的广告预算合计超 10 亿元</title>
+      <link>https://x.com/latepostnews/status/2128062055085404412</link>
+      <guid isPermaLink="true">https://x.com/latepostnews/status/2128062055085404412</guid>
+      <pubDate>Wed, 02 Dec 2026 09:41:46 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《晚点 LatePost》了解到，阿里计划在 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作准备的广告预算也在同一量级。算上腾讯的 WorkBuddy，三家半年广告预算合计超过 10 亿元。</p><p><strong>30 秒速读</strong></p><ul><li>阿里计划 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作的预算在同一量级。</li><li>算上腾讯 WorkBuddy，三家半年广告预算合计超过 10 亿元。</li><li>WorkBuddy 日活跃用户超过 1000 万；豆包工作日活跃用户超过 800 万。报道指出各家统计口径并不一致。</li></ul><p>《晚点 LatePost》了解到，阿里计划在 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作准备的广告预算也在同一量级。算上腾讯的 WorkBuddy，三家公司半年的广告预算合计超过 10 亿元。报道称，这比智谱、MiniMax 今年上半年的营收都多。</p><p>用户和收入数字方面，WorkBuddy 的日活跃用户超过 1000 万，腾讯总裁刘炽平说产品的年度经常性收入超过 5 亿美元。豆包工作的日活跃用户超过 800 万，企业客户年度经常性收入超过 20 亿元。QuestMobile 在 12 月 1 日发布的报告显示，千问办公月活跃用户超过 4670 万，范围包括 PC 客户端、网页端和钉钉内的调用。</p><p>报道提醒，各家口径不一样。腾讯取 WorkBuddy 收入最高的 7 天折算全年。字节的豆包工作是和企业侧的飞书联合销售。一位行业人士说，有些企业只少量用过 AI 办公功能、即使没有付费，也可能被算作客户。</p><p>一线销售的说法更谨慎。一位腾讯云销售过去 8 个月只卖出约 100 到 200 个 WorkBuddy 席位；一位火山引擎销售从 8 月豆包工作上线至今还没卖出一单。广告预算很大，和一线成交并不是同一件事。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2128062055085404412">原文</a></p>]]></description>
+      <dn:summary>《晚点 LatePost》了解到，阿里计划在 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作准备的广告预算也在同一量级。算上腾讯的 WorkBuddy，三家半年广告预算合计超过 10 亿元。</dn:summary>
+      <dn:tldr>阿里计划 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作的预算在同一量级。</dn:tldr>
+      <dn:tldr>算上腾讯 WorkBuddy，三家半年广告预算合计超过 10 亿元。</dn:tldr>
+      <dn:tldr>WorkBuddy 日活跃用户超过 1000 万；豆包工作日活跃用户超过 800 万。报道指出各家统计口径并不一致。</dn:tldr>
+      <dn:content>《晚点 LatePost》了解到，阿里计划在 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作准备的广告预算也在同一量级。算上腾讯的 WorkBuddy，三家公司半年的广告预算合计超过 10 亿元。报道称，这比智谱、MiniMax 今年上半年的营收都多。</dn:content>
+      <dn:content>用户和收入数字方面，WorkBuddy 的日活跃用户超过 1000 万，腾讯总裁刘炽平说产品的年度经常性收入超过 5 亿美元。豆包工作的日活跃用户超过 800 万，企业客户年度经常性收入超过 20 亿元。QuestMobile 在 12 月 1 日发布的报告显示，千问办公月活跃用户超过 4670 万，范围包括 PC 客户端、网页端和钉钉内的调用。</dn:content>
+      <dn:content>报道提醒，各家口径不一样。腾讯取 WorkBuddy 收入最高的 7 天折算全年。字节的豆包工作是和企业侧的飞书联合销售。一位行业人士说，有些企业只少量用过 AI 办公功能、即使没有付费，也可能被算作客户。</dn:content>
+      <dn:content>一线销售的说法更谨慎。一位腾讯云销售过去 8 个月只卖出约 100 到 200 个 WorkBuddy 席位；一位火山引擎销售从 8 月豆包工作上线至今还没卖出一单。广告预算很大，和一线成交并不是同一件事。</dn:content>
+      <dn:tags>新业态</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>晚点 LatePost</dn:source>
+      <dn:sourceUrl>https://x.com/latepostnews/status/2128062055085404412</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 17:41</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>清华等提出 CoACT：压缩编程智能体的观察，平均少用 33% token</title>
+      <link>https://x.com/jiqizhixin/status/2128051560995316206</link>
+      <guid isPermaLink="true">https://x.com/jiqizhixin/status/2128051560995316206</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:04 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：清华大学及合作者提出 CoACT，机器之心称原始报道显示该工作已被 ICSE 2027 接收。在 200 个 SWE-bench Verified 实例和三个智能体模型上，总 token 消耗平均下降 33.0%，平均 Pass@1 从 69.0% 变为 71.0%。</p><p><strong>30 秒速读</strong></p><ul><li>CoACT 用「是否保住智能体的下一步动作」来判断观察压缩是否可用。</li><li>200 个 SWE-bench Verified 实例、三个模型上，总 token 平均下降 33.0%。</li><li>平均 Pass@1 从 69.0% 到 71.0%；报道中的 DeepSeek 设置下降 1.5 个百分点。</li></ul><p>机器之心介绍，清华大学及合作者提出 CoACT，原始报道称该工作已被 ICSE 2027 接收。它针对编程智能体的观察压缩：更短的观察只有在智能体仍能做出正确的下一步动作时才有用。</p><p>做法上，候选摘要按是否保留下一步动作来评估，而不是只看和原文像不像。训练先在离线阶段得到压缩器，再把它对齐到包含更早压缩观察的上下文。</p><p>评测看的是完整任务。在 200 个 SWE-bench Verified 实例和三个智能体模型上，总 token 消耗平均下降 33.0%，平均 Pass@1 从 69.0% 变为 71.0%。压缩新进来的观察时，更早的对话历史得以保留，也便于复用缓存。</p><p>这个合计数不代表每个模型都变好。报道写明，其中 DeepSeek 设置下降了 1.5 个百分点，尽管平均表现仍接近未压缩的智能体。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128051560995316206">原文</a></p>]]></description>
+      <dn:summary>清华大学及合作者提出 CoACT，机器之心称原始报道显示该工作已被 ICSE 2027 接收。在 200 个 SWE-bench Verified 实例和三个智能体模型上，总 token 消耗平均下降 33.0%，平均 Pass@1 从 69.0% 变为 71.0%。</dn:summary>
+      <dn:tldr>CoACT 用「是否保住智能体的下一步动作」来判断观察压缩是否可用。</dn:tldr>
+      <dn:tldr>200 个 SWE-bench Verified 实例、三个模型上，总 token 平均下降 33.0%。</dn:tldr>
+      <dn:tldr>平均 Pass@1 从 69.0% 到 71.0%；报道中的 DeepSeek 设置下降 1.5 个百分点。</dn:tldr>
+      <dn:content>机器之心介绍，清华大学及合作者提出 CoACT，原始报道称该工作已被 ICSE 2027 接收。它针对编程智能体的观察压缩：更短的观察只有在智能体仍能做出正确的下一步动作时才有用。</dn:content>
+      <dn:content>做法上，候选摘要按是否保留下一步动作来评估，而不是只看和原文像不像。训练先在离线阶段得到压缩器，再把它对齐到包含更早压缩观察的上下文。</dn:content>
+      <dn:content>评测看的是完整任务。在 200 个 SWE-bench Verified 实例和三个智能体模型上，总 token 消耗平均下降 33.0%，平均 Pass@1 从 69.0% 变为 71.0%。压缩新进来的观察时，更早的对话历史得以保留，也便于复用缓存。</dn:content>
+      <dn:content>这个合计数不代表每个模型都变好。报道写明，其中 DeepSeek 设置下降了 1.5 个百分点，尽管平均表现仍接近未压缩的智能体。</dn:content>
+      <dn:tags>AI Agent</dn:tags>
+      <dn:importance>科学突破</dn:importance>
+      <dn:source>机器之心</dn:source>
+      <dn:sourceUrl>https://x.com/jiqizhixin/status/2128051560995316206</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 17:00</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>文件显示：故障的 Waymo 加重奥斯汀、凤凰城和旧金山的城市负担</title>
+      <link>https://x.com/Techmeme/status/2128027872661303648</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128027872661303648</guid>
+      <pubDate>Wed, 02 Dec 2026 07:25:56 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引 Fast Company 报道，文件详述奥斯汀、凤凰城和旧金山的故障 Waymo 如何占用城市资源，警察和其他市政官员承担了这些负担。帖子没有给出故障次数、处置时长或费用。</p><p><strong>30 秒速读</strong></p><ul><li>文件涉及奥斯汀、凤凰城和旧金山三座城市。</li><li>故障的 Waymo 占用城市资源，警察和其他市政官员承担负担。</li><li>具体次数和费用未披露。</li></ul><p>Techmeme 转述 Fast Company 记者的报道：一批文件详述了出现故障的 Waymo 如何给奥斯汀、凤凰城和旧金山的城市资源增加负担。</p><p>帖子点明，承担这些负担的是警察和其他市政官员。它没有列出故障类型、发生次数，也没有给出城市为此付出的费用。</p><p>因此这条只能确认三座城市存在这类记录，不能据此判断问题的规模。后续要看文件本身是否公开了可核对的数字。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128027872661303648">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引 Fast Company 报道，文件详述奥斯汀、凤凰城和旧金山的故障 Waymo 如何占用城市资源，警察和其他市政官员承担了这些负担。帖子没有给出故障次数、处置时长或费用。</dn:summary>
+      <dn:tldr>文件涉及奥斯汀、凤凰城和旧金山三座城市。</dn:tldr>
+      <dn:tldr>故障的 Waymo 占用城市资源，警察和其他市政官员承担负担。</dn:tldr>
+      <dn:tldr>具体次数和费用未披露。</dn:tldr>
+      <dn:content>Techmeme 转述 Fast Company 记者的报道：一批文件详述了出现故障的 Waymo 如何给奥斯汀、凤凰城和旧金山的城市资源增加负担。</dn:content>
+      <dn:content>帖子点明，承担这些负担的是警察和其他市政官员。它没有列出故障类型、发生次数，也没有给出城市为此付出的费用。</dn:content>
+      <dn:content>因此这条只能确认三座城市存在这类记录，不能据此判断问题的规模。后续要看文件本身是否公开了可核对的数字。</dn:content>
+      <dn:tags>机器人</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128027872661303648</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 15:25</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>上海交大提出 BriLLM-MetaPred：用同一演化状态做表示与预测</title>
+      <link>https://x.com/jiqizhixin/status/2127970008093610299</link>
+      <guid isPermaLink="true">https://x.com/jiqizhixin/status/2127970008093610299</guid>
+      <pubDate>Wed, 02 Dec 2026 03:36:00 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：上海交通大学 AGI 研究院在 arXiv 预印本中提出 BriLLM-MetaPred，用一个持续演化的动力状态同时给出语言表示和预测。论文称其预测表现与同等规模的 GPT 基线相当。机器之心写明，这不能证明通用智能，也不能说明它在各类任务上更强。</p><p><strong>30 秒速读</strong></p><ul><li>BriLLM-MetaPred 用一个持续演化的状态同时承载表示和预测。</li><li>论文报告的预测表现与同等规模的 GPT 基线相当。</li><li>机器之心说明，这一比较不能推出通用智能或全面领先。</li></ul><p>机器之心介绍，上海交通大学 AGI 研究院在一篇 arXiv 预印本中提出 BriLLM-MetaPred。设计从作者此前的 MetaPred 框架出发，不再把上下文表示和预测当成两个分开的对象，而是维持一个持续演化的动力状态，预测从中产生。</p><p>系统通过测量自身状态来减轻有限深度带来的不一致，并用不动点形式提供内生监督。实现上，它把这一形式接到更早 BriLLM 工作的节点信号流设计上。</p><p>论文报告的证据是工程可行性：预测表现与同等规模的 GPT 基线相当。机器之心同时限定了结论：这个语言模型比较不能确立通用智能，不能验证每一条理论前提，也不能证明它在各类任务上更强。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2127970008093610299">原文</a></p>]]></description>
+      <dn:summary>上海交通大学 AGI 研究院在 arXiv 预印本中提出 BriLLM-MetaPred，用一个持续演化的动力状态同时给出语言表示和预测。论文称其预测表现与同等规模的 GPT 基线相当。机器之心写明，这不能证明通用智能，也不能说明它在各类任务上更强。</dn:summary>
+      <dn:tldr>BriLLM-MetaPred 用一个持续演化的状态同时承载表示和预测。</dn:tldr>
+      <dn:tldr>论文报告的预测表现与同等规模的 GPT 基线相当。</dn:tldr>
+      <dn:tldr>机器之心说明，这一比较不能推出通用智能或全面领先。</dn:tldr>
+      <dn:content>机器之心介绍，上海交通大学 AGI 研究院在一篇 arXiv 预印本中提出 BriLLM-MetaPred。设计从作者此前的 MetaPred 框架出发，不再把上下文表示和预测当成两个分开的对象，而是维持一个持续演化的动力状态，预测从中产生。</dn:content>
+      <dn:content>系统通过测量自身状态来减轻有限深度带来的不一致，并用不动点形式提供内生监督。实现上，它把这一形式接到更早 BriLLM 工作的节点信号流设计上。</dn:content>
+      <dn:content>论文报告的证据是工程可行性：预测表现与同等规模的 GPT 基线相当。机器之心同时限定了结论：这个语言模型比较不能确立通用智能，不能验证每一条理论前提，也不能证明它在各类任务上更强。</dn:content>
+      <dn:tags>大模型</dn:tags>
+      <dn:importance>科学突破</dn:importance>
+      <dn:source>机器之心</dn:source>
+      <dn:sourceUrl>https://x.com/jiqizhixin/status/2127970008093610299</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 11:36</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>锂离子电池价格今年上涨 5%，较 2010 年仍下降 92%</title>
+      <link>https://x.com/TechCrunch/status/2127901828775919813</link>
+      <guid isPermaLink="true">https://x.com/TechCrunch/status/2127901828775919813</guid>
+      <pubDate>Tue, 01 Dec 2026 23:05:05 +0000</pubDate>
+      <category>前沿科技</category>
+      <description><![CDATA[<p><strong>摘要</strong>：TechCrunch 称，锂离子电池价格今年上涨 5%，但自 2010 年以来仍下降 92%，这一趋势已经改变了全球能源市场。帖子没有给出价格的绝对水平和数据出处机构。</p><p><strong>30 秒速读</strong></p><ul><li>锂离子电池价格今年上涨 5%。</li><li>与 2010 年相比仍下降 92%。</li><li>绝对价格和统计机构未在帖子中写明。</li></ul><p>TechCrunch 在 X 上写道，锂离子电池价格今年上涨 5%，但自 2010 年以来仍下降 92%。</p><p>帖子把这一长期下降称为已经重塑全球能源市场的趋势。它没有给出今年或 2010 年的绝对价格，也没有点名数据来自哪家机构。</p><p>因此这里只保留这两个相对变化。要把今年 5% 的上涨理解成趋势反转，原文并没有给出依据。</p><p>来源：TechCrunch　<a href="https://x.com/TechCrunch/status/2127901828775919813">原文</a></p>]]></description>
+      <dn:summary>TechCrunch 称，锂离子电池价格今年上涨 5%，但自 2010 年以来仍下降 92%，这一趋势已经改变了全球能源市场。帖子没有给出价格的绝对水平和数据出处机构。</dn:summary>
+      <dn:tldr>锂离子电池价格今年上涨 5%。</dn:tldr>
+      <dn:tldr>与 2010 年相比仍下降 92%。</dn:tldr>
+      <dn:tldr>绝对价格和统计机构未在帖子中写明。</dn:tldr>
+      <dn:content>TechCrunch 在 X 上写道，锂离子电池价格今年上涨 5%，但自 2010 年以来仍下降 92%。</dn:content>
+      <dn:content>帖子把这一长期下降称为已经重塑全球能源市场的趋势。它没有给出今年或 2010 年的绝对价格，也没有点名数据来自哪家机构。</dn:content>
+      <dn:content>因此这里只保留这两个相对变化。要把今年 5% 的上涨理解成趋势反转，原文并没有给出依据。</dn:content>
+      <dn:tags>新能源</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>TechCrunch</dn:source>
+      <dn:sourceUrl>https://x.com/TechCrunch/status/2127901828775919813</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 07:05</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>emerald</dn:theme>
+    </item>
+  </channel>
+</rss>
