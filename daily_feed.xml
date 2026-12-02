@@ -4,8 +4,149 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 03:55:45 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:58:32 +0800</lastBuildDate>
     <language>zh-cn</language>
+    <item>
+      <title>《The Information》：马斯克把垂直整合延伸到人形机器人关节制造设备</title>
+      <link>https://x.com/theinformation/status/2128263011617903027</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128263011617903027</guid>
+      <pubDate>Wed, 02 Dec 2026 23:00:17 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》报道称，埃隆·马斯克正把其在电池和芯片上使用的垂直整合做法，延伸到制造人形机器人关节的设备。帖子未披露投资金额、工厂地点或时间表。</p><p><strong>30 秒速读</strong></p><ul><li>报道称马斯克将电池和芯片的垂直整合做法，延伸到人形机器人关节的制造设备。</li><li>帖子未披露投资金额、地点或时间表。</li><li>这是媒体报道，不是公司正式公告。</li></ul><p>《The Information》写道，埃隆·马斯克正把他在电池和芯片上使用的垂直整合（vertical integration）做法，向下延伸到制造人形机器人关节的设备（machines that make humanoid robot joints）。</p><p>原文没有给出具体的设备种类、工厂选址、投资金额、合作伙伴或量产时间表，也没有说明这一布局已经推进到哪一步。</p><p>目前只能确认这是该媒体对马斯克机器人供应链策略的报道。后续要看特斯拉或其他相关主体是否给出更具体的产能或投资说明。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128263011617903027">原文</a></p>]]></description>
+      <dn:summary>《The Information》报道称，埃隆·马斯克正把其在电池和芯片上使用的垂直整合做法，延伸到制造人形机器人关节的设备。帖子未披露投资金额、工厂地点或时间表。</dn:summary>
+      <dn:tldr>报道称马斯克将电池和芯片的垂直整合做法，延伸到人形机器人关节的制造设备。</dn:tldr>
+      <dn:tldr>帖子未披露投资金额、地点或时间表。</dn:tldr>
+      <dn:tldr>这是媒体报道，不是公司正式公告。</dn:tldr>
+      <dn:content>《The Information》写道，埃隆·马斯克正把他在电池和芯片上使用的垂直整合（vertical integration）做法，向下延伸到制造人形机器人关节的设备（machines that make humanoid robot joints）。</dn:content>
+      <dn:content>原文没有给出具体的设备种类、工厂选址、投资金额、合作伙伴或量产时间表，也没有说明这一布局已经推进到哪一步。</dn:content>
+      <dn:content>目前只能确认这是该媒体对马斯克机器人供应链策略的报道。后续要看特斯拉或其他相关主体是否给出更具体的产能或投资说明。</dn:content>
+      <dn:tags>具身智能</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128263011617903027</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 07:00</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>消息称 Databricks 拟以 2320 亿美元投前估值融资 20 至 30 亿美元</title>
+      <link>https://x.com/Techmeme/status/2128259454672220462</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128259454672220462</guid>
+      <pubDate>Wed, 02 Dec 2026 22:46:09 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《Techmeme》转述彭博消息称，Databricks 正洽谈由 TPG 领投的新一轮融资，规模约 20 至 30 亿美元，投前估值为 2320 亿美元，高于今年 8 月的 1900 亿美元。彭博称该估值不含本轮融资金额。交易是否敲定、确切金额未披露。</p><p><strong>30 秒速读</strong></p><ul><li>消息称 Databricks 正洽谈由 TPG 领投、规模 20 至 30 亿美元的新一轮融资。</li><li>投前估值据报为 2320 亿美元，高于 8 月的 1900 亿美元，且不含本轮融资金额。</li><li>交易是否已经签署、最终金额未披露。</li></ul><p>《Techmeme》转述彭博（Bloomberg）消息称，Databricks 正洽谈新一轮融资，由 TPG 领投，规模在 20 亿美元到 30 亿美元之间，投前估值为 2320 亿美元（$232B pre-money）。</p><p>同一组报道还写道，这一估值高于该公司今年 8 月的 1900 亿美元；彭博补充说，2320 亿美元的数字不包括本轮拟筹集的资金。彭博援引知情人士称，若完成，这将巩固 Databricks 作为估值最高的初创公司之一的位置。</p><p>这是对尚未官宣交易的媒体转述，不是公司正式公告。原文没有给出投资人完整名单、交割时间或是否已经签署，最终规模仍待当事方确认。</p><p>来源：Techmeme、Bloomberg　<a href="https://x.com/Techmeme/status/2128259454672220462">原文</a></p>]]></description>
+      <dn:summary>《Techmeme》转述彭博消息称，Databricks 正洽谈由 TPG 领投的新一轮融资，规模约 20 至 30 亿美元，投前估值为 2320 亿美元，高于今年 8 月的 1900 亿美元。彭博称该估值不含本轮融资金额。交易是否敲定、确切金额未披露。</dn:summary>
+      <dn:tldr>消息称 Databricks 正洽谈由 TPG 领投、规模 20 至 30 亿美元的新一轮融资。</dn:tldr>
+      <dn:tldr>投前估值据报为 2320 亿美元，高于 8 月的 1900 亿美元，且不含本轮融资金额。</dn:tldr>
+      <dn:tldr>交易是否已经签署、最终金额未披露。</dn:tldr>
+      <dn:content>《Techmeme》转述彭博（Bloomberg）消息称，Databricks 正洽谈新一轮融资，由 TPG 领投，规模在 20 亿美元到 30 亿美元之间，投前估值为 2320 亿美元（$232B pre-money）。</dn:content>
+      <dn:content>同一组报道还写道，这一估值高于该公司今年 8 月的 1900 亿美元；彭博补充说，2320 亿美元的数字不包括本轮拟筹集的资金。彭博援引知情人士称，若完成，这将巩固 Databricks 作为估值最高的初创公司之一的位置。</dn:content>
+      <dn:content>这是对尚未官宣交易的媒体转述，不是公司正式公告。原文没有给出投资人完整名单、交割时间或是否已经签署，最终规模仍待当事方确认。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme、Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128259454672220462</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 06:46</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+      <dn:isRumor>true</dn:isRumor>
+      <dn:rumorLevel>B</dn:rumorLevel>
+      <dn:rumorStatus>unverified</dn:rumorStatus>
+    </item>
+    <item>
+      <title>消息称英伟达供货需新云厂商提交最终客户名单，中国客户占比不得超过 51%</title>
+      <link>https://x.com/theinformation/status/2128247878661321145</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128247878661321145</guid>
+      <pubDate>Wed, 02 Dec 2026 22:00:09 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》援引新云（neocloud）高管称，向英伟达提交最终客户名单已成为获得 GPU 的前提。报道还称，英伟达法务团队今年夏天出台指导：中国 AI 公司在新云客户中的占比不应超过 51%。英伟达是否公开确认，原文未披露。</p><p><strong>30 秒速读</strong></p><ul><li>新云高管称，向英伟达提供最终客户名单现已成为获得 GPU 的前提。</li><li>报道称英伟达法务今年夏天提出指导：中国 AI 公司占新云客户的比例不应超过 51%。</li><li>这是媒体转述，原文未说明英伟达是否已公开确认。</li></ul><p>《The Information》援引新云（neocloud）高管的话说，向英伟达提交最终客户名单，现在已成为获得其 GPU 的前提条件。</p><p>同一帖还写道，英伟达的法务团队在今年夏天出台了一项指导：以中国为基地的 AI 公司，不应占到一家新云客户群的 51% 以上。原文没有解释该比例如何计算，也没有列出适用的产品线或执行时间。</p><p>这是对高管转述和内部指导的媒体报道，不是英伟达的正式公告。后续要看公司或监管方是否公开确认相关要求，以及新云厂商如何执行。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128247878661321145">原文</a></p>]]></description>
+      <dn:summary>《The Information》援引新云（neocloud）高管称，向英伟达提交最终客户名单已成为获得 GPU 的前提。报道还称，英伟达法务团队今年夏天出台指导：中国 AI 公司在新云客户中的占比不应超过 51%。英伟达是否公开确认，原文未披露。</dn:summary>
+      <dn:tldr>新云高管称，向英伟达提供最终客户名单现已成为获得 GPU 的前提。</dn:tldr>
+      <dn:tldr>报道称英伟达法务今年夏天提出指导：中国 AI 公司占新云客户的比例不应超过 51%。</dn:tldr>
+      <dn:tldr>这是媒体转述，原文未说明英伟达是否已公开确认。</dn:tldr>
+      <dn:content>《The Information》援引新云（neocloud）高管的话说，向英伟达提交最终客户名单，现在已成为获得其 GPU 的前提条件。</dn:content>
+      <dn:content>同一帖还写道，英伟达的法务团队在今年夏天出台了一项指导：以中国为基地的 AI 公司，不应占到一家新云客户群的 51% 以上。原文没有解释该比例如何计算，也没有列出适用的产品线或执行时间。</dn:content>
+      <dn:content>这是对高管转述和内部指导的媒体报道，不是英伟达的正式公告。后续要看公司或监管方是否公开确认相关要求，以及新云厂商如何执行。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128247878661321145</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 06:00</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+      <dn:isRumor>true</dn:isRumor>
+      <dn:rumorLevel>B</dn:rumorLevel>
+      <dn:rumorStatus>unverified</dn:rumorStatus>
+    </item>
+    <item>
+      <title>OpenAI 预计今年烧钱 450 亿美元，较此前预测高出 80%</title>
+      <link>https://x.com/theinformation/status/2128245275915333679</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128245275915333679</guid>
+      <pubDate>Wed, 02 Dec 2026 21:49:49 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》称，OpenAI 预计今年将消耗 450 亿美元现金，这一烧钱预测比此前高出 80%，并加大了正在进行的融资压力。该数字与此前同一来源提到的“未来两年消耗 850 亿美元”不是同一口径。原文未披露新预测的完整依据。</p><p><strong>30 秒速读</strong></p><ul><li>报道称 OpenAI 预计今年烧钱 450 亿美元。</li><li>这一预测据报比此前高出 80%，并加大融资压力。</li><li>该数字与此前“未来两年 850 亿美元”不是同一口径，完整依据未披露。</li></ul><p>《The Information》称，OpenAI 预计今年将消耗 450 亿美元（$45 billion）现金。帖子还写道，这一烧钱预测比此前的预测高出 80%，也提高了该公司正在进行的融资的压力。</p><p>需要分开看的是：同一来源此前还曾提到，OpenAI 预计未来两年将消耗 850 亿美元现金。本轮帖子给出的是“今年 450 亿美元”以及“较此前预测高 80%”，原文没有说明这两个口径如何对应，也没有列出新预测所依据的收入或资本开支明细。</p><p>这是媒体对烧钱预测的报道，不是公司正式财报。后续要看 OpenAI 或投资方是否确认今年现金消耗的新预测，以及融资进展。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128245275915333679">原文</a></p>]]></description>
+      <dn:summary>《The Information》称，OpenAI 预计今年将消耗 450 亿美元现金，这一烧钱预测比此前高出 80%，并加大了正在进行的融资压力。该数字与此前同一来源提到的“未来两年消耗 850 亿美元”不是同一口径。原文未披露新预测的完整依据。</dn:summary>
+      <dn:tldr>报道称 OpenAI 预计今年烧钱 450 亿美元。</dn:tldr>
+      <dn:tldr>这一预测据报比此前高出 80%，并加大融资压力。</dn:tldr>
+      <dn:tldr>该数字与此前“未来两年 850 亿美元”不是同一口径，完整依据未披露。</dn:tldr>
+      <dn:content>《The Information》称，OpenAI 预计今年将消耗 450 亿美元（$45 billion）现金。帖子还写道，这一烧钱预测比此前的预测高出 80%，也提高了该公司正在进行的融资的压力。</dn:content>
+      <dn:content>需要分开看的是：同一来源此前还曾提到，OpenAI 预计未来两年将消耗 850 亿美元现金。本轮帖子给出的是“今年 450 亿美元”以及“较此前预测高 80%”，原文没有说明这两个口径如何对应，也没有列出新预测所依据的收入或资本开支明细。</dn:content>
+      <dn:content>这是媒体对烧钱预测的报道，不是公司正式财报。后续要看 OpenAI 或投资方是否确认今年现金消耗的新预测，以及融资进展。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128245275915333679</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 05:49</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>路透：美国众议院下周将表决对华汽车禁令</title>
+      <link>https://x.com/Reuters/status/2128241583501738244</link>
+      <guid isPermaLink="true">https://x.com/Reuters/status/2128241583501738244</guid>
+      <pubDate>Wed, 02 Dec 2026 21:35:08 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：路透称，美国众议院定于下周就对华汽车禁令进行表决。帖子未披露议案名称、禁令适用范围、例外条款或表决日期的更精确安排。</p><p><strong>30 秒速读</strong></p><ul><li>路透称美国众议院下周将表决对华汽车禁令。</li><li>议案名称、禁令范围和例外条款未披露。</li><li>表决结果和是否能通过，仍待观察。</li></ul><p>路透（Reuters）报道称，美国众议院定于下周就对华汽车禁令（Chinese car ban）进行表决。</p><p>原文没有给出议案的正式名称、禁令覆盖的车辆类型或品牌范围，也没有说明是否设置例外条款，以及具体在下周哪一天表决。</p><p>目前只能确认这是关于议程安排的报道。后续要看议案文本、表决结果，以及参议院和行政分支是否跟进。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128241583501738244">原文</a></p>]]></description>
+      <dn:summary>路透称，美国众议院定于下周就对华汽车禁令进行表决。帖子未披露议案名称、禁令适用范围、例外条款或表决日期的更精确安排。</dn:summary>
+      <dn:tldr>路透称美国众议院下周将表决对华汽车禁令。</dn:tldr>
+      <dn:tldr>议案名称、禁令范围和例外条款未披露。</dn:tldr>
+      <dn:tldr>表决结果和是否能通过，仍待观察。</dn:tldr>
+      <dn:content>路透（Reuters）报道称，美国众议院定于下周就对华汽车禁令（Chinese car ban）进行表决。</dn:content>
+      <dn:content>原文没有给出议案的正式名称、禁令覆盖的车辆类型或品牌范围，也没有说明是否设置例外条款，以及具体在下周哪一天表决。</dn:content>
+      <dn:content>目前只能确认这是关于议程安排的报道。后续要看议案文本、表决结果，以及参议院和行政分支是否跟进。</dn:content>
+      <dn:tags>产业政策</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Reuters</dn:source>
+      <dn:sourceUrl>https://x.com/Reuters/status/2128241583501738244</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 05:35</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>独家：谷歌 4 月起将对 Workspace 上大规模 AI 智能体收费</title>
+      <link>https://x.com/theinformation/status/2128225207542223150</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128225207542223150</guid>
+      <pubDate>Wed, 02 Dec 2026 20:30:04 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》独家报道称，从 4 月起，谷歌将对在 Gmail 等 Workspace 应用上运行大规模 AI 智能体的开发者收费，并把他们从长期使用的 REST API 迁到谷歌自有的 MCP 服务器。收费标准未披露。这是独家转述，不是公司正式公告。</p><p><strong>30 秒速读</strong></p><ul><li>报道称从 4 月起，谷歌将对在 Gmail 等 Workspace 上运行大规模 AI 智能体的开发者收费。</li><li>同时计划把相关接口从 REST API 迁到谷歌自有的 MCP 服务器。</li><li>收费标准未披露，开发者对控制权的具体担心在原文中被截断。</li></ul><p>《The Information》独家报道称，从 4 月起，谷歌将对在 Gmail 和其他 Workspace 应用上运行大规模 AI 智能体（large-scale AI agents）的开发者收费。</p><p>同一报道还写道，谷歌计划把这些开发者从长期使用的 REST API 迁到自己的 MCP 服务器。帖子提到，开发者担心这会让谷歌对外部智能体拥有更多控制，但原文在此处截断，没有写明收费标准、适用阈值或迁移的技术细节。</p><p>这是独家媒体转述，不是谷歌的正式公告。收费金额、适用范围和生效的具体日期，都仍待官方说明。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128225207542223150">原文</a></p>]]></description>
+      <dn:summary>《The Information》独家报道称，从 4 月起，谷歌将对在 Gmail 等 Workspace 应用上运行大规模 AI 智能体的开发者收费，并把他们从长期使用的 REST API 迁到谷歌自有的 MCP 服务器。收费标准未披露。这是独家转述，不是公司正式公告。</dn:summary>
+      <dn:tldr>报道称从 4 月起，谷歌将对在 Gmail 等 Workspace 上运行大规模 AI 智能体的开发者收费。</dn:tldr>
+      <dn:tldr>同时计划把相关接口从 REST API 迁到谷歌自有的 MCP 服务器。</dn:tldr>
+      <dn:tldr>收费标准未披露，开发者对控制权的具体担心在原文中被截断。</dn:tldr>
+      <dn:content>《The Information》独家报道称，从 4 月起，谷歌将对在 Gmail 和其他 Workspace 应用上运行大规模 AI 智能体（large-scale AI agents）的开发者收费。</dn:content>
+      <dn:content>同一报道还写道，谷歌计划把这些开发者从长期使用的 REST API 迁到自己的 MCP 服务器。帖子提到，开发者担心这会让谷歌对外部智能体拥有更多控制，但原文在此处截断，没有写明收费标准、适用阈值或迁移的技术细节。</dn:content>
+      <dn:content>这是独家媒体转述，不是谷歌的正式公告。收费金额、适用范围和生效的具体日期，都仍待官方说明。</dn:content>
+      <dn:tags>AI Agent</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128225207542223150</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 04:30</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+      <dn:isRumor>true</dn:isRumor>
+      <dn:rumorLevel>B</dn:rumorLevel>
+      <dn:rumorStatus>unverified</dn:rumorStatus>
+    </item>
     <item>
       <title>消息称 Meta 接近敲定租赁约 375 兆瓦 TPU 及采购谷歌云，规模或达数百亿美元</title>
       <link>https://x.com/Techmeme/status/2128212873067545035</link>
@@ -271,7 +412,7 @@
       <dn:dateGroup>2026-12-03</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-<item>
+    <item>
       <title>Anthropic 发现更快攻击 ML-KEM 与 ML-DSA 的方法，暂仅适用很大密钥</title>
       <link>https://x.com/theinformation/status/2128153511409959066</link>
       <guid isPermaLink="true">https://x.com/theinformation/status/2128153511409959066</guid>
@@ -293,7 +434,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>杰夫·迪恩创办的 Discovery Loop 获 12 亿美元种子轮融资</title>
       <link>https://x.com/Techmeme/status/2128149699719041241</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128149699719041241</guid>
@@ -315,7 +456,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-<item>
+    <item>
       <title>荷兰首相批评美国拟议对华出口限制，称将减少阿斯麦对华销售</title>
       <link>https://x.com/business/status/2128147218410488187</link>
       <guid isPermaLink="true">https://x.com/business/status/2128147218410488187</guid>
@@ -337,7 +478,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>cyan</dn:theme>
     </item>
-<item>
+    <item>
       <title>Vistra 与 KKR 等将在西得州建设 23 亿美元、约 1.2 吉瓦电力数据中心</title>
       <link>https://x.com/Techmeme/status/2128146211194740899</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128146211194740899</guid>
@@ -359,7 +500,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>独家：OpenAI 与博通设计 Jalapeño 芯片，正洽谈放入 1.2 吉瓦数据中心</title>
       <link>https://x.com/theinformation/status/2128144116001181780</link>
       <guid isPermaLink="true">https://x.com/theinformation/status/2128144116001181780</guid>
@@ -381,7 +522,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>《The Information》：OpenAI 预计未来两年将消耗 850 亿美元现金</title>
       <link>https://x.com/theinformation/status/2128134625146855762</link>
       <guid isPermaLink="true">https://x.com/theinformation/status/2128134625146855762</guid>
@@ -403,7 +544,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-<item>
+    <item>
       <title>消息称 SpaceX 与特斯拉合资运营 Terafab，目标 1 亿平方英尺芯片厂房</title>
       <link>https://x.com/Techmeme/status/2128129985642930511</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128129985642930511</guid>
@@ -425,7 +566,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>The Information：英伟达部分高端 AI 芯片租赁价近几周最多下跌 40%</title>
       <link>https://x.com/theinformation/status/2128127141078241615</link>
       <guid isPermaLink="true">https://x.com/theinformation/status/2128127141078241615</guid>
@@ -447,7 +588,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>Motional 与 Uber 在拉斯维加斯推出全无人驾驶出租车，使用现代 Ioniq 5</title>
       <link>https://x.com/Techmeme/status/2128116014932234374</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128116014932234374</guid>
@@ -469,7 +610,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>美国普查局：10 月数据中心建设支出折年率达 1052 亿美元，首次破 1000 亿</title>
       <link>https://x.com/Techmeme/status/2128112734785204563</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128112734785204563</guid>
@@ -491,7 +632,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>路透：美国司法部就芯片走私调查向英伟达发出传票</title>
       <link>https://x.com/Reuters/status/2128075485720506448</link>
       <guid isPermaLink="true">https://x.com/Reuters/status/2128075485720506448</guid>
@@ -513,7 +654,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>cyan</dn:theme>
     </item>
-<item>
+    <item>
       <title>晚点：AI 办公需要大力投入，但大力不再只属于大公司</title>
       <link>https://x.com/latepostnews/status/2128072565885440388</link>
       <guid isPermaLink="true">https://x.com/latepostnews/status/2128072565885440388</guid>
@@ -537,7 +678,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-<item>
+    <item>
       <title>晚点：字节、阿里、腾讯半年为 AI 办公准备的广告预算合计超 10 亿元</title>
       <link>https://x.com/latepostnews/status/2128062055085404412</link>
       <guid isPermaLink="true">https://x.com/latepostnews/status/2128062055085404412</guid>
@@ -560,7 +701,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-<item>
+    <item>
       <title>清华等提出 CoACT：压缩编程智能体的观察，平均少用 33% token</title>
       <link>https://x.com/jiqizhixin/status/2128051560995316206</link>
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2128051560995316206</guid>
@@ -583,7 +724,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>文件显示：故障的 Waymo 加重奥斯汀、凤凰城和旧金山的城市负担</title>
       <link>https://x.com/Techmeme/status/2128027872661303648</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128027872661303648</guid>
@@ -605,7 +746,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>路透：字节、阿里、腾讯将部分 2027 年英伟达芯片预算转向本土供应商</title>
       <link>https://x.com/Techmeme/status/2128003973844230180</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128003973844230180</guid>
@@ -627,7 +768,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>上海交大提出 BriLLM-MetaPred：用同一演化状态做表示与预测</title>
       <link>https://x.com/jiqizhixin/status/2127970008093610299</link>
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2127970008093610299</guid>
@@ -649,7 +790,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-<item>
+    <item>
       <title>锂离子电池价格今年上涨 5%，较 2010 年仍下降 92%</title>
       <link>https://x.com/TechCrunch/status/2127901828775919813</link>
       <guid isPermaLink="true">https://x.com/TechCrunch/status/2127901828775919813</guid>
@@ -671,7 +812,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>emerald</dn:theme>
     </item>
-<item>
+    <item>
       <title>晚点独家：腾讯混元研究总监谭旭加入智元，负责下一代具身模型</title>
       <link>https://x.com/latepostnews/status/2127360285023625593</link>
       <guid isPermaLink="true">https://x.com/latepostnews/status/2127360285023625593</guid>
@@ -693,7 +834,7 @@
       <dn:dateGroup>2026-11-30</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-<item>
+    <item>
       <title>晚点：美国一个月内出台两项新规，进一步限制对华前沿科技</title>
       <link>https://x.com/latepostnews/status/2127214985999012126</link>
       <guid isPermaLink="true">https://x.com/latepostnews/status/2127214985999012126</guid>
