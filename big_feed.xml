@@ -4,9 +4,31 @@
     <title>个人大佬简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>从个人大佬账号的 X 公开帖子中筛选并改写成的中文观点简报，类目一律为「观点」。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 00:01:03 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:55:45 +0800</lastBuildDate>
     <language>zh-cn</language>
     <item>
+      <title>马斯克评太空数据中心超算：密集且强度高，未来减重空间大</title>
+      <link>https://x.com/elonmusk/status/2128173581372916065</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2128173581372916065</guid>
+      <pubDate>Wed, 02 Dec 2026 17:04:56 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克回复一条关于英伟达与 SpaceX 太空数据中心超算的帖子，写道：“密集且强度高！未来的质量优化将显著减轻重量。”被引用的帖称，英伟达副总裁 Ian Buck 在 GTC 上向黄仁勋介绍 Kyber Galaxy，并称其体积只有地面对应系统的三分之一。具体性能数据和减重目标未披露。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克评价太空数据中心超算“密集且强度高”。</li><li>他认为未来的质量优化将显著减轻重量。</li><li>被引用的帖称 Kyber Galaxy 体积约为地面对应系统的三分之一；性能数据未披露。</li></ul><p>马斯克在 X 上回复一条关于英伟达与 SpaceX 太空数据中心超算的帖子，写道：密集且强度高。他还说，未来的质量优化将显著减轻重量。</p><p>被回复的帖称，黄仁勋近距离查看了英伟达与 SpaceX 用于太空数据中心的超算；在 GTC 上，英伟达副总裁 Ian Buck 向黄仁勋介绍了 Kyber Galaxy，并解释它经过重新设计，体积只有地面对应系统的三分之一。原文没有给出功耗、算力或减重的具体数字。</p><p>目前只能确认这是马斯克对这一方案的公开评价，以及英伟达侧关于体积缩小到三分之一的介绍。更细的性能指标需要看双方是否另有说明。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2128173581372916065">原文</a></p>]]></description>
+      <dn:summary>马斯克回复一条关于英伟达与 SpaceX 太空数据中心超算的帖子，写道：“密集且强度高！未来的质量优化将显著减轻重量。”被引用的帖称，英伟达副总裁 Ian Buck 在 GTC 上向黄仁勋介绍 Kyber Galaxy，并称其体积只有地面对应系统的三分之一。具体性能数据和减重目标未披露。</dn:summary>
+      <dn:tldr>马斯克评价太空数据中心超算“密集且强度高”。</dn:tldr>
+      <dn:tldr>他认为未来的质量优化将显著减轻重量。</dn:tldr>
+      <dn:tldr>被引用的帖称 Kyber Galaxy 体积约为地面对应系统的三分之一；性能数据未披露。</dn:tldr>
+      <dn:content>马斯克在 X 上回复一条关于英伟达与 SpaceX 太空数据中心超算的帖子，写道：密集且强度高。他还说，未来的质量优化将显著减轻重量。</dn:content>
+      <dn:content>被回复的帖称，黄仁勋近距离查看了英伟达与 SpaceX 用于太空数据中心的超算；在 GTC 上，英伟达副总裁 Ian Buck 向黄仁勋介绍了 Kyber Galaxy，并解释它经过重新设计，体积只有地面对应系统的三分之一。原文没有给出功耗、算力或减重的具体数字。</dn:content>
+      <dn:content>目前只能确认这是马斯克对这一方案的公开评价，以及英伟达侧关于体积缩小到三分之一的介绍。更细的性能指标需要看双方是否另有说明。</dn:content>
+      <dn:tags>观点</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2128173581372916065</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 01:04</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+<item>
       <title>马斯克祝贺特斯拉弗里蒙特工厂下线第 400 万辆车</title>
       <link>https://x.com/elonmusk/status/2127934970455117895</link>
       <guid isPermaLink="true">https://x.com/elonmusk/status/2127934970455117895</guid>
@@ -28,7 +50,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>indigo</dn:theme>
     </item>
-    <item>
+<item>
       <title>马斯克：Starlink 在哈萨克斯坦帮助找到两名被困雪中的人</title>
       <link>https://x.com/elonmusk/status/2127773957495595124</link>
       <guid isPermaLink="true">https://x.com/elonmusk/status/2127773957495595124</guid>
@@ -72,7 +94,7 @@
       <dn:dateGroup>2026-12-01</dn:dateGroup>
       <dn:theme>indigo</dn:theme>
     </item>
-    <item>
+<item>
       <title>马斯克转发：洪都拉斯总统计划为 8000 所学校接入 Starlink</title>
       <link>https://x.com/elonmusk/status/2127648715968328164</link>
       <guid isPermaLink="true">https://x.com/elonmusk/status/2127648715968328164</guid>

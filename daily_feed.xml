@@ -4,9 +4,274 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 00:01:03 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:55:45 +0800</lastBuildDate>
     <language>zh-cn</language>
     <item>
+      <title>消息称 Meta 接近敲定租赁约 375 兆瓦 TPU 及采购谷歌云，规模或达数百亿美元</title>
+      <link>https://x.com/Techmeme/status/2128212873067545035</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128212873067545035</guid>
+      <pubDate>Wed, 02 Dec 2026 19:41:03 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《Techmeme》转述彭博消息称，Meta 接近达成两项合作：一是向谷歌与黑石合资的 Crux AI 租赁约 375 兆瓦 TPU，二是采购谷歌云容量，两项交易规模都可能达到数百亿美元。帖子未披露交易是否已签署，也未给出确切金额。</p><p><strong>30 秒速读</strong></p><ul><li>消息称 Meta 接近向 Crux AI 租赁约 375 兆瓦 TPU，并采购谷歌云容量。</li><li>Crux AI 是谷歌与黑石的合资公司。</li><li>两项交易规模都可能达到数百亿美元，确切金额未披露。</li></ul><p>《Techmeme》转述彭博（Bloomberg）消息称，Meta 接近达成两项算力相关合作：一项是向谷歌与黑石合资的 Crux AI 租赁约 375 兆瓦（MW）的 TPU，另一项是采购谷歌云容量。</p><p>同一帖还写道，这两项交易的规模都可能达到数百亿美元（tens of billions）。原文没有给出更精确的金额区间，也没有说明合同是否已经签署，或租赁与云采购各自的期限。</p><p>这是对一项尚未官宣交易的媒体转述，不是公司正式公告。后续要看 Meta、谷歌或黑石是否确认交易条款，以及 375 兆瓦对应的上线节奏。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128212873067545035">原文</a></p>]]></description>
+      <dn:summary>《Techmeme》转述彭博消息称，Meta 接近达成两项合作：一是向谷歌与黑石合资的 Crux AI 租赁约 375 兆瓦 TPU，二是采购谷歌云容量，两项交易规模都可能达到数百亿美元。帖子未披露交易是否已签署，也未给出确切金额。</dn:summary>
+      <dn:tldr>消息称 Meta 接近向 Crux AI 租赁约 375 兆瓦 TPU，并采购谷歌云容量。</dn:tldr>
+      <dn:tldr>Crux AI 是谷歌与黑石的合资公司。</dn:tldr>
+      <dn:tldr>两项交易规模都可能达到数百亿美元，确切金额未披露。</dn:tldr>
+      <dn:content>《Techmeme》转述彭博（Bloomberg）消息称，Meta 接近达成两项算力相关合作：一项是向谷歌与黑石合资的 Crux AI 租赁约 375 兆瓦（MW）的 TPU，另一项是采购谷歌云容量。</dn:content>
+      <dn:content>同一帖还写道，这两项交易的规模都可能达到数百亿美元（tens of billions）。原文没有给出更精确的金额区间，也没有说明合同是否已经签署，或租赁与云采购各自的期限。</dn:content>
+      <dn:content>这是对一项尚未官宣交易的媒体转述，不是公司正式公告。后续要看 Meta、谷歌或黑石是否确认交易条款，以及 375 兆瓦对应的上线节奏。</dn:content>
+      <dn:tags>AI 基础设施</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128212873067545035</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 03:41</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>谷歌计划在佐治亚州投资 170 亿美元建设新数据中心园区</title>
+      <link>https://x.com/business/status/2128207625586164161</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128207625586164161</guid>
+      <pubDate>Wed, 02 Dec 2026 19:20:12 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：彭博报道称，谷歌计划在美国佐治亚州投资 170 亿美元建设新的数据中心园区，以扩大在该州的布局。报道同时提到，科技公司正在投入数十亿美元建设基础设施，以支持人工智能。帖子未披露园区容量、开工时间和建成时间。</p><p><strong>30 秒速读</strong></p><ul><li>谷歌计划在佐治亚州投资 170 亿美元建设新数据中心园区。</li><li>报道称此举是为扩大在该州布局，并服务人工智能基础设施需求。</li><li>园区容量、开工与建成时间未披露。</li></ul><p>彭博报道称，谷歌计划在美国佐治亚州（Georgia）投资 170 亿美元，建设一个新的数据中心园区，以扩大在该州的布局。</p><p>报道还写道，科技公司正在把数十亿美元投入基础设施建设，以支持人工智能。原文没有给出这座新园区的算力或电力容量，也没有写开工和建成时间。</p><p>目前只能确认这是媒体披露的投资计划，不是对容量或上线节奏的官方细目。后续要看谷歌是否公布选址细节和建设时间表。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128207625586164161">原文</a></p>]]></description>
+      <dn:summary>彭博报道称，谷歌计划在美国佐治亚州投资 170 亿美元建设新的数据中心园区，以扩大在该州的布局。报道同时提到，科技公司正在投入数十亿美元建设基础设施，以支持人工智能。帖子未披露园区容量、开工时间和建成时间。</dn:summary>
+      <dn:tldr>谷歌计划在佐治亚州投资 170 亿美元建设新数据中心园区。</dn:tldr>
+      <dn:tldr>报道称此举是为扩大在该州布局，并服务人工智能基础设施需求。</dn:tldr>
+      <dn:tldr>园区容量、开工与建成时间未披露。</dn:tldr>
+      <dn:content>彭博报道称，谷歌计划在美国佐治亚州（Georgia）投资 170 亿美元，建设一个新的数据中心园区，以扩大在该州的布局。</dn:content>
+      <dn:content>报道还写道，科技公司正在把数十亿美元投入基础设施建设，以支持人工智能。原文没有给出这座新园区的算力或电力容量，也没有写开工和建成时间。</dn:content>
+      <dn:content>目前只能确认这是媒体披露的投资计划，不是对容量或上线节奏的官方细目。后续要看谷歌是否公布选址细节和建设时间表。</dn:content>
+      <dn:tags>AI 基础设施</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128207625586164161</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 03:20</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>NSA 呼吁国家安全系统更快转向后量子密码</title>
+      <link>https://x.com/Techmeme/status/2128205324981240232</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128205324981240232</guid>
+      <pubDate>Wed, 02 Dec 2026 19:11:04 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《Techmeme》转述 Nextgov/FCW 报道称，美国国家安全局（NSA）呼吁国家安全系统更快转向后量子密码，理由是对手已经在收集加密数据，以便日后解密。帖子未披露具体时间表和适用范围。</p><p><strong>30 秒速读</strong></p><ul><li>NSA 呼吁国家安全系统更快转向后量子密码。</li><li>理由是对手已在收集加密数据，以便日后解密。</li><li>具体时间表和适用范围未披露。</li></ul><p>《Techmeme》转述 Nextgov/FCW 报道称，美国国家安全局（NSA）呼吁国家安全系统更快转向后量子密码（post-quantum cryptography）。</p><p>报道给出的理由是：对手已经在收集加密数据，以便在将来解密。原文没有写迁移截止日期，也没有列出适用的系统范围或推荐算法。</p><p>这是对一项安全政策呼吁的媒体转述。后续要看 NSA 是否公布更明确的时间表，以及其他联邦机构是否跟进。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128205324981240232">原文</a></p>]]></description>
+      <dn:summary>《Techmeme》转述 Nextgov/FCW 报道称，美国国家安全局（NSA）呼吁国家安全系统更快转向后量子密码，理由是对手已经在收集加密数据，以便日后解密。帖子未披露具体时间表和适用范围。</dn:summary>
+      <dn:tldr>NSA 呼吁国家安全系统更快转向后量子密码。</dn:tldr>
+      <dn:tldr>理由是对手已在收集加密数据，以便日后解密。</dn:tldr>
+      <dn:tldr>具体时间表和适用范围未披露。</dn:tldr>
+      <dn:content>《Techmeme》转述 Nextgov/FCW 报道称，美国国家安全局（NSA）呼吁国家安全系统更快转向后量子密码（post-quantum cryptography）。</dn:content>
+      <dn:content>报道给出的理由是：对手已经在收集加密数据，以便在将来解密。原文没有写迁移截止日期，也没有列出适用的系统范围或推荐算法。</dn:content>
+      <dn:content>这是对一项安全政策呼吁的媒体转述。后续要看 NSA 是否公布更明确的时间表，以及其他联邦机构是否跟进。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128205324981240232</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 03:11</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>黄仁勋结束近 12 小时听证，美司法部长称英伟达不是调查对象</title>
+      <link>https://x.com/business/status/2128205091987435809</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128205091987435809</guid>
+      <pubDate>Wed, 02 Dec 2026 19:10:08 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：彭博引述美国司法部长托德·布兰奇称，英伟达不是司法部任何一项潜在非法芯片销售调查的对象。路透称，黄仁勋在华盛顿出席 GTC 的前一天，刚就公司 AI 芯片流入中国的担忧接受议员近 12 小时问询；鲁比奥则表示英伟达已向美国政府表明将配合调查。TechCrunch 还称，黄仁勋在闭门听证中承认存在芯片流入中国的情况，并称 JD·万斯曾向英伟达董事会施压，要求恢复他的职务。各帖均未披露调查范围和听证记录全文。</p><p><strong>30 秒速读</strong></p><ul><li>美国司法部长布兰奇称，英伟达不是潜在非法芯片销售调查的对象。</li><li>路透称黄仁勋在出席 GTC 前一天接受了近 12 小时问询，鲁比奥称英伟达将配合调查。</li><li>TechCrunch 称他承认存在芯片流入中国，并提及万斯向董事会施压；细节未披露。</li></ul><p>彭博报道称，美国司法部长托德·布兰奇（Todd Blanche）表示，英伟达不是司法部任何一项潜在非法芯片销售调查的对象。</p><p>路透则写道，英伟达首席执行官黄仁勋在华盛顿出席了公司的 GTC 开发者大会，此前一天，他刚因外界担忧公司 AI 芯片流入中国，接受美国议员近 12 小时问询。路透另引述美国国务卿鲁比奥（Rubio）的话说，英伟达已向美国政府表示将配合调查。</p><p>TechCrunch 的帖子进一步称，黄仁勋在这 12 小时闭门听证中承认存在芯片流入中国（chip diversion to China）的情况，并作证称 JD·万斯曾向英伟达董事会施压，要求恢复他的职务。原文没有解释“恢复职务”的具体指向，也没有公布听证记录。</p><p>上述说法分别来自彭博、路透和 TechCrunch 的公开帖，细节并不完整，也尚未见到官方听证记录。后续要看调查口径是否与“不是调查对象”的表述一致，以及是否出现更多可核对的正式文件。</p><p>来源：Bloomberg、Reuters、TechCrunch　<a href="https://x.com/business/status/2128205091987435809">原文</a></p>]]></description>
+      <dn:summary>彭博引述美国司法部长托德·布兰奇称，英伟达不是司法部任何一项潜在非法芯片销售调查的对象。路透称，黄仁勋在华盛顿出席 GTC 的前一天，刚就公司 AI 芯片流入中国的担忧接受议员近 12 小时问询；鲁比奥则表示英伟达已向美国政府表明将配合调查。TechCrunch 还称，黄仁勋在闭门听证中承认存在芯片流入中国的情况，并称 JD·万斯曾向英伟达董事会施压，要求恢复他的职务。各帖均未披露调查范围和听证记录全文。</dn:summary>
+      <dn:tldr>美国司法部长布兰奇称，英伟达不是潜在非法芯片销售调查的对象。</dn:tldr>
+      <dn:tldr>路透称黄仁勋在出席 GTC 前一天接受了近 12 小时问询，鲁比奥称英伟达将配合调查。</dn:tldr>
+      <dn:tldr>TechCrunch 称他承认存在芯片流入中国，并提及万斯向董事会施压；细节未披露。</dn:tldr>
+      <dn:content>彭博报道称，美国司法部长托德·布兰奇（Todd Blanche）表示，英伟达不是司法部任何一项潜在非法芯片销售调查的对象。</dn:content>
+      <dn:content>路透则写道，英伟达首席执行官黄仁勋在华盛顿出席了公司的 GTC 开发者大会，此前一天，他刚因外界担忧公司 AI 芯片流入中国，接受美国议员近 12 小时问询。路透另引述美国国务卿鲁比奥（Rubio）的话说，英伟达已向美国政府表示将配合调查。</dn:content>
+      <dn:content>TechCrunch 的帖子进一步称，黄仁勋在这 12 小时闭门听证中承认存在芯片流入中国（chip diversion to China）的情况，并作证称 JD·万斯曾向英伟达董事会施压，要求恢复他的职务。原文没有解释“恢复职务”的具体指向，也没有公布听证记录。</dn:content>
+      <dn:content>上述说法分别来自彭博、路透和 TechCrunch 的公开帖，细节并不完整，也尚未见到官方听证记录。后续要看调查口径是否与“不是调查对象”的表述一致，以及是否出现更多可核对的正式文件。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>重磅头条</dn:importance>
+      <dn:source>Bloomberg、Reuters、TechCrunch</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128205091987435809</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 03:10</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>美三机构称 AI 公司披露的密码学发现暂不构成即时普遍威胁</title>
+      <link>https://x.com/Techmeme/status/2128202966381555952</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128202966381555952</guid>
+      <pubDate>Wed, 02 Dec 2026 19:01:41 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《Techmeme》转述 The Record 报道称，美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）和白宫国家网络总监办公室（ONCD）表示，美国 AI 公司披露了一些会影响现有部分密码技术的发现，但这些发现并不构成“即时且普遍的威胁”。帖子未披露涉及的算法和公司名单。</p><p><strong>30 秒速读</strong></p><ul><li>NSA、CISA 与 ONCD 回应美国 AI 公司披露的密码学发现。</li><li>三机构称这些发现会影响现有部分密码技术，但暂不构成即时且普遍的威胁。</li><li>涉及的算法和公司名单未披露。</li></ul><p>《Techmeme》转述 The Record 报道称，美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）和白宫国家网络总监办公室（ONCD）联合作出说明。</p><p>三家机构表示，美国 AI 公司披露了一些会影响现有部分密码技术的发现，但这些发现并不构成“即时且普遍的威胁”（an immediate and widespread threat）。原文没有点名涉及哪些公司，也没有写出受影响的具体算法。</p><p>这是对安全影响的官方口径转述，不是某项标准作废的声明。后续要看完整说明，以及是否会因此调整现有密码迁移安排。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128202966381555952">原文</a></p>]]></description>
+      <dn:summary>《Techmeme》转述 The Record 报道称，美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）和白宫国家网络总监办公室（ONCD）表示，美国 AI 公司披露了一些会影响现有部分密码技术的发现，但这些发现并不构成“即时且普遍的威胁”。帖子未披露涉及的算法和公司名单。</dn:summary>
+      <dn:tldr>NSA、CISA 与 ONCD 回应美国 AI 公司披露的密码学发现。</dn:tldr>
+      <dn:tldr>三机构称这些发现会影响现有部分密码技术，但暂不构成即时且普遍的威胁。</dn:tldr>
+      <dn:tldr>涉及的算法和公司名单未披露。</dn:tldr>
+      <dn:content>《Techmeme》转述 The Record 报道称，美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）和白宫国家网络总监办公室（ONCD）联合作出说明。</dn:content>
+      <dn:content>三家机构表示，美国 AI 公司披露了一些会影响现有部分密码技术的发现，但这些发现并不构成“即时且普遍的威胁”（an immediate and widespread threat）。原文没有点名涉及哪些公司，也没有写出受影响的具体算法。</dn:content>
+      <dn:content>这是对安全影响的官方口径转述，不是某项标准作废的声明。后续要看完整说明，以及是否会因此调整现有密码迁移安排。</dn:content>
+      <dn:tags>AI 安全</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128202966381555952</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 03:01</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>谷歌发布 Gemini 4 Live，称比 Gemini 3.8 Live 快 3 倍以上</title>
+      <link>https://x.com/Techmeme/status/2128178917530083550</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128178917530083550</guid>
+      <pubDate>Wed, 02 Dec 2026 17:26:08 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《Techmeme》转述谷歌消息称，谷歌发布 Gemini 4 Live，并称其速度比 Gemini 3.8 Live 快 3 倍以上；同时发布的 Gemini 4 Live Translate 将初始翻译延迟缩短近一半。帖子未披露适用场景、价格和上线范围。</p><p><strong>30 秒速读</strong></p><ul><li>谷歌发布 Gemini 4 Live，称速度比 Gemini 3.8 Live 快 3 倍以上。</li><li>Gemini 4 Live Translate 将初始翻译延迟缩短近一半。</li><li>价格、适用场景和上线范围未披露。</li></ul><p>《Techmeme》转述谷歌的消息称，谷歌发布了 Gemini 4 Live，并表示它比 Gemini 3.8 Live 快 3 倍以上。</p><p>同一帖还提到 Gemini 4 Live Translate，称其把初始翻译延迟缩短了近一半。原文没有给出测试条件和对比基准的更多细节，也没有写价格、开放地区和适用产品。</p><p>这是公司发布口径的媒体转述。后续要看谷歌官方公告是否补充评测数据、上线时间和获取方式。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128178917530083550">原文</a></p>]]></description>
+      <dn:summary>《Techmeme》转述谷歌消息称，谷歌发布 Gemini 4 Live，并称其速度比 Gemini 3.8 Live 快 3 倍以上；同时发布的 Gemini 4 Live Translate 将初始翻译延迟缩短近一半。帖子未披露适用场景、价格和上线范围。</dn:summary>
+      <dn:tldr>谷歌发布 Gemini 4 Live，称速度比 Gemini 3.8 Live 快 3 倍以上。</dn:tldr>
+      <dn:tldr>Gemini 4 Live Translate 将初始翻译延迟缩短近一半。</dn:tldr>
+      <dn:tldr>价格、适用场景和上线范围未披露。</dn:tldr>
+      <dn:content>《Techmeme》转述谷歌的消息称，谷歌发布了 Gemini 4 Live，并表示它比 Gemini 3.8 Live 快 3 倍以上。</dn:content>
+      <dn:content>同一帖还提到 Gemini 4 Live Translate，称其把初始翻译延迟缩短了近一半。原文没有给出测试条件和对比基准的更多细节，也没有写价格、开放地区和适用产品。</dn:content>
+      <dn:content>这是公司发布口径的媒体转述。后续要看谷歌官方公告是否补充评测数据、上线时间和获取方式。</dn:content>
+      <dn:tags>多模态</dn:tags>
+      <dn:importance>重磅发布</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128178917530083550</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 01:26</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>美国会银行委员会：卢特尼克 12 月 17 日将闭门听证英伟达芯片出口</title>
+      <link>https://x.com/Techmeme/status/2128174040657576361</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128174040657576361</guid>
+      <pubDate>Wed, 02 Dec 2026 17:06:45 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《Techmeme》转述 CNBC 报道称，美国参议院银行委员会表示，商务部长霍华德·卢特尼克将于 12 月 17 日就英伟达芯片出口问题进行闭门听证。彭博也报道，卢特尼克将于当天就“英伟达丑闻”接受议员问询。各帖均未披露具体议程。</p><p><strong>30 秒速读</strong></p><ul><li>参议院银行委员会称，商务部长卢特尼克将于 12 月 17 日闭门听证英伟达芯片出口。</li><li>彭博称这次安排是就“英伟达丑闻”接受议员问询。</li><li>具体议程未披露。</li></ul><p>《Techmeme》转述 CNBC 报道称，美国参议院银行委员会表示，商务部长霍华德·卢特尼克（Howard Lutnick）将于 12 月 17 日，就英伟达芯片出口问题进行闭门听证。</p><p>彭博也报道了同一安排，并写到卢特尼克将于当天就“英伟达丑闻”（Nvidia scandal）接受议员问询。两则帖子都没有列出听证议程，也没有说明哪些材料会被公开。</p><p>目前只能确认这是国会侧公布的时间安排。后续要看 12 月 17 日之后是否出现可核对的公开说明。</p><p>来源：Techmeme、Bloomberg　<a href="https://x.com/Techmeme/status/2128174040657576361">原文</a></p>]]></description>
+      <dn:summary>《Techmeme》转述 CNBC 报道称，美国参议院银行委员会表示，商务部长霍华德·卢特尼克将于 12 月 17 日就英伟达芯片出口问题进行闭门听证。彭博也报道，卢特尼克将于当天就“英伟达丑闻”接受议员问询。各帖均未披露具体议程。</dn:summary>
+      <dn:tldr>参议院银行委员会称，商务部长卢特尼克将于 12 月 17 日闭门听证英伟达芯片出口。</dn:tldr>
+      <dn:tldr>彭博称这次安排是就“英伟达丑闻”接受议员问询。</dn:tldr>
+      <dn:tldr>具体议程未披露。</dn:tldr>
+      <dn:content>《Techmeme》转述 CNBC 报道称，美国参议院银行委员会表示，商务部长霍华德·卢特尼克（Howard Lutnick）将于 12 月 17 日，就英伟达芯片出口问题进行闭门听证。</dn:content>
+      <dn:content>彭博也报道了同一安排，并写到卢特尼克将于当天就“英伟达丑闻”（Nvidia scandal）接受议员问询。两则帖子都没有列出听证议程，也没有说明哪些材料会被公开。</dn:content>
+      <dn:content>目前只能确认这是国会侧公布的时间安排。后续要看 12 月 17 日之后是否出现可核对的公开说明。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme、Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128174040657576361</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 01:06</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>消息称中国公司把英伟达桌面芯片组网，用于训练小模型</title>
+      <link>https://x.com/theinformation/status/2128172498919297075</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128172498919297075</guid>
+      <pubDate>Wed, 02 Dec 2026 17:00:37 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》称，字节跳动等中国公司发现，把大量英伟达桌面芯片连接起来，可以训练小型 AI 模型。这一做法出现在华盛顿限制中国公司通过海外数据中心获取先进 AI 芯片之际。Techmeme 转述同一报道时还提到，相关方案包括组网符合出口规定的 RTX Pro 5500 等桌面 GPU。组网规模和训练效果未披露。</p><p><strong>30 秒速读</strong></p><ul><li>《The Information》称，字节跳动等中国公司正把大量英伟达桌面芯片组网，用于训练小模型。</li><li>背景是美国限制中国公司通过海外数据中心获取先进 AI 芯片。</li><li>Techmeme 提到方案包括符合出口规定的 RTX Pro 5500；规模和效果未披露。</li></ul><p>《The Information》写道，字节跳动和其他中国公司发现，把大量英伟达桌面芯片连接起来，可以训练小型 AI 模型。报道把这一做法放在华盛顿限制中国公司通过海外数据中心获取先进 AI 芯片的背景之下。</p><p>《Techmeme》转述同一报道时补充称，中国公司正在考虑将符合美国出口规定的英伟达桌面 GPU（例如 RTX Pro 5500）组网，作为训练算力的备选方案。原文没有给出组网规模、能训练多大的模型，也没有写实际效果。</p><p>这是对规避路径的媒体转述，不是官方许可或禁令文本的变更。后续要看完整报道是否给出可核对的部署规模，以及出口规则是否被进一步收紧。</p><p>来源：The Information、Techmeme　<a href="https://x.com/theinformation/status/2128172498919297075">原文</a></p>]]></description>
+      <dn:summary>《The Information》称，字节跳动等中国公司发现，把大量英伟达桌面芯片连接起来，可以训练小型 AI 模型。这一做法出现在华盛顿限制中国公司通过海外数据中心获取先进 AI 芯片之际。Techmeme 转述同一报道时还提到，相关方案包括组网符合出口规定的 RTX Pro 5500 等桌面 GPU。组网规模和训练效果未披露。</dn:summary>
+      <dn:tldr>《The Information》称，字节跳动等中国公司正把大量英伟达桌面芯片组网，用于训练小模型。</dn:tldr>
+      <dn:tldr>背景是美国限制中国公司通过海外数据中心获取先进 AI 芯片。</dn:tldr>
+      <dn:tldr>Techmeme 提到方案包括符合出口规定的 RTX Pro 5500；规模和效果未披露。</dn:tldr>
+      <dn:content>《The Information》写道，字节跳动和其他中国公司发现，把大量英伟达桌面芯片连接起来，可以训练小型 AI 模型。报道把这一做法放在华盛顿限制中国公司通过海外数据中心获取先进 AI 芯片的背景之下。</dn:content>
+      <dn:content>《Techmeme》转述同一报道时补充称，中国公司正在考虑将符合美国出口规定的英伟达桌面 GPU（例如 RTX Pro 5500）组网，作为训练算力的备选方案。原文没有给出组网规模、能训练多大的模型，也没有写实际效果。</dn:content>
+      <dn:content>这是对规避路径的媒体转述，不是官方许可或禁令文本的变更。后续要看完整报道是否给出可核对的部署规模，以及出口规则是否被进一步收紧。</dn:content>
+      <dn:tags>芯片算力</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>The Information、Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128172498919297075</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 01:00</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>独家：特斯拉与英特尔谈代工，以防 Terafab 赶不上时间表</title>
+      <link>https://x.com/theinformation/status/2128168584144683470</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128168584144683470</guid>
+      <pubDate>Wed, 02 Dec 2026 16:45:04 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》独家报道称，特斯拉已与英特尔接触，讨论由英特尔代工厂生产其 AI 芯片，作为 Terafab 无法赶上马斯克激进时间表时的备选。报道还称，这家 SpaceX 与特斯拉的合资项目目标是在明年年中进入试产。原文提到芯片工厂通常需要更长时间，但具体周期未完整披露。</p><p><strong>30 秒速读</strong></p><ul><li>独家消息称，特斯拉已与英特尔讨论由其代工厂生产 AI 芯片。</li><li>这是 Terafab 若赶不上马斯克时间表时的备选方案。</li><li>合资项目目标是明年年中试产，完整建设周期未披露。</li></ul><p>《The Information》的独家报道称，特斯拉已与英特尔举行会谈，讨论由英特尔的代工厂生产特斯拉的 AI 芯片。报道把这看作一项备选安排，用于应对 Terafab 无法赶上马斯克激进时间表的情况。</p><p>同一帖还写道，这家 SpaceX 与特斯拉的合资项目，目标是在明年年中进入试产。原文随后提到，芯片工厂通常需要更长时间，但帖子在此处截断，没有给出完整的周期说明。</p><p>目前只能确认这是媒体独家报道中的接触和目标时间，不是已经敲定的代工合同。后续要看特斯拉、英特尔或 Terafab 是否作出正式说明。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128168584144683470">原文</a></p>]]></description>
+      <dn:summary>《The Information》独家报道称，特斯拉已与英特尔接触，讨论由英特尔代工厂生产其 AI 芯片，作为 Terafab 无法赶上马斯克激进时间表时的备选。报道还称，这家 SpaceX 与特斯拉的合资项目目标是在明年年中进入试产。原文提到芯片工厂通常需要更长时间，但具体周期未完整披露。</dn:summary>
+      <dn:tldr>独家消息称，特斯拉已与英特尔讨论由其代工厂生产 AI 芯片。</dn:tldr>
+      <dn:tldr>这是 Terafab 若赶不上马斯克时间表时的备选方案。</dn:tldr>
+      <dn:tldr>合资项目目标是明年年中试产，完整建设周期未披露。</dn:tldr>
+      <dn:content>《The Information》的独家报道称，特斯拉已与英特尔举行会谈，讨论由英特尔的代工厂生产特斯拉的 AI 芯片。报道把这看作一项备选安排，用于应对 Terafab 无法赶上马斯克激进时间表的情况。</dn:content>
+      <dn:content>同一帖还写道，这家 SpaceX 与特斯拉的合资项目，目标是在明年年中进入试产。原文随后提到，芯片工厂通常需要更长时间，但帖子在此处截断，没有给出完整的周期说明。</dn:content>
+      <dn:content>目前只能确认这是媒体独家报道中的接触和目标时间，不是已经敲定的代工合同。后续要看特斯拉、英特尔或 Terafab 是否作出正式说明。</dn:content>
+      <dn:tags>半导体制造</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128168584144683470</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 00:45</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>独家：OpenAI 警告研究人员勿用 AI 从事因数分解等密码学问题</title>
+      <link>https://x.com/theinformation/status/2128164816128745570</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128164816128745570</guid>
+      <pubDate>Wed, 02 Dec 2026 16:30:06 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》独家报道称，OpenAI 正在警告研究人员，不要使用人工智能（包括仅向员工开放的模型）去研究整数分解、离散对数以及其他有助于保护信息的数学问题。报道还称，该公司的密码学研究将按“知情需要”原则管理。具体制度细节未完整披露。</p><p><strong>30 秒速读</strong></p><ul><li>OpenAI 警告研究人员不要用 AI 研究整数分解、离散对数等密码学相关数学问题。</li><li>限制范围包括仅向员工开放的模型。</li><li>公司密码学研究将按“知情需要”管理，更多细节未完整披露。</li></ul><p>《The Information》独家报道称，OpenAI 正在警告研究人员，不要使用人工智能去研究整数分解、离散对数，以及其他有助于保护信息安全的数学问题。报道明确提到，这一限制也包括仅向该公司员工开放的模型。</p><p>同一帖还写道，该公司的密码学研究将按“知情需要”（need-to-know）原则管理。原文在此处截断，没有完整说明具体审批流程或适用范围。</p><p>这是对一项内部研究限制的媒体转述，不是标准机构发布的新禁令。后续要看完整报道，以及 OpenAI 是否公开相关政策文本。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128164816128745570">原文</a></p>]]></description>
+      <dn:summary>《The Information》独家报道称，OpenAI 正在警告研究人员，不要使用人工智能（包括仅向员工开放的模型）去研究整数分解、离散对数以及其他有助于保护信息的数学问题。报道还称，该公司的密码学研究将按“知情需要”原则管理。具体制度细节未完整披露。</dn:summary>
+      <dn:tldr>OpenAI 警告研究人员不要用 AI 研究整数分解、离散对数等密码学相关数学问题。</dn:tldr>
+      <dn:tldr>限制范围包括仅向员工开放的模型。</dn:tldr>
+      <dn:tldr>公司密码学研究将按“知情需要”管理，更多细节未完整披露。</dn:tldr>
+      <dn:content>《The Information》独家报道称，OpenAI 正在警告研究人员，不要使用人工智能去研究整数分解、离散对数，以及其他有助于保护信息安全的数学问题。报道明确提到，这一限制也包括仅向该公司员工开放的模型。</dn:content>
+      <dn:content>同一帖还写道，该公司的密码学研究将按“知情需要”（need-to-know）原则管理。原文在此处截断，没有完整说明具体审批流程或适用范围。</dn:content>
+      <dn:content>这是对一项内部研究限制的媒体转述，不是标准机构发布的新禁令。后续要看完整报道，以及 OpenAI 是否公开相关政策文本。</dn:content>
+      <dn:tags>AI 安全</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128164816128745570</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 00:30</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>亚马逊云与 Anthropic：企业可首次在自有数据中心运行 Claude</title>
+      <link>https://x.com/Techmeme/status/2128161285468807213</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128161285468807213</guid>
+      <pubDate>Wed, 02 Dec 2026 16:16:04 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《Techmeme》转述 TechCrunch 报道称，亚马逊云科技（AWS）与 Anthropic 表示，企业客户将首次能够在自己的数据中心运行 Claude，并可通过 AWS 的 AI Factories 和 Bedrock 使用。帖子未披露价格、开放时间和地区范围。</p><p><strong>30 秒速读</strong></p><ul><li>AWS 与 Anthropic 称，企业将首次能在自有数据中心运行 Claude。</li><li>该能力将通过 AWS 的 AI Factories 和 Bedrock 提供。</li><li>价格、开放时间和地区范围未披露。</li></ul><p>《Techmeme》转述 TechCrunch 报道称，亚马逊云科技（AWS）与 Anthropic 表示，企业客户将首次能够在自己的数据中心运行 Claude。</p><p>报道称，这一能力将通过 AWS 的 AI Factories 和 Bedrock 提供。原文没有写价格、开放时间、可部署的地区，也没有说明客户需要满足哪些条件。</p><p>这是对一项企业部署能力的发布口径转述。后续要看 AWS 或 Anthropic 的正式公告是否补充上线细节。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128161285468807213">原文</a></p>]]></description>
+      <dn:summary>《Techmeme》转述 TechCrunch 报道称，亚马逊云科技（AWS）与 Anthropic 表示，企业客户将首次能够在自己的数据中心运行 Claude，并可通过 AWS 的 AI Factories 和 Bedrock 使用。帖子未披露价格、开放时间和地区范围。</dn:summary>
+      <dn:tldr>AWS 与 Anthropic 称，企业将首次能在自有数据中心运行 Claude。</dn:tldr>
+      <dn:tldr>该能力将通过 AWS 的 AI Factories 和 Bedrock 提供。</dn:tldr>
+      <dn:tldr>价格、开放时间和地区范围未披露。</dn:tldr>
+      <dn:content>《Techmeme》转述 TechCrunch 报道称，亚马逊云科技（AWS）与 Anthropic 表示，企业客户将首次能够在自己的数据中心运行 Claude。</dn:content>
+      <dn:content>报道称，这一能力将通过 AWS 的 AI Factories 和 Bedrock 提供。原文没有写价格、开放时间、可部署的地区，也没有说明客户需要满足哪些条件。</dn:content>
+      <dn:content>这是对一项企业部署能力的发布口径转述。后续要看 AWS 或 Anthropic 的正式公告是否补充上线细节。</dn:content>
+      <dn:tags>AI 基础设施</dn:tags>
+      <dn:importance>重磅发布</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128161285468807213</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 00:16</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>独家：Anthropic 据报以 4 亿美元收购 Coefficient Bio</title>
+      <link>https://x.com/theinformation/status/2128157341937807500</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128157341937807500</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:24 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》独家报道称，Anthropic 据报以 4 亿美元收购药物创业公司 Coefficient Bio，以推动让 Claude 在生物学上“比人类更好”。报道还称，该公司现在需要生物科技企业的专有数据，但许多企业拒绝出售。交易是否已经完成，原文未披露。</p><p><strong>30 秒速读</strong></p><ul><li>独家消息称，Anthropic 据报以 4 亿美元收购 Coefficient Bio。</li><li>目的是推动 Claude 在生物学上“比人类更好”。</li><li>报道称许多生物科技企业拒绝出售专有数据；交易是否完成未披露。</li></ul><p>《The Information》的独家报道称，Anthropic 据报以 4 亿美元收购药物创业公司 Coefficient Bio。报道把这项交易与 Anthropic 推动让 Claude 在生物学上“比人类更好”（better than humans at biology）的目标联系起来。</p><p>同一帖还写道，该公司现在需要生物科技企业的专有数据，但许多企业拒绝出售。原文没有说明 4 亿美元的交易是否已经交割，也没有列出拒绝提供数据的企业名单。</p><p>这是带有“据报”表述的独家报道，不是公司官方公告。后续要看 Anthropic 或 Coefficient Bio 是否确认交易，以及合作数据安排是否公开。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128157341937807500">原文</a></p>]]></description>
+      <dn:summary>《The Information》独家报道称，Anthropic 据报以 4 亿美元收购药物创业公司 Coefficient Bio，以推动让 Claude 在生物学上“比人类更好”。报道还称，该公司现在需要生物科技企业的专有数据，但许多企业拒绝出售。交易是否已经完成，原文未披露。</dn:summary>
+      <dn:tldr>独家消息称，Anthropic 据报以 4 亿美元收购 Coefficient Bio。</dn:tldr>
+      <dn:tldr>目的是推动 Claude 在生物学上“比人类更好”。</dn:tldr>
+      <dn:tldr>报道称许多生物科技企业拒绝出售专有数据；交易是否完成未披露。</dn:tldr>
+      <dn:content>《The Information》的独家报道称，Anthropic 据报以 4 亿美元收购药物创业公司 Coefficient Bio。报道把这项交易与 Anthropic 推动让 Claude 在生物学上“比人类更好”（better than humans at biology）的目标联系起来。</dn:content>
+      <dn:content>同一帖还写道，该公司现在需要生物科技企业的专有数据，但许多企业拒绝出售。原文没有说明 4 亿美元的交易是否已经交割，也没有列出拒绝提供数据的企业名单。</dn:content>
+      <dn:content>这是带有“据报”表述的独家报道，不是公司官方公告。后续要看 Anthropic 或 Coefficient Bio 是否确认交易，以及合作数据安排是否公开。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128157341937807500</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 00:00</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+<item>
       <title>Anthropic 发现更快攻击 ML-KEM 与 ML-DSA 的方法，暂仅适用很大密钥</title>
       <link>https://x.com/theinformation/status/2128153511409959066</link>
       <guid isPermaLink="true">https://x.com/theinformation/status/2128153511409959066</guid>
@@ -28,7 +293,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>杰夫·迪恩创办的 Discovery Loop 获 12 亿美元种子轮融资</title>
       <link>https://x.com/Techmeme/status/2128149699719041241</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128149699719041241</guid>
@@ -50,7 +315,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-    <item>
+<item>
       <title>荷兰首相批评美国拟议对华出口限制，称将减少阿斯麦对华销售</title>
       <link>https://x.com/business/status/2128147218410488187</link>
       <guid isPermaLink="true">https://x.com/business/status/2128147218410488187</guid>
@@ -72,7 +337,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>cyan</dn:theme>
     </item>
-    <item>
+<item>
       <title>Vistra 与 KKR 等将在西得州建设 23 亿美元、约 1.2 吉瓦电力数据中心</title>
       <link>https://x.com/Techmeme/status/2128146211194740899</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128146211194740899</guid>
@@ -94,7 +359,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>独家：OpenAI 与博通设计 Jalapeño 芯片，正洽谈放入 1.2 吉瓦数据中心</title>
       <link>https://x.com/theinformation/status/2128144116001181780</link>
       <guid isPermaLink="true">https://x.com/theinformation/status/2128144116001181780</guid>
@@ -116,7 +381,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>《The Information》：OpenAI 预计未来两年将消耗 850 亿美元现金</title>
       <link>https://x.com/theinformation/status/2128134625146855762</link>
       <guid isPermaLink="true">https://x.com/theinformation/status/2128134625146855762</guid>
@@ -182,7 +447,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>Motional 与 Uber 在拉斯维加斯推出全无人驾驶出租车，使用现代 Ioniq 5</title>
       <link>https://x.com/Techmeme/status/2128116014932234374</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128116014932234374</guid>
@@ -204,7 +469,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>美国普查局：10 月数据中心建设支出折年率达 1052 亿美元，首次破 1000 亿</title>
       <link>https://x.com/Techmeme/status/2128112734785204563</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128112734785204563</guid>
@@ -449,28 +714,6 @@
       <dn:publishDate>2026.11.30 09:35</dn:publishDate>
       <dn:dateGroup>2026-11-30</dn:dateGroup>
       <dn:theme>cyan</dn:theme>
-    </item>
-<item>
-      <title>晚点独家：Liblib 母公司演语科技完成近 2 亿美元融资，估值 32 亿美元</title>
-      <link>https://x.com/latepostnews/status/2126223661166473364</link>
-      <guid isPermaLink="true">https://x.com/latepostnews/status/2126223661166473364</guid>
-      <pubDate>Fri, 27 Nov 2026 07:56:38 +0000</pubDate>
-      <category>前沿商业</category>
-      <description><![CDATA[<p><strong>摘要</strong>：《晚点 LatePost》独家了解到，Liblib 母公司演语科技（Evoken）完成新一轮近 2 亿美元融资，投后估值 32 亿美元，并在以更高估值洽谈更多融资。今年 6 月该公司刚以 20.5 亿美元估值完成 3 亿美元 B+ 轮。</p><p><strong>30 秒速读</strong></p><ul><li>演语科技新一轮融资近 2 亿美元，投后估值 32 亿美元。</li><li>今年 6 月 B+ 轮为 3 亿美元，估值 20.5 亿美元，由 Granite Asia、腾讯和顺为资本领投。</li><li>晚点称 LibTV 已成为最大收入来源，单月收入达数千万美元。</li></ul><p>《晚点 LatePost》独家了解到，图像生成社区 Liblib 的母公司演语科技（Evoken）完成新一轮近 2 亿美元融资，投后估值 32 亿美元。帖子还说，演语科技仍在以更高估值洽谈更多融资。</p><p>今年 6 月，演语科技刚以 20.5 亿美元估值完成 3 亿美元 B+ 轮融资，由 Granite Asia、腾讯和顺为资本领投。晚点称，上一轮启动谈判时，视频工具 LibTV 尚未上线，机构主要依据 Liblib 和图像设计工具 Lovart 定价；几个月后，LibTV 成为公司最大收入来源，推动单月收入达到数千万美元。不到半年，公司估值上涨了约六成。</p><p>原文没有写本轮投资方、持股变化和确切融资完成日期，“近 2 亿美元”和“数千万美元”都是约数。后续要看公司或投资方是否公布完整轮次信息。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2126223661166473364">原文</a></p>]]></description>
-      <dn:summary>《晚点 LatePost》独家了解到，Liblib 母公司演语科技（Evoken）完成新一轮近 2 亿美元融资，投后估值 32 亿美元，并在以更高估值洽谈更多融资。今年 6 月该公司刚以 20.5 亿美元估值完成 3 亿美元 B+ 轮。</dn:summary>
-      <dn:tldr>演语科技新一轮融资近 2 亿美元，投后估值 32 亿美元。</dn:tldr>
-      <dn:tldr>今年 6 月 B+ 轮为 3 亿美元，估值 20.5 亿美元，由 Granite Asia、腾讯和顺为资本领投。</dn:tldr>
-      <dn:tldr>晚点称 LibTV 已成为最大收入来源，单月收入达数千万美元。</dn:tldr>
-      <dn:content>《晚点 LatePost》独家了解到，图像生成社区 Liblib 的母公司演语科技（Evoken）完成新一轮近 2 亿美元融资，投后估值 32 亿美元。帖子还说，演语科技仍在以更高估值洽谈更多融资。</dn:content>
-      <dn:content>今年 6 月，演语科技刚以 20.5 亿美元估值完成 3 亿美元 B+ 轮融资，由 Granite Asia、腾讯和顺为资本领投。晚点称，上一轮启动谈判时，视频工具 LibTV 尚未上线，机构主要依据 Liblib 和图像设计工具 Lovart 定价；几个月后，LibTV 成为公司最大收入来源，推动单月收入达到数千万美元。不到半年，公司估值上涨了约六成。</dn:content>
-      <dn:content>原文没有写本轮投资方、持股变化和确切融资完成日期，“近 2 亿美元”和“数千万美元”都是约数。后续要看公司或投资方是否公布完整轮次信息。</dn:content>
-      <dn:tags>融资并购</dn:tags>
-      <dn:importance>行业风向</dn:importance>
-      <dn:source>晚点 LatePost</dn:source>
-      <dn:sourceUrl>https://x.com/latepostnews/status/2126223661166473364</dn:sourceUrl>
-      <dn:publishDate>2026.11.27 15:56</dn:publishDate>
-      <dn:dateGroup>2026-11-27</dn:dateGroup>
-      <dn:theme>amber</dn:theme>
     </item>
   </channel>
 </rss>
