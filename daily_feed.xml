@@ -4,8 +4,52 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Wed, 02 Dec 2026 20:21:13 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:23:41 +0800</lastBuildDate>
     <language>zh-cn</language>
+    <item>
+      <title>消息称 SpaceX 与特斯拉合资运营 Terafab，目标 1 亿平方英尺芯片厂房</title>
+      <link>https://x.com/Techmeme/status/2128129985642930511</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128129985642930511</guid>
+      <pubDate>Wed, 02 Dec 2026 14:11:41 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 转述 The Information 的消息称，SpaceX 与特斯拉正在奥斯汀以合资公司形式运营 Terafab，目标是 1 亿平方英尺芯片生产空间，并可能在 2026 年合并。帖子未披露投资额、工艺节点和具体进度。</p><p><strong>30 秒速读</strong></p><ul><li>消息称 SpaceX 与特斯拉在奥斯汀合资运营 Terafab。</li><li>目标是 1 亿平方英尺芯片生产空间。</li><li>双方可能在 2026 年合并，投资额等细节未披露。</li></ul><p>Techmeme 在 X 上转述 The Information 的消息称，SpaceX 与特斯拉正在奥斯汀以合资公司（JV）形式运营名为 Terafab 的项目，目标是拿出 1 亿平方英尺的芯片生产空间，并可能在 2026 年合并。</p><p>帖子只给出了这一组事实。厂房是否已经动工、计划生产哪类芯片、双方各自持股多少，以及合并是否已有时间表，原文都没有写。</p><p>后续要看 The Information 原文或两家公司是否公开确认。在此之前，不宜把这条消息理解成合并已经敲定，或芯片产能已经落地。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128129985642930511">原文</a></p>]]></description>
+      <dn:summary>Techmeme 转述 The Information 的消息称，SpaceX 与特斯拉正在奥斯汀以合资公司形式运营 Terafab，目标是 1 亿平方英尺芯片生产空间，并可能在 2026 年合并。帖子未披露投资额、工艺节点和具体进度。</dn:summary>
+      <dn:tldr>消息称 SpaceX 与特斯拉在奥斯汀合资运营 Terafab。</dn:tldr>
+      <dn:tldr>目标是 1 亿平方英尺芯片生产空间。</dn:tldr>
+      <dn:tldr>双方可能在 2026 年合并，投资额等细节未披露。</dn:tldr>
+      <dn:content>Techmeme 在 X 上转述 The Information 的消息称，SpaceX 与特斯拉正在奥斯汀以合资公司（JV）形式运营名为 Terafab 的项目，目标是拿出 1 亿平方英尺的芯片生产空间，并可能在 2026 年合并。</dn:content>
+      <dn:content>帖子只给出了这一组事实。厂房是否已经动工、计划生产哪类芯片、双方各自持股多少，以及合并是否已有时间表，原文都没有写。</dn:content>
+      <dn:content>后续要看 The Information 原文或两家公司是否公开确认。在此之前，不宜把这条消息理解成合并已经敲定，或芯片产能已经落地。</dn:content>
+      <dn:tags>半导体制造</dn:tags>
+      <dn:importance>重磅头条</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128129985642930511</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 22:11</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>The Information：英伟达部分高端 AI 芯片租赁价近几周最多下跌 40%</title>
+      <link>https://x.com/theinformation/status/2128127141078241615</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128127141078241615</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:23 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》称，英伟达部分最先进 AI 芯片的租赁价格近几周最多下跌 40%。若趋势持续，可能冲击英伟达定价权，并挤压为买芯片而大量举债的云厂商利润。同一账号还报道，部分多年合约价格几周内下降 30% 到 40%。</p><p><strong>30 秒速读</strong></p><ul><li>部分最先进英伟达 AI 芯片租赁价近几周最多下跌 40%。</li><li>有执行人称，部分多年合约价格在几周内下降 30% 到 40%。</li><li>若趋势持续，可能影响英伟达定价权和云厂商利润。</li></ul><p>《The Information》在 X 上写道，英伟达部分最先进 AI 芯片的租赁价格在近几周最多下跌了 40%。帖子认为，如果这一趋势持续，可能威胁英伟达的定价权，并挤压那些为购买英伟达芯片而大量借贷的云服务商的利润。</p><p>同一账号稍早的独家帖还提到，一名推理服务商高管称，部分最先进服务器芯片的多年合约租赁价格在几周内下降了 30% 到 40%。两帖都没有列出具体芯片型号、样本范围和起始价格。</p><p>目前看到的是租赁市场价格的快速变动，不是英伟达官方调价公告。后续要看跌势是否持续，以及对云厂商资本开支的实际影响。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128127141078241615">原文</a></p>]]></description>
+      <dn:summary>《The Information》称，英伟达部分最先进 AI 芯片的租赁价格近几周最多下跌 40%。若趋势持续，可能冲击英伟达定价权，并挤压为买芯片而大量举债的云厂商利润。同一账号还报道，部分多年合约价格几周内下降 30% 到 40%。</dn:summary>
+      <dn:tldr>部分最先进英伟达 AI 芯片租赁价近几周最多下跌 40%。</dn:tldr>
+      <dn:tldr>有执行人称，部分多年合约价格在几周内下降 30% 到 40%。</dn:tldr>
+      <dn:tldr>若趋势持续，可能影响英伟达定价权和云厂商利润。</dn:tldr>
+      <dn:content>《The Information》在 X 上写道，英伟达部分最先进 AI 芯片的租赁价格在近几周最多下跌了 40%。帖子认为，如果这一趋势持续，可能威胁英伟达的定价权，并挤压那些为购买英伟达芯片而大量借贷的云服务商的利润。</dn:content>
+      <dn:content>同一账号稍早的独家帖还提到，一名推理服务商高管称，部分最先进服务器芯片的多年合约租赁价格在几周内下降了 30% 到 40%。两帖都没有列出具体芯片型号、样本范围和起始价格。</dn:content>
+      <dn:content>目前看到的是租赁市场价格的快速变动，不是英伟达官方调价公告。后续要看跌势是否持续，以及对云厂商资本开支的实际影响。</dn:content>
+      <dn:tags>芯片算力</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128127141078241615</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 22:00</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
     <item>
       <title>路透：美国司法部就芯片走私调查向英伟达发出传票</title>
       <link>https://x.com/Reuters/status/2128075485720506448</link>
@@ -121,6 +165,28 @@
       <dn:theme>blue</dn:theme>
     </item>
     <item>
+      <title>路透：字节、阿里、腾讯将部分 2027 年英伟达芯片预算转向本土供应商</title>
+      <link>https://x.com/Techmeme/status/2128003973844230180</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128003973844230180</guid>
+      <pubDate>Wed, 02 Dec 2026 05:50:58 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 转述路透消息称，随着美国收紧远程访问规则，腾讯、阿里巴巴和字节跳动把各自 2027 年部分英伟达芯片租赁与采购预算，转向本土供应商。帖子未说明转移比例和具体供应商。</p><p><strong>30 秒速读</strong></p><ul><li>路透称字节、阿里、腾讯调整 2027 年英伟达芯片预算。</li><li>部分租赁和采购预算转向本土供应商。</li><li>背景是美国收紧远程访问规则，比例未披露。</li></ul><p>Techmeme 转述路透消息称，腾讯、阿里巴巴和字节跳动正把各自 2027 年部分英伟达芯片的租赁和采购预算，转向本土供应商。帖子把这一调整与美国收紧远程访问规则联系起来。</p><p>原文只写了“部分”预算，没有给出转移金额、占原预算的比例，也没有点名哪些本土供应商、涉及哪一代芯片。</p><p>对国内算力采购来说，这条消息的观察点是：美国规则变化是否已经改变大厂 2027 年的下单结构。在官方或公司未确认前，不宜把“部分转向”理解成全面替代英伟达。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128003973844230180">原文</a></p>]]></description>
+      <dn:summary>Techmeme 转述路透消息称，随着美国收紧远程访问规则，腾讯、阿里巴巴和字节跳动把各自 2027 年部分英伟达芯片租赁与采购预算，转向本土供应商。帖子未说明转移比例和具体供应商。</dn:summary>
+      <dn:tldr>路透称字节、阿里、腾讯调整 2027 年英伟达芯片预算。</dn:tldr>
+      <dn:tldr>部分租赁和采购预算转向本土供应商。</dn:tldr>
+      <dn:tldr>背景是美国收紧远程访问规则，比例未披露。</dn:tldr>
+      <dn:content>Techmeme 转述路透消息称，腾讯、阿里巴巴和字节跳动正把各自 2027 年部分英伟达芯片的租赁和采购预算，转向本土供应商。帖子把这一调整与美国收紧远程访问规则联系起来。</dn:content>
+      <dn:content>原文只写了“部分”预算，没有给出转移金额、占原预算的比例，也没有点名哪些本土供应商、涉及哪一代芯片。</dn:content>
+      <dn:content>对国内算力采购来说，这条消息的观察点是：美国规则变化是否已经改变大厂 2027 年的下单结构。在官方或公司未确认前，不宜把“部分转向”理解成全面替代英伟达。</dn:content>
+      <dn:tags>芯片算力</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128003973844230180</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 13:50</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
       <title>上海交大提出 BriLLM-MetaPred：用同一演化状态做表示与预测</title>
       <link>https://x.com/jiqizhixin/status/2127970008093610299</link>
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2127970008093610299</guid>
@@ -163,6 +229,72 @@
       <dn:publishDate>2026.12.02 07:05</dn:publishDate>
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>emerald</dn:theme>
+    </item>
+    <item>
+      <title>晚点独家：腾讯混元研究总监谭旭加入智元，负责下一代具身模型</title>
+      <link>https://x.com/latepostnews/status/2127360285023625593</link>
+      <guid isPermaLink="true">https://x.com/latepostnews/status/2127360285023625593</guid>
+      <pubDate>Mon, 30 Nov 2026 11:13:11 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《晚点 LatePost》独家获悉，腾讯混元研究总监谭旭已加入智元机器人，负责下一代具身模型研发，管理约百人团队，向联合创始人姚卯青汇报。帖子回顾了他在微软、月之暗面和腾讯的研究经历。</p><p><strong>30 秒速读</strong></p><ul><li>谭旭已从腾讯混元加入智元机器人。</li><li>他负责下一代具身模型研发，管理约百人团队。</li><li>向智元联合创始人姚卯青汇报，加入时间只写“近日”。</li></ul><p>《晚点 LatePost》独家获悉，腾讯混元研究员谭旭已于近日加入具身智能公司智元机器人，负责下一代具身模型研发，管理一支约百人规模的团队，并向智元联合创始人姚卯青汇报。标题中称其为腾讯混元研究总监。</p><p>帖子介绍，谭旭此前曾任微软亚洲研究院首席研究经理、月之暗面多模态研究副总裁，长期做文本、语音、视频等多模态模型研究，研究成果引用约 3 万次。2024 年 6 月他从微软加入月之暗面，主要负责端到端语音模型；随后在腾讯混元做多模态研究，2025 年底转入前沿探索中心（后更名为 X Center）从事具身模型研究。</p><p>原文没有写他离开腾讯和入职智元的具体日期，也没有智元或腾讯的官方确认。后续要看两家公司是否回应这一人事变动。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2127360285023625593">原文</a></p>]]></description>
+      <dn:summary>《晚点 LatePost》独家获悉，腾讯混元研究总监谭旭已加入智元机器人，负责下一代具身模型研发，管理约百人团队，向联合创始人姚卯青汇报。帖子回顾了他在微软、月之暗面和腾讯的研究经历。</dn:summary>
+      <dn:tldr>谭旭已从腾讯混元加入智元机器人。</dn:tldr>
+      <dn:tldr>他负责下一代具身模型研发，管理约百人团队。</dn:tldr>
+      <dn:tldr>向智元联合创始人姚卯青汇报，加入时间只写“近日”。</dn:tldr>
+      <dn:content>《晚点 LatePost》独家获悉，腾讯混元研究员谭旭已于近日加入具身智能公司智元机器人，负责下一代具身模型研发，管理一支约百人规模的团队，并向智元联合创始人姚卯青汇报。标题中称其为腾讯混元研究总监。</dn:content>
+      <dn:content>帖子介绍，谭旭此前曾任微软亚洲研究院首席研究经理、月之暗面多模态研究副总裁，长期做文本、语音、视频等多模态模型研究，研究成果引用约 3 万次。2024 年 6 月他从微软加入月之暗面，主要负责端到端语音模型；随后在腾讯混元做多模态研究，2025 年底转入前沿探索中心（后更名为 X Center）从事具身模型研究。</dn:content>
+      <dn:content>原文没有写他离开腾讯和入职智元的具体日期，也没有智元或腾讯的官方确认。后续要看两家公司是否回应这一人事变动。</dn:content>
+      <dn:tags>组织与人事</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>晚点 LatePost</dn:source>
+      <dn:sourceUrl>https://x.com/latepostnews/status/2127360285023625593</dn:sourceUrl>
+      <dn:publishDate>2026.11.30 19:13</dn:publishDate>
+      <dn:dateGroup>2026-11-30</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>晚点：美国一个月内出台两项新规，进一步限制对华前沿科技</title>
+      <link>https://x.com/latepostnews/status/2127214985999012126</link>
+      <guid isPermaLink="true">https://x.com/latepostnews/status/2127214985999012126</guid>
+      <pubDate>Mon, 30 Nov 2026 01:35:49 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《晚点 LatePost》梳理称，美国在一个月内接连出台 COINS 实施细则和算力新规：对华受限投资领域由 3 个扩大到 6 个，并收紧远程高端算力和境外代工审查。晚点称已有正在融资的 AI 公司遇到阻力。</p><p><strong>30 秒速读</strong></p><ul><li>10 月 22 日 COINS 细则将对华受限投资领域从 3 个扩至 6 个。</li><li>11 月 19 日算力新规要求部分国家数据中心自查对华高端算力，并收紧境外代工审查。</li><li>晚点称已有正在融资的 AI 公司遇到阻力，但未举出具体公司。</li></ul><p>《晚点 LatePost》写道，一个月内美国政府连续出台两项新法规，进一步遏制中国前沿科技发展。10 月 22 日，美国财政部发布 COINS 实施细则，美国投资机构受限投资的中国前沿领域从原来的 3 个扩大到 6 个，并在人工智能中纳入部分 AI Agent、Harness 和物理 AI 等方向。</p><p>帖子称，11 月 19 日，工业与安全局（BIS）发布算力新规，要求新加坡、马来西亚、泰国、印尼和巴西的数据中心自查向中国等地区客户提供高端算力的情况，并收紧对台积电等境外代工厂的代工审查。晚点把这轮措施概括为“一管钱，二管算力”。</p><p>文中还写到，据晚点了解，已有正在融资的 AI 公司遇到阻力，但没有列出公司名称或受阻环节。这是对已公布规则的梳理，不是新的立法文本本身。后续要看细则执行范围，以及融资和市场是否出现可核对的具体案例。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2127214985999012126">原文</a></p>]]></description>
+      <dn:summary>《晚点 LatePost》梳理称，美国在一个月内接连出台 COINS 实施细则和算力新规：对华受限投资领域由 3 个扩大到 6 个，并收紧远程高端算力和境外代工审查。晚点称已有正在融资的 AI 公司遇到阻力。</dn:summary>
+      <dn:tldr>10 月 22 日 COINS 细则将对华受限投资领域从 3 个扩至 6 个。</dn:tldr>
+      <dn:tldr>11 月 19 日算力新规要求部分国家数据中心自查对华高端算力，并收紧境外代工审查。</dn:tldr>
+      <dn:tldr>晚点称已有正在融资的 AI 公司遇到阻力，但未举出具体公司。</dn:tldr>
+      <dn:content>《晚点 LatePost》写道，一个月内美国政府连续出台两项新法规，进一步遏制中国前沿科技发展。10 月 22 日，美国财政部发布 COINS 实施细则，美国投资机构受限投资的中国前沿领域从原来的 3 个扩大到 6 个，并在人工智能中纳入部分 AI Agent、Harness 和物理 AI 等方向。</dn:content>
+      <dn:content>帖子称，11 月 19 日，工业与安全局（BIS）发布算力新规，要求新加坡、马来西亚、泰国、印尼和巴西的数据中心自查向中国等地区客户提供高端算力的情况，并收紧对台积电等境外代工厂的代工审查。晚点把这轮措施概括为“一管钱，二管算力”。</dn:content>
+      <dn:content>文中还写到，据晚点了解，已有正在融资的 AI 公司遇到阻力，但没有列出公司名称或受阻环节。这是对已公布规则的梳理，不是新的立法文本本身。后续要看细则执行范围，以及融资和市场是否出现可核对的具体案例。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>晚点 LatePost</dn:source>
+      <dn:sourceUrl>https://x.com/latepostnews/status/2127214985999012126</dn:sourceUrl>
+      <dn:publishDate>2026.11.30 09:35</dn:publishDate>
+      <dn:dateGroup>2026-11-30</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>晚点独家：Liblib 母公司演语科技完成近 2 亿美元融资，估值 32 亿美元</title>
+      <link>https://x.com/latepostnews/status/2126223661166473364</link>
+      <guid isPermaLink="true">https://x.com/latepostnews/status/2126223661166473364</guid>
+      <pubDate>Fri, 27 Nov 2026 07:56:38 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《晚点 LatePost》独家了解到，Liblib 母公司演语科技（Evoken）完成新一轮近 2 亿美元融资，投后估值 32 亿美元，并在以更高估值洽谈更多融资。今年 6 月该公司刚以 20.5 亿美元估值完成 3 亿美元 B+ 轮。</p><p><strong>30 秒速读</strong></p><ul><li>演语科技新一轮融资近 2 亿美元，投后估值 32 亿美元。</li><li>今年 6 月 B+ 轮为 3 亿美元，估值 20.5 亿美元，由 Granite Asia、腾讯和顺为资本领投。</li><li>晚点称 LibTV 已成为最大收入来源，单月收入达数千万美元。</li></ul><p>《晚点 LatePost》独家了解到，图像生成社区 Liblib 的母公司演语科技（Evoken）完成新一轮近 2 亿美元融资，投后估值 32 亿美元。帖子还说，演语科技仍在以更高估值洽谈更多融资。</p><p>今年 6 月，演语科技刚以 20.5 亿美元估值完成 3 亿美元 B+ 轮融资，由 Granite Asia、腾讯和顺为资本领投。晚点称，上一轮启动谈判时，视频工具 LibTV 尚未上线，机构主要依据 Liblib 和图像设计工具 Lovart 定价；几个月后，LibTV 成为公司最大收入来源，推动单月收入达到数千万美元。不到半年，公司估值上涨了约六成。</p><p>原文没有写本轮投资方、持股变化和确切融资完成日期，“近 2 亿美元”和“数千万美元”都是约数。后续要看公司或投资方是否公布完整轮次信息。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2126223661166473364">原文</a></p>]]></description>
+      <dn:summary>《晚点 LatePost》独家了解到，Liblib 母公司演语科技（Evoken）完成新一轮近 2 亿美元融资，投后估值 32 亿美元，并在以更高估值洽谈更多融资。今年 6 月该公司刚以 20.5 亿美元估值完成 3 亿美元 B+ 轮。</dn:summary>
+      <dn:tldr>演语科技新一轮融资近 2 亿美元，投后估值 32 亿美元。</dn:tldr>
+      <dn:tldr>今年 6 月 B+ 轮为 3 亿美元，估值 20.5 亿美元，由 Granite Asia、腾讯和顺为资本领投。</dn:tldr>
+      <dn:tldr>晚点称 LibTV 已成为最大收入来源，单月收入达数千万美元。</dn:tldr>
+      <dn:content>《晚点 LatePost》独家了解到，图像生成社区 Liblib 的母公司演语科技（Evoken）完成新一轮近 2 亿美元融资，投后估值 32 亿美元。帖子还说，演语科技仍在以更高估值洽谈更多融资。</dn:content>
+      <dn:content>今年 6 月，演语科技刚以 20.5 亿美元估值完成 3 亿美元 B+ 轮融资，由 Granite Asia、腾讯和顺为资本领投。晚点称，上一轮启动谈判时，视频工具 LibTV 尚未上线，机构主要依据 Liblib 和图像设计工具 Lovart 定价；几个月后，LibTV 成为公司最大收入来源，推动单月收入达到数千万美元。不到半年，公司估值上涨了约六成。</dn:content>
+      <dn:content>原文没有写本轮投资方、持股变化和确切融资完成日期，“近 2 亿美元”和“数千万美元”都是约数。后续要看公司或投资方是否公布完整轮次信息。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>晚点 LatePost</dn:source>
+      <dn:sourceUrl>https://x.com/latepostnews/status/2126223661166473364</dn:sourceUrl>
+      <dn:publishDate>2026.11.27 15:56</dn:publishDate>
+      <dn:dateGroup>2026-11-27</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
     </item>
   </channel>
 </rss>
