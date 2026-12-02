@@ -4,9 +4,141 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Wed, 02 Dec 2026 22:23:41 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:01:03 +0800</lastBuildDate>
     <language>zh-cn</language>
     <item>
+      <title>Anthropic 发现更快攻击 ML-KEM 与 ML-DSA 的方法，暂仅适用很大密钥</title>
+      <link>https://x.com/theinformation/status/2128153511409959066</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128153511409959066</guid>
+      <pubDate>Wed, 02 Dec 2026 15:45:10 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》称，Anthropic 找到了更快攻击 ML-KEM 和 ML-DSA 这两种基于格密码的加密方法的途径。报道说，目前结果只适用于非常大的密钥，但已有密码学者认为，更广泛的突破可能性因此上升。帖子未披露具体加速倍数和密钥长度门槛。</p><p><strong>30 秒速读</strong></p><ul><li>Anthropic 发现了更快攻击 ML-KEM 与 ML-DSA 的方法。</li><li>目前结果只适用于非常大的密钥。</li><li>加速倍数和密钥长度门槛未披露。</li></ul><p>《The Information》在 X 上写道，Anthropic 找到了更快攻击 ML-KEM 和 ML-DSA 背后数学问题的方法。这两种加密方法都建立在格密码（lattice cryptography）之上。</p><p>帖子同时强调，目前的结果只适用于非常大的密钥，但一些密码学者认为，出现更广泛突破的可能性因此上升。原文没有给出相对于已有攻击的加速倍数，也没有写“非常大的密钥”对应的具体长度。</p><p>这是对一项密码分析进展的媒体转述，不是标准作废或算法被全面攻破的声明。后续要看完整技术细节，以及标准化机构是否因此调整推荐参数。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128153511409959066">原文</a></p>]]></description>
+      <dn:summary>《The Information》称，Anthropic 找到了更快攻击 ML-KEM 和 ML-DSA 这两种基于格密码的加密方法的途径。报道说，目前结果只适用于非常大的密钥，但已有密码学者认为，更广泛的突破可能性因此上升。帖子未披露具体加速倍数和密钥长度门槛。</dn:summary>
+      <dn:tldr>Anthropic 发现了更快攻击 ML-KEM 与 ML-DSA 的方法。</dn:tldr>
+      <dn:tldr>目前结果只适用于非常大的密钥。</dn:tldr>
+      <dn:tldr>加速倍数和密钥长度门槛未披露。</dn:tldr>
+      <dn:content>《The Information》在 X 上写道，Anthropic 找到了更快攻击 ML-KEM 和 ML-DSA 背后数学问题的方法。这两种加密方法都建立在格密码（lattice cryptography）之上。</dn:content>
+      <dn:content>帖子同时强调，目前的结果只适用于非常大的密钥，但一些密码学者认为，出现更广泛突破的可能性因此上升。原文没有给出相对于已有攻击的加速倍数，也没有写“非常大的密钥”对应的具体长度。</dn:content>
+      <dn:content>这是对一项密码分析进展的媒体转述，不是标准作废或算法被全面攻破的声明。后续要看完整技术细节，以及标准化机构是否因此调整推荐参数。</dn:content>
+      <dn:tags>AI 安全</dn:tags>
+      <dn:importance>科学突破</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128153511409959066</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 23:45</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>杰夫·迪恩创办的 Discovery Loop 获 12 亿美元种子轮融资</title>
+      <link>https://x.com/Techmeme/status/2128149699719041241</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128149699719041241</guid>
+      <pubDate>Wed, 02 Dec 2026 15:30:02 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 转述《金融时报》报道称，杰夫·迪恩创办的 Discovery Loop 完成 12 亿美元种子轮融资，由 Radical Ventures 领投，已雇佣 43 名员工。公司是一家公共利益公司（PBC），目标是用 AI 加速科学进展。帖子未披露估值和持股比例。</p><p><strong>30 秒速读</strong></p><ul><li>杰夫·迪恩创办的 Discovery Loop 完成 12 亿美元种子轮融资。</li><li>本轮由 Radical Ventures 领投，公司已雇佣 43 人。</li><li>公司为公共利益公司（PBC），估值等细节未披露。</li></ul><p>Techmeme 在 X 上转述《金融时报》（Financial Times）报道称，杰夫·迪恩（Jeff Dean）创办的 Discovery Loop 完成了 12 亿美元种子轮融资，由 Radical Ventures 领投，并已雇佣 43 名员工。该公司是一家公共利益公司（PBC），目标是用人工智能加速科学进展。</p><p>帖子给出了融资金额、领投方、员工人数和公司形态，但没有写估值、其他投资方名单，也没有说明这 12 亿美元是否已经到账、资金将如何使用。</p><p>这是一轮体量很大的种子融资，但目前只能看到转述中的这组数字。后续要看《金融时报》原文或公司是否公布更多条款。在此之前，不宜把“加速科学进展”理解成已经有可验证的科研成果。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128149699719041241">原文</a></p>]]></description>
+      <dn:summary>Techmeme 转述《金融时报》报道称，杰夫·迪恩创办的 Discovery Loop 完成 12 亿美元种子轮融资，由 Radical Ventures 领投，已雇佣 43 名员工。公司是一家公共利益公司（PBC），目标是用 AI 加速科学进展。帖子未披露估值和持股比例。</dn:summary>
+      <dn:tldr>杰夫·迪恩创办的 Discovery Loop 完成 12 亿美元种子轮融资。</dn:tldr>
+      <dn:tldr>本轮由 Radical Ventures 领投，公司已雇佣 43 人。</dn:tldr>
+      <dn:tldr>公司为公共利益公司（PBC），估值等细节未披露。</dn:tldr>
+      <dn:content>Techmeme 在 X 上转述《金融时报》（Financial Times）报道称，杰夫·迪恩（Jeff Dean）创办的 Discovery Loop 完成了 12 亿美元种子轮融资，由 Radical Ventures 领投，并已雇佣 43 名员工。该公司是一家公共利益公司（PBC），目标是用人工智能加速科学进展。</dn:content>
+      <dn:content>帖子给出了融资金额、领投方、员工人数和公司形态，但没有写估值、其他投资方名单，也没有说明这 12 亿美元是否已经到账、资金将如何使用。</dn:content>
+      <dn:content>这是一轮体量很大的种子融资，但目前只能看到转述中的这组数字。后续要看《金融时报》原文或公司是否公布更多条款。在此之前，不宜把“加速科学进展”理解成已经有可验证的科研成果。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128149699719041241</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 23:30</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>荷兰首相批评美国拟议对华出口限制，称将减少阿斯麦对华销售</title>
+      <link>https://x.com/business/status/2128147218410488187</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128147218410488187</guid>
+      <pubDate>Wed, 02 Dec 2026 15:20:10 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：彭博报道，荷兰首相罗布·耶滕（Rob Jetten）称，美国拟议中的出口限制将减少阿斯麦（ASML）对华销售，并批评这一做法“极不明智”。帖子未披露限制的具体条款和可能影响的金额。</p><p><strong>30 秒速读</strong></p><ul><li>荷兰首相耶滕批评美国拟议中的出口限制“极不明智”。</li><li>他表示这些限制将减少阿斯麦对华销售。</li><li>限制条款和影响金额均未披露。</li></ul><p>彭博在 X 上报道，荷兰首相罗布·耶滕（Rob Jetten）称，美国拟议中的出口限制将减少阿斯麦（ASML）对华销售，并批评这一做法“极不明智”。</p><p>帖子只转述了这一表态，没有写拟议限制涵盖哪些设备或软件、处于哪一阶段，也没有给出可能减少的对华销售额。</p><p>这是荷兰政府对一项尚未落地的美国出口限制提议的公开批评，不是已经生效的新规。后续要看美国是否正式出台相关限制，以及荷兰和阿斯麦如何回应。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128147218410488187">原文</a></p>]]></description>
+      <dn:summary>彭博报道，荷兰首相罗布·耶滕（Rob Jetten）称，美国拟议中的出口限制将减少阿斯麦（ASML）对华销售，并批评这一做法“极不明智”。帖子未披露限制的具体条款和可能影响的金额。</dn:summary>
+      <dn:tldr>荷兰首相耶滕批评美国拟议中的出口限制“极不明智”。</dn:tldr>
+      <dn:tldr>他表示这些限制将减少阿斯麦对华销售。</dn:tldr>
+      <dn:tldr>限制条款和影响金额均未披露。</dn:tldr>
+      <dn:content>彭博在 X 上报道，荷兰首相罗布·耶滕（Rob Jetten）称，美国拟议中的出口限制将减少阿斯麦（ASML）对华销售，并批评这一做法“极不明智”。</dn:content>
+      <dn:content>帖子只转述了这一表态，没有写拟议限制涵盖哪些设备或软件、处于哪一阶段，也没有给出可能减少的对华销售额。</dn:content>
+      <dn:content>这是荷兰政府对一项尚未落地的美国出口限制提议的公开批评，不是已经生效的新规。后续要看美国是否正式出台相关限制，以及荷兰和阿斯麦如何回应。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128147218410488187</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 23:20</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>Vistra 与 KKR 等将在西得州建设 23 亿美元、约 1.2 吉瓦电力数据中心</title>
+      <link>https://x.com/Techmeme/status/2128146211194740899</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128146211194740899</guid>
+      <pubDate>Wed, 02 Dec 2026 15:16:10 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 转述彭博报道称，Vistra 与 Diamondback 将联合 KKR 的 Helix，在西得州建设一座 23 亿美元的电力与数据中心综合体，目标约 1.2 吉瓦，并计划于 2029 年接入电网。帖子未披露各方持股和电力来源结构。</p><p><strong>30 秒速读</strong></p><ul><li>Vistra、Diamondback 与 KKR 的 Helix 计划在西得州建设电力与数据中心综合体。</li><li>项目金额为 23 亿美元，目标规模约 1.2 吉瓦。</li><li>计划 2029 年接入电网，持股和电源结构未披露。</li></ul><p>Techmeme 在 X 上转述彭博（Bloomberg）报道称，Vistra 与 Diamondback 联合 KKR 的 Helix，将在西得州建设一座价值 23 亿美元的电力与数据中心综合体，目标规模约 1.2 吉瓦，并计划在 2029 年接入电网。</p><p>帖子给出了投资额、功率目标和并网时间，但没有写三方各自的出资或持股比例，也没有说明电力来自天然气、可再生能源还是其他来源，以及数据中心的预定客户是谁。</p><p>项目并网要到 2029 年，目前还只是合作与目标口径。后续要看彭博原文或各方是否公布建设进度和购电安排。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128146211194740899">原文</a></p>]]></description>
+      <dn:summary>Techmeme 转述彭博报道称，Vistra 与 Diamondback 将联合 KKR 的 Helix，在西得州建设一座 23 亿美元的电力与数据中心综合体，目标约 1.2 吉瓦，并计划于 2029 年接入电网。帖子未披露各方持股和电力来源结构。</dn:summary>
+      <dn:tldr>Vistra、Diamondback 与 KKR 的 Helix 计划在西得州建设电力与数据中心综合体。</dn:tldr>
+      <dn:tldr>项目金额为 23 亿美元，目标规模约 1.2 吉瓦。</dn:tldr>
+      <dn:tldr>计划 2029 年接入电网，持股和电源结构未披露。</dn:tldr>
+      <dn:content>Techmeme 在 X 上转述彭博（Bloomberg）报道称，Vistra 与 Diamondback 联合 KKR 的 Helix，将在西得州建设一座价值 23 亿美元的电力与数据中心综合体，目标规模约 1.2 吉瓦，并计划在 2029 年接入电网。</dn:content>
+      <dn:content>帖子给出了投资额、功率目标和并网时间，但没有写三方各自的出资或持股比例，也没有说明电力来自天然气、可再生能源还是其他来源，以及数据中心的预定客户是谁。</dn:content>
+      <dn:content>项目并网要到 2029 年，目前还只是合作与目标口径。后续要看彭博原文或各方是否公布建设进度和购电安排。</dn:content>
+      <dn:tags>AI 基础设施</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128146211194740899</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 23:16</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>独家：OpenAI 与博通设计 Jalapeño 芯片，正洽谈放入 1.2 吉瓦数据中心</title>
+      <link>https://x.com/theinformation/status/2128144116001181780</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128144116001181780</guid>
+      <pubDate>Wed, 02 Dec 2026 15:07:50 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》独家报道称，OpenAI 与博通（Broadcom）设计了名为 Jalapeño 的芯片，以降低硬件成本并改善利润率。报道称，OpenAI 正在洽谈将这些芯片放入 SB Energy 位于奥斯汀附近的 1.2 吉瓦数据中心，但大规模出货要到明年晚些时候。帖子未披露工艺节点和是否已签约。</p><p><strong>30 秒速读</strong></p><ul><li>OpenAI 与博通设计了名为 Jalapeño 的自研芯片。</li><li>正洽谈将其放入 SB Energy 在奥斯汀附近的 1.2 吉瓦数据中心。</li><li>大规模出货要到明年晚些时候，具体数量未披露。</li></ul><p>《The Information》在 X 上发布独家报道称，OpenAI 与博通（Broadcom）共同设计了名为 Jalapeño 的芯片，目的是降低硬件成本并改善利润率。</p><p>同一条帖还写道，OpenAI 正在洽谈把这些芯片放入 SB Energy 位于奥斯汀附近、规模为 1.2 吉瓦的数据中心，但芯片要到明年晚些时候才会大规模出货。帖子没有写芯片的工艺节点、算力指标，也没有写洽谈是否已经签署协议。</p><p>这是媒体独家报道，不是 OpenAI 或博通的官方公告。芯片设计是否已经定型、数据中心合作能否落地，仍有待双方确认。在此之前，不宜把“正在洽谈”写成已经签约或即将大规模供货。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128144116001181780">原文</a></p>]]></description>
+      <dn:summary>《The Information》独家报道称，OpenAI 与博通（Broadcom）设计了名为 Jalapeño 的芯片，以降低硬件成本并改善利润率。报道称，OpenAI 正在洽谈将这些芯片放入 SB Energy 位于奥斯汀附近的 1.2 吉瓦数据中心，但大规模出货要到明年晚些时候。帖子未披露工艺节点和是否已签约。</dn:summary>
+      <dn:tldr>OpenAI 与博通设计了名为 Jalapeño 的自研芯片。</dn:tldr>
+      <dn:tldr>正洽谈将其放入 SB Energy 在奥斯汀附近的 1.2 吉瓦数据中心。</dn:tldr>
+      <dn:tldr>大规模出货要到明年晚些时候，具体数量未披露。</dn:tldr>
+      <dn:content>《The Information》在 X 上发布独家报道称，OpenAI 与博通（Broadcom）共同设计了名为 Jalapeño 的芯片，目的是降低硬件成本并改善利润率。</dn:content>
+      <dn:content>同一条帖还写道，OpenAI 正在洽谈把这些芯片放入 SB Energy 位于奥斯汀附近、规模为 1.2 吉瓦的数据中心，但芯片要到明年晚些时候才会大规模出货。帖子没有写芯片的工艺节点、算力指标，也没有写洽谈是否已经签署协议。</dn:content>
+      <dn:content>这是媒体独家报道，不是 OpenAI 或博通的官方公告。芯片设计是否已经定型、数据中心合作能否落地，仍有待双方确认。在此之前，不宜把“正在洽谈”写成已经签约或即将大规模供货。</dn:content>
+      <dn:tags>芯片算力</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128144116001181780</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 23:07</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>《The Information》：OpenAI 预计未来两年将消耗 850 亿美元现金</title>
+      <link>https://x.com/theinformation/status/2128134625146855762</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128134625146855762</guid>
+      <pubDate>Wed, 02 Dec 2026 14:30:08 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：《The Information》称，随着与 Anthropic 的竞争加剧，OpenAI 现在预计未来两年将消耗 850 亿美元现金。报道认为，开支上升加大了其融资和上市计划的压力。帖子未披露支出构成和融资进度。</p><p><strong>30 秒速读</strong></p><ul><li>OpenAI 预计未来两年将消耗 850 亿美元现金。</li><li>报道将这一开支与同 Anthropic 的竞争加剧联系起来。</li><li>支出构成、融资进度和上市时间表均未披露。</li></ul><p>《The Information》在 X 上写道，OpenAI 现在预计在未来两年内消耗 850 亿美元现金，并称与 Anthropic 的竞争正在加剧。</p><p>帖子认为，开支上升加大了该公司融资努力和上市目标的压力，但没有给出这 850 亿美元的分项构成，也没有写现有现金储备、已承诺融资金额或计划上市的时间窗口。</p><p>这是媒体对 OpenAI 资金规划的报道，不是公司财报或官方融资公告。后续要看 OpenAI 是否确认这一数字，以及融资能否覆盖相应开支。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128134625146855762">原文</a></p>]]></description>
+      <dn:summary>《The Information》称，随着与 Anthropic 的竞争加剧，OpenAI 现在预计未来两年将消耗 850 亿美元现金。报道认为，开支上升加大了其融资和上市计划的压力。帖子未披露支出构成和融资进度。</dn:summary>
+      <dn:tldr>OpenAI 预计未来两年将消耗 850 亿美元现金。</dn:tldr>
+      <dn:tldr>报道将这一开支与同 Anthropic 的竞争加剧联系起来。</dn:tldr>
+      <dn:tldr>支出构成、融资进度和上市时间表均未披露。</dn:tldr>
+      <dn:content>《The Information》在 X 上写道，OpenAI 现在预计在未来两年内消耗 850 亿美元现金，并称与 Anthropic 的竞争正在加剧。</dn:content>
+      <dn:content>帖子认为，开支上升加大了该公司融资努力和上市目标的压力，但没有给出这 850 亿美元的分项构成，也没有写现有现金储备、已承诺融资金额或计划上市的时间窗口。</dn:content>
+      <dn:content>这是媒体对 OpenAI 资金规划的报道，不是公司财报或官方融资公告。后续要看 OpenAI 是否确认这一数字，以及融资能否覆盖相应开支。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128134625146855762</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 22:30</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+<item>
       <title>消息称 SpaceX 与特斯拉合资运营 Terafab，目标 1 亿平方英尺芯片厂房</title>
       <link>https://x.com/Techmeme/status/2128129985642930511</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128129985642930511</guid>
@@ -28,7 +160,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>The Information：英伟达部分高端 AI 芯片租赁价近几周最多下跌 40%</title>
       <link>https://x.com/theinformation/status/2128127141078241615</link>
       <guid isPermaLink="true">https://x.com/theinformation/status/2128127141078241615</guid>
@@ -51,6 +183,50 @@
       <dn:theme>blue</dn:theme>
     </item>
     <item>
+      <title>Motional 与 Uber 在拉斯维加斯推出全无人驾驶出租车，使用现代 Ioniq 5</title>
+      <link>https://x.com/Techmeme/status/2128116014932234374</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128116014932234374</guid>
+      <pubDate>Wed, 02 Dec 2026 13:16:11 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 转述《纽约时报》报道称，Uber 与现代汽车集团控股的 Motional 在拉斯维加斯推出首个全无人驾驶商业出租车服务，车辆为现代 Ioniq 5 电动车，可通过 Uber 应用叫车。TechCrunch 也报道了同一事项。两帖都未披露车队规模和收费标准。</p><p><strong>30 秒速读</strong></p><ul><li>Motional 与 Uber 在拉斯维加斯推出全无人驾驶商业出租车。</li><li>车辆使用现代 Ioniq 5，可通过 Uber 应用叫车。</li><li>车队规模和收费标准未披露。</li></ul><p>Techmeme 在 X 上转述《纽约时报》报道称，Uber 与现代汽车集团（Hyundai Motor Group）控股的 Motional，在拉斯维加斯推出了首个全无人驾驶商业出租车服务。车辆为现代 Ioniq 5 电动车，并可通过 Uber 应用叫车。</p><p>TechCrunch 也在同一时段报道，现代汽车集团控股的自动驾驶公司 Motional 已通过 Uber，在拉斯维加斯上线全无人驾驶 Robotaxi 服务。两篇帖子都没有写投入运营的车辆数量、运营区域范围或起步价格。</p><p>“全无人驾驶”是报道中的口径，目前只能确认服务已经在拉斯维加斯通过 Uber 上线。后续要看官方公布的车队规模、是否始终无安全员，以及实际运营表现。</p><p>来源：Techmeme、TechCrunch 等 2 家　<a href="https://x.com/Techmeme/status/2128116014932234374">原文</a></p>]]></description>
+      <dn:summary>Techmeme 转述《纽约时报》报道称，Uber 与现代汽车集团控股的 Motional 在拉斯维加斯推出首个全无人驾驶商业出租车服务，车辆为现代 Ioniq 5 电动车，可通过 Uber 应用叫车。TechCrunch 也报道了同一事项。两帖都未披露车队规模和收费标准。</dn:summary>
+      <dn:tldr>Motional 与 Uber 在拉斯维加斯推出全无人驾驶商业出租车。</dn:tldr>
+      <dn:tldr>车辆使用现代 Ioniq 5，可通过 Uber 应用叫车。</dn:tldr>
+      <dn:tldr>车队规模和收费标准未披露。</dn:tldr>
+      <dn:content>Techmeme 在 X 上转述《纽约时报》报道称，Uber 与现代汽车集团（Hyundai Motor Group）控股的 Motional，在拉斯维加斯推出了首个全无人驾驶商业出租车服务。车辆为现代 Ioniq 5 电动车，并可通过 Uber 应用叫车。</dn:content>
+      <dn:content>TechCrunch 也在同一时段报道，现代汽车集团控股的自动驾驶公司 Motional 已通过 Uber，在拉斯维加斯上线全无人驾驶 Robotaxi 服务。两篇帖子都没有写投入运营的车辆数量、运营区域范围或起步价格。</dn:content>
+      <dn:content>“全无人驾驶”是报道中的口径，目前只能确认服务已经在拉斯维加斯通过 Uber 上线。后续要看官方公布的车队规模、是否始终无安全员，以及实际运营表现。</dn:content>
+      <dn:tags>机器人</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme、TechCrunch 等 2 家</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128116014932234374</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 21:16</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>美国普查局：10 月数据中心建设支出折年率达 1052 亿美元，首次破 1000 亿</title>
+      <link>https://x.com/Techmeme/status/2128112734785204563</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128112734785204563</guid>
+      <pubDate>Wed, 02 Dec 2026 13:03:09 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 转述彭博对美国人口普查局数据的报道称，美国数据中心建设支出在 10 月达到折年率 1052 亿美元，首次超过 1000 亿美元关口。帖子未披露环比或同比变动，也未给出分州或分企业的明细。</p><p><strong>30 秒速读</strong></p><ul><li>美国 10 月数据中心建设支出折年率达到 1052 亿美元。</li><li>这是该数据首次超过 1000 亿美元。</li><li>环比、同比和分项明细均未披露。</li></ul><p>Techmeme 在 X 上转述彭博对美国人口普查局（Census Bureau）数据的报道称，美国数据中心建设的月度支出在 10 月达到折年率 1052 亿美元，并首次超过 1000 亿美元这一关口。</p><p>帖子只给出了 10 月这一个折年率数字，没有写 9 月或去年同期的水平，也没有列出支出主要来自哪些公司和地区。</p><p>这是官方统计口径下的建设支出，不是已建成投运的算力规模。后续要看该数据是否持续站上 1000 亿美元以上，以及实际机柜交付是否同步跟上。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128112734785204563">原文</a></p>]]></description>
+      <dn:summary>Techmeme 转述彭博对美国人口普查局数据的报道称，美国数据中心建设支出在 10 月达到折年率 1052 亿美元，首次超过 1000 亿美元关口。帖子未披露环比或同比变动，也未给出分州或分企业的明细。</dn:summary>
+      <dn:tldr>美国 10 月数据中心建设支出折年率达到 1052 亿美元。</dn:tldr>
+      <dn:tldr>这是该数据首次超过 1000 亿美元。</dn:tldr>
+      <dn:tldr>环比、同比和分项明细均未披露。</dn:tldr>
+      <dn:content>Techmeme 在 X 上转述彭博对美国人口普查局（Census Bureau）数据的报道称，美国数据中心建设的月度支出在 10 月达到折年率 1052 亿美元，并首次超过 1000 亿美元这一关口。</dn:content>
+      <dn:content>帖子只给出了 10 月这一个折年率数字，没有写 9 月或去年同期的水平，也没有列出支出主要来自哪些公司和地区。</dn:content>
+      <dn:content>这是官方统计口径下的建设支出，不是已建成投运的算力规模。后续要看该数据是否持续站上 1000 亿美元以上，以及实际机柜交付是否同步跟上。</dn:content>
+      <dn:tags>AI 基础设施</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128112734785204563</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 21:03</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+<item>
       <title>路透：美国司法部就芯片走私调查向英伟达发出传票</title>
       <link>https://x.com/Reuters/status/2128075485720506448</link>
       <guid isPermaLink="true">https://x.com/Reuters/status/2128075485720506448</guid>
@@ -72,7 +248,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>cyan</dn:theme>
     </item>
-    <item>
+<item>
       <title>晚点：AI 办公需要大力投入，但大力不再只属于大公司</title>
       <link>https://x.com/latepostnews/status/2128072565885440388</link>
       <guid isPermaLink="true">https://x.com/latepostnews/status/2128072565885440388</guid>
@@ -96,7 +272,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-    <item>
+<item>
       <title>晚点：字节、阿里、腾讯半年为 AI 办公准备的广告预算合计超 10 亿元</title>
       <link>https://x.com/latepostnews/status/2128062055085404412</link>
       <guid isPermaLink="true">https://x.com/latepostnews/status/2128062055085404412</guid>
@@ -119,7 +295,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-    <item>
+<item>
       <title>清华等提出 CoACT：压缩编程智能体的观察，平均少用 33% token</title>
       <link>https://x.com/jiqizhixin/status/2128051560995316206</link>
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2128051560995316206</guid>
@@ -142,7 +318,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>文件显示：故障的 Waymo 加重奥斯汀、凤凰城和旧金山的城市负担</title>
       <link>https://x.com/Techmeme/status/2128027872661303648</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128027872661303648</guid>
@@ -164,7 +340,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>路透：字节、阿里、腾讯将部分 2027 年英伟达芯片预算转向本土供应商</title>
       <link>https://x.com/Techmeme/status/2128003973844230180</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128003973844230180</guid>
@@ -186,7 +362,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>上海交大提出 BriLLM-MetaPred：用同一演化状态做表示与预测</title>
       <link>https://x.com/jiqizhixin/status/2127970008093610299</link>
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2127970008093610299</guid>
@@ -208,7 +384,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
     </item>
-    <item>
+<item>
       <title>锂离子电池价格今年上涨 5%，较 2010 年仍下降 92%</title>
       <link>https://x.com/TechCrunch/status/2127901828775919813</link>
       <guid isPermaLink="true">https://x.com/TechCrunch/status/2127901828775919813</guid>
@@ -230,7 +406,7 @@
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>emerald</dn:theme>
     </item>
-    <item>
+<item>
       <title>晚点独家：腾讯混元研究总监谭旭加入智元，负责下一代具身模型</title>
       <link>https://x.com/latepostnews/status/2127360285023625593</link>
       <guid isPermaLink="true">https://x.com/latepostnews/status/2127360285023625593</guid>
@@ -252,7 +428,7 @@
       <dn:dateGroup>2026-11-30</dn:dateGroup>
       <dn:theme>amber</dn:theme>
     </item>
-    <item>
+<item>
       <title>晚点：美国一个月内出台两项新规，进一步限制对华前沿科技</title>
       <link>https://x.com/latepostnews/status/2127214985999012126</link>
       <guid isPermaLink="true">https://x.com/latepostnews/status/2127214985999012126</guid>
@@ -274,7 +450,7 @@
       <dn:dateGroup>2026-11-30</dn:dateGroup>
       <dn:theme>cyan</dn:theme>
     </item>
-    <item>
+<item>
       <title>晚点独家：Liblib 母公司演语科技完成近 2 亿美元融资，估值 32 亿美元</title>
       <link>https://x.com/latepostnews/status/2126223661166473364</link>
       <guid isPermaLink="true">https://x.com/latepostnews/status/2126223661166473364</guid>
