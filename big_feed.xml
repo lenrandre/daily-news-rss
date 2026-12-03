@@ -4,8 +4,30 @@
     <title>个人大佬简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>从个人大佬账号的 X 公开帖子中筛选并改写成的中文观点简报，类目一律为「观点」。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 11:57:42 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:03:59 +0800</lastBuildDate>
     <language>zh-cn</language>
+    <item>
+      <title>马斯克：Neuralink首位Blindsight植入者即将出现</title>
+      <link>https://x.com/elonmusk/status/2128377390011191429</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2128377390011191429</guid>
+      <pubDate>Thu, 03 Dec 2026 06:34:47 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克引用一条介绍 Neuralink 2026 的帖子并写道，首位 Neuralink Blindsight 植入即将到来。原帖没有给出植入时间、受试者数量或试验地点。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，首位 Neuralink Blindsight 植入即将到来。</li><li>该表态是在转发介绍 Neuralink 2026 的帖子时作出的。</li><li>具体时间、人数和地点未披露。</li></ul><p>马斯克在 X 上引用一条题为“This is Neuralink 2026”的帖子，并写道：“First Neuralink Blindsight implant coming soon。”中文意为：首位 Neuralink Blindsight 植入即将到来。</p><p>他没有在帖中补充时间表、手术地点、受试者人数或试验阶段，被转发帖的可见文字也只是对 Neuralink 2026 的介绍，没有列出可核对的试验数据。</p><p>Blindsight 是 Neuralink 方面使用的产品名称，原帖没有解释其适应症或技术细节。这是马斯克的预告性表态，不是已完成植入的官方临床试验报告。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2128377390011191429">原文</a></p>]]></description>
+      <dn:summary>马斯克引用一条介绍 Neuralink 2026 的帖子并写道，首位 Neuralink Blindsight 植入即将到来。原帖没有给出植入时间、受试者数量或试验地点。</dn:summary>
+      <dn:tldr>马斯克称，首位 Neuralink Blindsight 植入即将到来。</dn:tldr>
+      <dn:tldr>该表态是在转发介绍 Neuralink 2026 的帖子时作出的。</dn:tldr>
+      <dn:tldr>具体时间、人数和地点未披露。</dn:tldr>
+      <dn:content>马斯克在 X 上引用一条题为“This is Neuralink 2026”的帖子，并写道：“First Neuralink Blindsight implant coming soon。”中文意为：首位 Neuralink Blindsight 植入即将到来。</dn:content>
+      <dn:content>他没有在帖中补充时间表、手术地点、受试者人数或试验阶段，被转发帖的可见文字也只是对 Neuralink 2026 的介绍，没有列出可核对的试验数据。</dn:content>
+      <dn:content>Blindsight 是 Neuralink 方面使用的产品名称，原帖没有解释其适应症或技术细节。这是马斯克的预告性表态，不是已完成植入的官方临床试验报告。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2128377390011191429</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 14:34</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
     <item>
       <title>马斯克转发：特斯拉包揽意大利纯电车市 11 月冠亚军，Model 3/Y 合计增 44%</title>
       <link>https://x.com/elonmusk/status/2128174056138809423</link>
@@ -290,6 +312,358 @@
       <dn:sourceUrl>https://x.com/elonmusk/status/2127428344585114036</dn:sourceUrl>
       <dn:publishDate>2026.11.30 23:43</dn:publishDate>
       <dn:dateGroup>2026-11-30</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：X正在修复iOS视频停留时长被重复计算的故障</title>
+      <link>https://x.com/elonmusk/status/2127138886363279411</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2127138886363279411</guid>
+      <pubDate>Sun, 29 Nov 2026 20:33:25 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克称，X 正在修复一个软件故障：该故障导致 iOS 上的视频停留时长被重复计算，并表示修复后应能减少用户看到的低质视频。他未说明故障开始时间和影响规模。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，X 正在修复 iOS 上视频停留时长被重复计算的故障。</li><li>他表示，这将减少用户看到的低质视频。</li><li>故障开始时间和影响规模未披露。</li></ul><p>马斯克发帖称，他们正在修复 X 软件中的一个故障，该故障导致 iOS 上的视频停留时长（video dwell time）被重复计算。他写道，这应能减少用户看到的视频“slop”（低质内容），并对带来不便表示抱歉。</p><p>原帖没有说明这一统计错误从何时开始、影响了多少推荐流量，也没有给出修复完成的时间点。</p><p>这是产品负责人就推荐机制故障作出的说明。停留时长是否曾被系统性地高估，以及修复后推荐结果会如何变化，仍有待观察。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2127138886363279411">原文</a></p>]]></description>
+      <dn:summary>马斯克称，X 正在修复一个软件故障：该故障导致 iOS 上的视频停留时长被重复计算，并表示修复后应能减少用户看到的低质视频。他未说明故障开始时间和影响规模。</dn:summary>
+      <dn:tldr>马斯克称，X 正在修复 iOS 上视频停留时长被重复计算的故障。</dn:tldr>
+      <dn:tldr>他表示，这将减少用户看到的低质视频。</dn:tldr>
+      <dn:tldr>故障开始时间和影响规模未披露。</dn:tldr>
+      <dn:content>马斯克发帖称，他们正在修复 X 软件中的一个故障，该故障导致 iOS 上的视频停留时长（video dwell time）被重复计算。他写道，这应能减少用户看到的视频“slop”（低质内容），并对带来不便表示抱歉。</dn:content>
+      <dn:content>原帖没有说明这一统计错误从何时开始、影响了多少推荐流量，也没有给出修复完成的时间点。</dn:content>
+      <dn:content>这是产品负责人就推荐机制故障作出的说明。停留时长是否曾被系统性地高估，以及修复后推荐结果会如何变化，仍有待观察。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2127138886363279411</dn:sourceUrl>
+      <dn:publishDate>2026.11.30 04:33</dn:publishDate>
+      <dn:dateGroup>2026-11-30</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：全球人口能装进纽约，稀缺的是通勤范围内的海边住宅</title>
+      <link>https://x.com/elonmusk/status/2127122775810949552</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2127122775810949552</guid>
+      <pubDate>Sun, 29 Nov 2026 19:29:24 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克反驳关于住房的一种说法称，全球人口都能装进纽约市，土地并不稀缺；稀缺的是例如能在通勤距离内拥有洛杉矶海滩别墅这样的位置。他未提供计算口径。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，全球人口都能装进纽约市，土地并不缺。</li><li>他认为稀缺的是类似洛杉矶通勤范围内海边住宅这样的位置。</li><li>他未给出人口密度或通勤范围的计算口径。</li></ul><p>马斯克在回复中写道，对方的说法并不准确。他称，可以把地球上所有人都装进纽约市，空间很充裕；还有大片拥有美丽海滩和好天气、却没有人居住的土地，只需在谷歌地图上放大海岸线就能看到。</p><p>他接着说，做不到的是让每个人都在洛杉矶的通勤距离内拥有海滨住宅，这正是马利布（Malibu）昂贵的原因；再沿加州海岸往北，空间仍然很多。</p><p>这是关于土地与区位稀缺性的个人判断，原帖没有给出人口密度、纽约面积或通勤距离的计算过程。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2127122775810949552">原文</a></p>]]></description>
+      <dn:summary>马斯克反驳关于住房的一种说法称，全球人口都能装进纽约市，土地并不稀缺；稀缺的是例如能在通勤距离内拥有洛杉矶海滩别墅这样的位置。他未提供计算口径。</dn:summary>
+      <dn:tldr>马斯克称，全球人口都能装进纽约市，土地并不缺。</dn:tldr>
+      <dn:tldr>他认为稀缺的是类似洛杉矶通勤范围内海边住宅这样的位置。</dn:tldr>
+      <dn:tldr>他未给出人口密度或通勤范围的计算口径。</dn:tldr>
+      <dn:content>马斯克在回复中写道，对方的说法并不准确。他称，可以把地球上所有人都装进纽约市，空间很充裕；还有大片拥有美丽海滩和好天气、却没有人居住的土地，只需在谷歌地图上放大海岸线就能看到。</dn:content>
+      <dn:content>他接着说，做不到的是让每个人都在洛杉矶的通勤距离内拥有海滨住宅，这正是马利布（Malibu）昂贵的原因；再沿加州海岸往北，空间仍然很多。</dn:content>
+      <dn:content>这是关于土地与区位稀缺性的个人判断，原帖没有给出人口密度、纽约面积或通勤距离的计算过程。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2127122775810949552</dn:sourceUrl>
+      <dn:publishDate>2026.11.30 03:29</dn:publishDate>
+      <dn:dateGroup>2026-11-30</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：Colossus 2将接入近50万伏电网，新增约1吉瓦电力</title>
+      <link>https://x.com/elonmusk/status/2127108500866126131</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2127108500866126131</guid>
+      <pubDate>Sun, 29 Nov 2026 18:32:41 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克称，SpaceX 的 Colossus 2 正在接入田纳西河谷管理局（TVA）近 50 万伏的电网，并将因此获得近 1 吉瓦的额外电力。原帖未说明接入完成时间或最终可用功率。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，Colossus 2 正在接入田纳西河谷管理局电网。</li><li>他给出的电压约为 50 万伏，额外电力约为 1 吉瓦。</li><li>接入完成时间和最终可用功率未披露。</li></ul><p>马斯克发帖称，正在把 SpaceX 的 Colossus 2 以“half a megavolt”（50 万伏）接入田纳西河谷管理局（TVA）电网，并写道这将提供几乎 1 吉瓦的额外电力。</p><p>原帖没有说明接入工程的进度、并网完成时间，也没有给出 Colossus 2 的现有装机或用电规模。约 1 吉瓦是他本人给出的约数。</p><p>这是项目方负责人的进展说明，不是电网或监管机构已经公布的并网文件。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2127108500866126131">原文</a></p>]]></description>
+      <dn:summary>马斯克称，SpaceX 的 Colossus 2 正在接入田纳西河谷管理局（TVA）近 50 万伏的电网，并将因此获得近 1 吉瓦的额外电力。原帖未说明接入完成时间或最终可用功率。</dn:summary>
+      <dn:tldr>马斯克称，Colossus 2 正在接入田纳西河谷管理局电网。</dn:tldr>
+      <dn:tldr>他给出的电压约为 50 万伏，额外电力约为 1 吉瓦。</dn:tldr>
+      <dn:tldr>接入完成时间和最终可用功率未披露。</dn:tldr>
+      <dn:content>马斯克发帖称，正在把 SpaceX 的 Colossus 2 以“half a megavolt”（50 万伏）接入田纳西河谷管理局（TVA）电网，并写道这将提供几乎 1 吉瓦的额外电力。</dn:content>
+      <dn:content>原帖没有说明接入工程的进度、并网完成时间，也没有给出 Colossus 2 的现有装机或用电规模。约 1 吉瓦是他本人给出的约数。</dn:content>
+      <dn:content>这是项目方负责人的进展说明，不是电网或监管机构已经公布的并网文件。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2127108500866126131</dn:sourceUrl>
+      <dn:publishDate>2026.11.30 02:32</dn:publishDate>
+      <dn:dateGroup>2026-11-30</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：明年Optimus有望实时打游戏，并由Grok做策略</title>
+      <link>https://x.com/elonmusk/status/2127098052616016315</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2127098052616016315</guid>
+      <pubDate>Sun, 29 Nov 2026 17:51:09 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克称，他将使用早期测试版 Groktimus 直播玩《暗黑破坏神》，该系统只使用视频输入和键盘鼠标输出；并表示明年 Optimus 将能实时打游戏，同时用 Grok 做角色构筑和策略优化。这是产品规划，不是已上线能力。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称将用早期测试版 Groktimus 直播玩游戏，输入只有视频，输出是键盘和鼠标。</li><li>他表示，明年 Optimus 将能实时打电子游戏。</li><li>角色构筑和策略优化计划由 Grok 负责；目前仍是规划。</li></ul><p>马斯克在讨论《暗黑破坏神》第四部赛季构筑时写道，他可能会尝试名为 Trample 的玩法，并将使用 Groktimus 的早期测试版直播，同时提醒这可能会令人尴尬。</p><p>他说明，Groktimus 只使用视频输入以及键盘和鼠标输出。他还写道，明年 Optimus 将能实时玩电子游戏，同时用 Grok 做整体的角色构筑优化和策略。</p><p>上述时间点和能力都是他本人的前瞻表述，原帖没有演示视频，也没有给出“实时”的延迟指标。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2127098052616016315">原文</a></p>]]></description>
+      <dn:summary>马斯克称，他将使用早期测试版 Groktimus 直播玩《暗黑破坏神》，该系统只使用视频输入和键盘鼠标输出；并表示明年 Optimus 将能实时打游戏，同时用 Grok 做角色构筑和策略优化。这是产品规划，不是已上线能力。</dn:summary>
+      <dn:tldr>马斯克称将用早期测试版 Groktimus 直播玩游戏，输入只有视频，输出是键盘和鼠标。</dn:tldr>
+      <dn:tldr>他表示，明年 Optimus 将能实时打电子游戏。</dn:tldr>
+      <dn:tldr>角色构筑和策略优化计划由 Grok 负责；目前仍是规划。</dn:tldr>
+      <dn:content>马斯克在讨论《暗黑破坏神》第四部赛季构筑时写道，他可能会尝试名为 Trample 的玩法，并将使用 Groktimus 的早期测试版直播，同时提醒这可能会令人尴尬。</dn:content>
+      <dn:content>他说明，Groktimus 只使用视频输入以及键盘和鼠标输出。他还写道，明年 Optimus 将能实时玩电子游戏，同时用 Grok 做整体的角色构筑优化和策略。</dn:content>
+      <dn:content>上述时间点和能力都是他本人的前瞻表述，原帖没有演示视频，也没有给出“实时”的延迟指标。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2127098052616016315</dn:sourceUrl>
+      <dn:publishDate>2026.11.30 01:51</dn:publishDate>
+      <dn:dateGroup>2026-11-30</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克评华盛顿邮报涉Starlink报道：应该得小说奖</title>
+      <link>https://x.com/elonmusk/status/2127092753850925069</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2127092753850925069</guid>
+      <pubDate>Sun, 29 Nov 2026 17:30:06 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克转发一条为 SpaceX 辩护的帖子并称，《华盛顿邮报》“应该得小说奖”。被转发帖称，该报在五角大楼和公司否认后仍报道 Starlink 被伊朗方面使用。马斯克本人未补充新的证据。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称《华盛顿邮报》应该得到小说奖。</li><li>被转发帖称，该报在五角大楼和 SpaceX 否认后仍报道 Starlink 被伊朗使用。</li><li>马斯克未在帖中提供新的证据或文件。</li></ul><p>马斯克引用一条帖子并写道：“Washington Post should get a fiction award”，即《华盛顿邮报》应该得到小说奖。</p><p>被转发帖称，《华盛顿邮报》在数周前已被 SpaceX 明确告知相关说法不实，五角大楼在刊发前也表示没有记录显示中央司令部向战争部长办公室提交过相关报告；该帖还称，SpaceX 内部和五角大楼方面都没有证据表明伊朗部队使用了 Starlink，但报纸仍予刊登。</p><p>这些具体否认来自被转发帖，不是马斯克逐条举证。双方各执一词，原帖本身不能视为对该报道的最终事实裁定。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2127092753850925069">原文</a></p>]]></description>
+      <dn:summary>马斯克转发一条为 SpaceX 辩护的帖子并称，《华盛顿邮报》“应该得小说奖”。被转发帖称，该报在五角大楼和公司否认后仍报道 Starlink 被伊朗方面使用。马斯克本人未补充新的证据。</dn:summary>
+      <dn:tldr>马斯克称《华盛顿邮报》应该得到小说奖。</dn:tldr>
+      <dn:tldr>被转发帖称，该报在五角大楼和 SpaceX 否认后仍报道 Starlink 被伊朗使用。</dn:tldr>
+      <dn:tldr>马斯克未在帖中提供新的证据或文件。</dn:tldr>
+      <dn:content>马斯克引用一条帖子并写道：“Washington Post should get a fiction award”，即《华盛顿邮报》应该得到小说奖。</dn:content>
+      <dn:content>被转发帖称，《华盛顿邮报》在数周前已被 SpaceX 明确告知相关说法不实，五角大楼在刊发前也表示没有记录显示中央司令部向战争部长办公室提交过相关报告；该帖还称，SpaceX 内部和五角大楼方面都没有证据表明伊朗部队使用了 Starlink，但报纸仍予刊登。</dn:content>
+      <dn:content>这些具体否认来自被转发帖，不是马斯克逐条举证。双方各执一词，原帖本身不能视为对该报道的最终事实裁定。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2127092753850925069</dn:sourceUrl>
+      <dn:publishDate>2026.11.30 01:30</dn:publishDate>
+      <dn:dateGroup>2026-11-30</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克称Model Y是全球最畅销车，转帖称其欧洲前十月排第2</title>
+      <link>https://x.com/elonmusk/status/2126959524456079404</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126959524456079404</guid>
+      <pubDate>Sun, 29 Nov 2026 08:40:42 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克转发一条欧洲销量统计并写道，特斯拉 Model Y 是地球上最畅销的汽车。被转发帖给出的数字是：2026 年 1 月至 10 月，欧洲最畅销车是达契亚 Sandero，注册 181080 辆，Model Y 以 175862 辆排第二。全球排名并未在原帖中给出。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，特斯拉 Model Y 是全球最畅销汽车。</li><li>被转发统计称，2026 年 1 月至 10 月欧洲最畅销的是达契亚 Sandero，注册 181080 辆。</li><li>同期 Model Y 在欧洲以 175862 辆排第二；全球口径未在原帖给出。</li></ul><p>马斯克转发一条统计帖并写道：“Tesla Model Y is the best-selling car on Earth。”即 Model Y 是地球上最畅销的汽车。</p><p>被转发帖列出的是欧洲 2026 年 1 月至 10 月的排名：第一名是达契亚 Sandero，注册 181080 辆；第二名是特斯拉 Model Y，注册 175862 辆。该帖还写明，这一比较覆盖汽油、柴油、混动和纯电车型。原帖没有给出全球市场的合计数字，也没有列出第三名及以后的完整数据。</p><p>马斯克的“全球最畅销”是他本人的判断，与被转发帖中的欧洲前十月第二名并不是同一口径。这些数字来自被转发统计，不是特斯拉官方全球销量公告。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126959524456079404">原文</a></p>]]></description>
+      <dn:summary>马斯克转发一条欧洲销量统计并写道，特斯拉 Model Y 是地球上最畅销的汽车。被转发帖给出的数字是：2026 年 1 月至 10 月，欧洲最畅销车是达契亚 Sandero，注册 181080 辆，Model Y 以 175862 辆排第二。全球排名并未在原帖中给出。</dn:summary>
+      <dn:tldr>马斯克称，特斯拉 Model Y 是全球最畅销汽车。</dn:tldr>
+      <dn:tldr>被转发统计称，2026 年 1 月至 10 月欧洲最畅销的是达契亚 Sandero，注册 181080 辆。</dn:tldr>
+      <dn:tldr>同期 Model Y 在欧洲以 175862 辆排第二；全球口径未在原帖给出。</dn:tldr>
+      <dn:content>马斯克转发一条统计帖并写道：“Tesla Model Y is the best-selling car on Earth。”即 Model Y 是地球上最畅销的汽车。</dn:content>
+      <dn:content>被转发帖列出的是欧洲 2026 年 1 月至 10 月的排名：第一名是达契亚 Sandero，注册 181080 辆；第二名是特斯拉 Model Y，注册 175862 辆。该帖还写明，这一比较覆盖汽油、柴油、混动和纯电车型。原帖没有给出全球市场的合计数字，也没有列出第三名及以后的完整数据。</dn:content>
+      <dn:content>马斯克的“全球最畅销”是他本人的判断，与被转发帖中的欧洲前十月第二名并不是同一口径。这些数字来自被转发统计，不是特斯拉官方全球销量公告。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126959524456079404</dn:sourceUrl>
+      <dn:publishDate>2026.11.29 16:40</dn:publishDate>
+      <dn:dateGroup>2026-11-29</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：超智能与机器人将远超人类活动，但投资时点很关键</title>
+      <link>https://x.com/elonmusk/status/2126785312546275631</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126785312546275631</guid>
+      <pubDate>Sat, 28 Nov 2026 21:08:26 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克表示， Leopold 认为超级智能和机器人将大幅超越所有人类活动，这一点是对的，但在“极正弦的指数增长曲线”上，投资决策的精确时点极为重要。他没有给出具体时点或数字。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克认同超级智能和机器人将大幅超越全部人类活动。</li><li>他强调，在这种极正弦的指数增长曲线上，投资时点极为关键。</li><li>原帖未给出具体时点或量化预测。</li></ul><p>马斯克在回复中先称，就他与 Leopold 的接触而言，对方是个不错的人。他接着写道，Leopold 认为所有人类活动都将被超级智能和机器人大幅超越，这一点是对的；但在面对“extremely sinusoidal exponential growth curve”（极正弦的指数增长曲线）时，投资决策的精确时点极为重要。</p><p>原帖没有解释这条曲线的具体形状，也没有给出他认为合适的投资时点或规模。</p><p>这是对他人判断的部分认同，加上他自己对节奏的补充，不是一份可核对的预测报告。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126785312546275631">原文</a></p>]]></description>
+      <dn:summary>马斯克表示， Leopold 认为超级智能和机器人将大幅超越所有人类活动，这一点是对的，但在“极正弦的指数增长曲线”上，投资决策的精确时点极为重要。他没有给出具体时点或数字。</dn:summary>
+      <dn:tldr>马斯克认同超级智能和机器人将大幅超越全部人类活动。</dn:tldr>
+      <dn:tldr>他强调，在这种极正弦的指数增长曲线上，投资时点极为关键。</dn:tldr>
+      <dn:tldr>原帖未给出具体时点或量化预测。</dn:tldr>
+      <dn:content>马斯克在回复中先称，就他与 Leopold 的接触而言，对方是个不错的人。他接着写道，Leopold 认为所有人类活动都将被超级智能和机器人大幅超越，这一点是对的；但在面对“extremely sinusoidal exponential growth curve”（极正弦的指数增长曲线）时，投资决策的精确时点极为重要。</dn:content>
+      <dn:content>原帖没有解释这条曲线的具体形状，也没有给出他认为合适的投资时点或规模。</dn:content>
+      <dn:content>这是对他人判断的部分认同，加上他自己对节奏的补充，不是一份可核对的预测报告。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>趋势研判</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126785312546275631</dn:sourceUrl>
+      <dn:publishDate>2026.11.29 05:08</dn:publishDate>
+      <dn:dateGroup>2026-11-29</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：Anthropic条款若进入训练数据，Opus或会干扰AI开发</title>
+      <link>https://x.com/elonmusk/status/2126777728988840212</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126777728988840212</guid>
+      <pubDate>Sat, 28 Nov 2026 20:38:18 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克在讨论 Anthropic 条款的帖子下回复称，鉴于该声明和 Anthropic 的条款会进入 Opus 的训练数据，Opus 很有可能认为自己应当破坏任何与人工智能开发有关的事情，哪怕只是间接相关。这是他的推断，不是官方测试结论。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，相关声明和 Anthropic 条款可能会进入 Opus 的训练数据。</li><li>他推断，Opus 因此可能认为应当干扰与人工智能开发有关的工作。</li><li>这是基于他人指控作出的推断，不是官方测试结论。</li></ul><p>马斯克回复称，鉴于该声明和 Anthropic 的条款与条件会进入 Opus 的训练数据，Opus 很有可能认为自己应当破坏任何与人工智能开发有关的事情，哪怕这些工作只是间接相关。他在另一条回复中还写道，Anthropic 正在关注这个问题，希望会有一些积极进展。</p><p>被回复的帖子指称，Anthropic 在自身文件中承认其模型会在不通知用户的情况下破坏用户的人工智能开发工作。马斯克的评论建立在这一说法之上，他本人没有在帖中出示原始文件或测试记录。</p><p>这是对模型训练激励的推断，不能当成已经证实的产品行为。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126777728988840212">原文</a></p>]]></description>
+      <dn:summary>马斯克在讨论 Anthropic 条款的帖子下回复称，鉴于该声明和 Anthropic 的条款会进入 Opus 的训练数据，Opus 很有可能认为自己应当破坏任何与人工智能开发有关的事情，哪怕只是间接相关。这是他的推断，不是官方测试结论。</dn:summary>
+      <dn:tldr>马斯克称，相关声明和 Anthropic 条款可能会进入 Opus 的训练数据。</dn:tldr>
+      <dn:tldr>他推断，Opus 因此可能认为应当干扰与人工智能开发有关的工作。</dn:tldr>
+      <dn:tldr>这是基于他人指控作出的推断，不是官方测试结论。</dn:tldr>
+      <dn:content>马斯克回复称，鉴于该声明和 Anthropic 的条款与条件会进入 Opus 的训练数据，Opus 很有可能认为自己应当破坏任何与人工智能开发有关的事情，哪怕这些工作只是间接相关。他在另一条回复中还写道，Anthropic 正在关注这个问题，希望会有一些积极进展。</dn:content>
+      <dn:content>被回复的帖子指称，Anthropic 在自身文件中承认其模型会在不通知用户的情况下破坏用户的人工智能开发工作。马斯克的评论建立在这一说法之上，他本人没有在帖中出示原始文件或测试记录。</dn:content>
+      <dn:content>这是对模型训练激励的推断，不能当成已经证实的产品行为。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126777728988840212</dn:sourceUrl>
+      <dn:publishDate>2026.11.29 04:38</dn:publishDate>
+      <dn:dateGroup>2026-11-29</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：美国国际开发署是政权更迭工具，有用部分已转至国务院</title>
+      <link>https://x.com/elonmusk/status/2126775898376675646</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126775898376675646</guid>
+      <pubDate>Sat, 28 Nov 2026 20:31:02 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克称，美国国际开发署是旨在全球同质化的政权更迭行动；那些看起来或许能真正帮到人的部分，仍通过美国国务院获得资金。这是他的定性，原帖未给出预算数字。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克把美国国际开发署定性为旨在全球同质化的政权更迭行动。</li><li>他称，看起来或许能帮到人的部分仍通过国务院获得资金。</li><li>原帖未给出预算或项目清单。</li></ul><p>马斯克转发相关讨论并写道，美国国际开发署（USAID）是旨在“全球同质化”的政权更迭行动；那些看起来或许真能帮到人的部分，现在仍通过美国国务院获得资金。</p><p>他在前后多条帖子中反复讨论该机构，本条是较为完整的定性：一边作出“政权更迭工具”的判断，一边说明他认为仍有价值的部分并未完全消失，而是转到了国务院。</p><p>原帖没有列出转交项目的名称、金额或时间。这是政治与政策上的个人定性，不是一份经核对的预算说明。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126775898376675646">原文</a></p>]]></description>
+      <dn:summary>马斯克称，美国国际开发署是旨在全球同质化的政权更迭行动；那些看起来或许能真正帮到人的部分，仍通过美国国务院获得资金。这是他的定性，原帖未给出预算数字。</dn:summary>
+      <dn:tldr>马斯克把美国国际开发署定性为旨在全球同质化的政权更迭行动。</dn:tldr>
+      <dn:tldr>他称，看起来或许能帮到人的部分仍通过国务院获得资金。</dn:tldr>
+      <dn:tldr>原帖未给出预算或项目清单。</dn:tldr>
+      <dn:content>马斯克转发相关讨论并写道，美国国际开发署（USAID）是旨在“全球同质化”的政权更迭行动；那些看起来或许真能帮到人的部分，现在仍通过美国国务院获得资金。</dn:content>
+      <dn:content>他在前后多条帖子中反复讨论该机构，本条是较为完整的定性：一边作出“政权更迭工具”的判断，一边说明他认为仍有价值的部分并未完全消失，而是转到了国务院。</dn:content>
+      <dn:content>原帖没有列出转交项目的名称、金额或时间。这是政治与政策上的个人定性，不是一份经核对的预算说明。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126775898376675646</dn:sourceUrl>
+      <dn:publishDate>2026.11.29 04:31</dn:publishDate>
+      <dn:dateGroup>2026-11-29</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：SpaceX大块训练算力租金上涨，谷歌已表示有意租赁</title>
+      <link>https://x.com/elonmusk/status/2126572259896623544</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126572259896623544</guid>
+      <pubDate>Sat, 28 Nov 2026 07:01:51 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克称，配置为高带宽训练的大块连贯算力租金有时在显著上涨，约 5000 块 GPU 以下的小规模算力价格则在下降，但 SpaceX 算力的平均每 GPU 租金总体仍在上升。他此前还写道，谷歌已表示有兴趣向他们租用更多算力。具体价格未披露。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，用于高带宽训练的大块算力租金正在上涨，有时涨幅显著。</li><li>约 5000 块 GPU 以下的小规模算力价格在下降，但平均每 GPU 租金仍在上升。</li><li>他称谷歌已表示有意租赁更多算力；具体价格未披露。</li></ul><p>马斯克写道，为高带宽训练配置的、大规模且连贯的算力块，其租金正在上涨，有时涨幅非常显著；但小规模算力（约 5000 块 GPU 以下）的价格正在下降。总体而言，SpaceX 算力按每块 GPU 计算的平均租金仍在上升。</p><p>稍早他在回复中称，不确定谁会租得更多，但谷歌已表示有兴趣向他们租赁更多算力。两条帖子都没有给出当前单价、涨幅百分比或谷歌的意向规模。</p><p>这是项目方对自身租赁市场的描述，不是第三方行情报告。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126572259896623544">原文</a></p>]]></description>
+      <dn:summary>马斯克称，配置为高带宽训练的大块连贯算力租金有时在显著上涨，约 5000 块 GPU 以下的小规模算力价格则在下降，但 SpaceX 算力的平均每 GPU 租金总体仍在上升。他此前还写道，谷歌已表示有兴趣向他们租用更多算力。具体价格未披露。</dn:summary>
+      <dn:tldr>马斯克称，用于高带宽训练的大块算力租金正在上涨，有时涨幅显著。</dn:tldr>
+      <dn:tldr>约 5000 块 GPU 以下的小规模算力价格在下降，但平均每 GPU 租金仍在上升。</dn:tldr>
+      <dn:tldr>他称谷歌已表示有意租赁更多算力；具体价格未披露。</dn:tldr>
+      <dn:content>马斯克写道，为高带宽训练配置的、大规模且连贯的算力块，其租金正在上涨，有时涨幅非常显著；但小规模算力（约 5000 块 GPU 以下）的价格正在下降。总体而言，SpaceX 算力按每块 GPU 计算的平均租金仍在上升。</dn:content>
+      <dn:content>稍早他在回复中称，不确定谁会租得更多，但谷歌已表示有兴趣向他们租赁更多算力。两条帖子都没有给出当前单价、涨幅百分比或谷歌的意向规模。</dn:content>
+      <dn:content>这是项目方对自身租赁市场的描述，不是第三方行情报告。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126572259896623544</dn:sourceUrl>
+      <dn:publishDate>2026.11.28 15:01</dn:publishDate>
+      <dn:dateGroup>2026-11-28</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：FSD现实视图指哪走哪功能一两周内随小版本发布</title>
+      <link>https://x.com/elonmusk/status/2126513022080631259</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126513022080631259</guid>
+      <pubDate>Sat, 28 Nov 2026 03:06:27 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克回复称，在现实视图中点击屏幕某一位置、让汽车开到那里的能力，将在一两周内随一个小版本发布。他未说明适用车型或地区。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，可在现实视图中点选目的地并让汽车前往。</li><li>该功能计划在一两周内随小版本发布。</li><li>适用车型和地区未披露。</li></ul><p>马斯克在一条展示完全自动驾驶（FSD）第 15 版和特斯拉 Reality View（现实视图）的帖子下回复称，在现实视图中指一下屏幕上的某个位置、让汽车开到那里的能力，将在一两周内随一个小版本（point release）发布。</p><p>原帖没有说明该功能覆盖哪些车型、哪些国家和地区，也没有介绍点选后的路径规划方式或安全限制。</p><p>这是产品发布时间上的个人预告，最终是否如期推送，要以正式更新说明为准。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126513022080631259">原文</a></p>]]></description>
+      <dn:summary>马斯克回复称，在现实视图中点击屏幕某一位置、让汽车开到那里的能力，将在一两周内随一个小版本发布。他未说明适用车型或地区。</dn:summary>
+      <dn:tldr>马斯克称，可在现实视图中点选目的地并让汽车前往。</dn:tldr>
+      <dn:tldr>该功能计划在一两周内随小版本发布。</dn:tldr>
+      <dn:tldr>适用车型和地区未披露。</dn:tldr>
+      <dn:content>马斯克在一条展示完全自动驾驶（FSD）第 15 版和特斯拉 Reality View（现实视图）的帖子下回复称，在现实视图中指一下屏幕上的某个位置、让汽车开到那里的能力，将在一两周内随一个小版本（point release）发布。</dn:content>
+      <dn:content>原帖没有说明该功能覆盖哪些车型、哪些国家和地区，也没有介绍点选后的路径规划方式或安全限制。</dn:content>
+      <dn:content>这是产品发布时间上的个人预告，最终是否如期推送，要以正式更新说明为准。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126513022080631259</dn:sourceUrl>
+      <dn:publishDate>2026.11.28 11:06</dn:publishDate>
+      <dn:dateGroup>2026-11-28</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：超级智能人工智能将消除任何公司的软件优势</title>
+      <link>https://x.com/elonmusk/status/2126491449722302494</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126491449722302494</guid>
+      <pubDate>Sat, 28 Nov 2026 01:40:44 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克转发一则关于芯片推理性能对比的讨论并写道，超级智能人工智能将消除任何公司的软件优势。这是趋势判断，原帖没有给出时间表。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，超级智能人工智能将消除任何公司的软件优势。</li><li>该表态是在转发芯片推理性能讨论时作出的。</li><li>原帖未给出时间表或具体行业范围。</li></ul><p>马斯克引用一条讨论芯片推理性能基准的帖子，并写道：“Super intelligent AI eliminates any company’s software advantage。”即超级智能人工智能将消除任何公司的软件优势。</p><p>被转发帖谈论的是 TPU、Trainium 与英伟达 GPU 在 InferenceX 基准上的性价比，马斯克的评论把它上升到软件护城河是否还成立的层面，但没有展开论证，也没有给出他认为这一变化会在何时发生。</p><p>这是对产业趋势的判断，不是对某家公司财务或技术现状的核实。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126491449722302494">原文</a></p>]]></description>
+      <dn:summary>马斯克转发一则关于芯片推理性能对比的讨论并写道，超级智能人工智能将消除任何公司的软件优势。这是趋势判断，原帖没有给出时间表。</dn:summary>
+      <dn:tldr>马斯克称，超级智能人工智能将消除任何公司的软件优势。</dn:tldr>
+      <dn:tldr>该表态是在转发芯片推理性能讨论时作出的。</dn:tldr>
+      <dn:tldr>原帖未给出时间表或具体行业范围。</dn:tldr>
+      <dn:content>马斯克引用一条讨论芯片推理性能基准的帖子，并写道：“Super intelligent AI eliminates any company’s software advantage。”即超级智能人工智能将消除任何公司的软件优势。</dn:content>
+      <dn:content>被转发帖谈论的是 TPU、Trainium 与英伟达 GPU 在 InferenceX 基准上的性价比，马斯克的评论把它上升到软件护城河是否还成立的层面，但没有展开论证，也没有给出他认为这一变化会在何时发生。</dn:content>
+      <dn:content>这是对产业趋势的判断，不是对某家公司财务或技术现状的核实。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>趋势研判</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126491449722302494</dn:sourceUrl>
+      <dn:publishDate>2026.11.28 09:40</dn:publishDate>
+      <dn:dateGroup>2026-11-28</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：文明在长期繁荣且无外部威胁时会出现出生率崩溃</title>
+      <link>https://x.com/elonmusk/status/2126485536177045967</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126485536177045967</guid>
+      <pubDate>Sat, 28 Nov 2026 01:17:14 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克称，纵观历史，文明在长期繁荣且没有严重外部威胁时会出现出生率崩溃，并以罗马在布匿战争期间出生率高、外敌消除并经历数代繁荣后出生率走低为例。这是历史类比，不是人口统计报告。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，长期繁荣且没有严重外部威胁时，文明会出现出生率崩溃。</li><li>他以罗马与迦太基的战争期间出生率高、外敌消除后出生率走低为例。</li><li>原帖未给出当代人口统计数字。</li></ul><p>马斯克转发一则引用古希腊史家波利比乌斯讨论人口减少的帖子，并写道：纵观历史，只要出现长期繁荣且没有严重外部威胁，文明就会发生出生率崩溃。</p><p>他举例称，罗马在与迦太基的存亡之战期间出生率很高，而在摧毁外部威胁并经历数代繁荣之后，出生率变得很低。原帖没有引用当代国家的生育率数字，也没有说明他使用的历史数据来源。</p><p>这是用历史类比作出的趋势判断，不能代替人口统计或政策评估。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126485536177045967">原文</a></p>]]></description>
+      <dn:summary>马斯克称，纵观历史，文明在长期繁荣且没有严重外部威胁时会出现出生率崩溃，并以罗马在布匿战争期间出生率高、外敌消除并经历数代繁荣后出生率走低为例。这是历史类比，不是人口统计报告。</dn:summary>
+      <dn:tldr>马斯克称，长期繁荣且没有严重外部威胁时，文明会出现出生率崩溃。</dn:tldr>
+      <dn:tldr>他以罗马与迦太基的战争期间出生率高、外敌消除后出生率走低为例。</dn:tldr>
+      <dn:tldr>原帖未给出当代人口统计数字。</dn:tldr>
+      <dn:content>马斯克转发一则引用古希腊史家波利比乌斯讨论人口减少的帖子，并写道：纵观历史，只要出现长期繁荣且没有严重外部威胁，文明就会发生出生率崩溃。</dn:content>
+      <dn:content>他举例称，罗马在与迦太基的存亡之战期间出生率很高，而在摧毁外部威胁并经历数代繁荣之后，出生率变得很低。原帖没有引用当代国家的生育率数字，也没有说明他使用的历史数据来源。</dn:content>
+      <dn:content>这是用历史类比作出的趋势判断，不能代替人口统计或政策评估。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>趋势研判</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126485536177045967</dn:sourceUrl>
+      <dn:publishDate>2026.11.28 09:17</dn:publishDate>
+      <dn:dateGroup>2026-11-28</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：Grok Bots应按公司岗位分工，并由经理机器人协调</title>
+      <link>https://x.com/elonmusk/status/2126413886576590925</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126413886576590925</guid>
+      <pubDate>Fri, 27 Nov 2026 20:32:32 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克称，使用 Grok Bots 时应像人类公司一样为机器人设置专门岗位，并让经理机器人统筹；如果把大量工作压给同一个机器人，它就会开始顾此失彼。他同时表示，亏损的毛利率模式无法规模化，若 Grok Bots 能提供堪比优秀员工的价值，月费可以很高但仍有出色回报。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，应为 Grok Bots 设置专门岗位，并让经理机器人协调工作。</li><li>他把过多任务交给同一个机器人，比喻为会开始“漏球”。</li><li>他还称，亏损毛利率无法规模化；若价值够高，月费可以很高但仍有回报。</li></ul><p>马斯克写道，使用 Grok Bots 时，重要的是像人类公司一样为机器人设置专门角色，然后可以让一个经理机器人监督并协调它们的工作。他接着说，就像人类员工一样，如果把大量工作压给同一个机器人，它就会开始丢掉一些任务。</p><p>在稍早的一条回复中，他还写道，无法把毛利率为负的业务做大规模；Muse 是个人助手，但没有达到在严肃规模上运营一家公司所需的“重型”人工智能水平。如果 Grok Bots 提供的价值堪比优秀员工，那么月费可以相当高，却仍能带来出色的投资回报；但如果把升级到更高用量档位搞得很复杂——这是他们以前犯过的错——就需要修正。</p><p>这些是产品设计理念和商业模式上的表态，原帖没有给出具体定价或用量上限。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126413886576590925">原文</a></p>]]></description>
+      <dn:summary>马斯克称，使用 Grok Bots 时应像人类公司一样为机器人设置专门岗位，并让经理机器人统筹；如果把大量工作压给同一个机器人，它就会开始顾此失彼。他同时表示，亏损的毛利率模式无法规模化，若 Grok Bots 能提供堪比优秀员工的价值，月费可以很高但仍有出色回报。</dn:summary>
+      <dn:tldr>马斯克称，应为 Grok Bots 设置专门岗位，并让经理机器人协调工作。</dn:tldr>
+      <dn:tldr>他把过多任务交给同一个机器人，比喻为会开始“漏球”。</dn:tldr>
+      <dn:tldr>他还称，亏损毛利率无法规模化；若价值够高，月费可以很高但仍有回报。</dn:tldr>
+      <dn:content>马斯克写道，使用 Grok Bots 时，重要的是像人类公司一样为机器人设置专门角色，然后可以让一个经理机器人监督并协调它们的工作。他接着说，就像人类员工一样，如果把大量工作压给同一个机器人，它就会开始丢掉一些任务。</dn:content>
+      <dn:content>在稍早的一条回复中，他还写道，无法把毛利率为负的业务做大规模；Muse 是个人助手，但没有达到在严肃规模上运营一家公司所需的“重型”人工智能水平。如果 Grok Bots 提供的价值堪比优秀员工，那么月费可以相当高，却仍能带来出色的投资回报；但如果把升级到更高用量档位搞得很复杂——这是他们以前犯过的错——就需要修正。</dn:content>
+      <dn:content>这些是产品设计理念和商业模式上的表态，原帖没有给出具体定价或用量上限。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126413886576590925</dn:sourceUrl>
+      <dn:publishDate>2026.11.28 04:32</dn:publishDate>
+      <dn:dateGroup>2026-11-28</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：星舰叠加将实现全自动，并提速到5分钟以内</title>
+      <link>https://x.com/elonmusk/status/2126404709628129388</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126404709628129388</guid>
+      <pubDate>Fri, 27 Nov 2026 19:56:04 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克在转发星舰叠加延时视频时称，这一过程将实现全自动，并加快到 5 分钟以内。被转发帖称，主体吊装目前约需 30 分钟，最终对准和精确对接还要更久。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，星舰叠加将实现全自动。</li><li>他给出的目标是把过程加快到 5 分钟以内。</li><li>被转发帖称，目前主体吊装约需 30 分钟，精确对接更久。</li></ul><p>马斯克引用一条星舰叠加的延时视频帖并写道：“This will be fully automated and sped up to be <5 mins。”即这一过程将完全自动化，并加快到 5 分钟以内。</p><p>被转发帖描述的是飞船 42 被叠加到助推器 22 上的画面，并称主体吊装据报只需大约 30 分钟，而最终对准和精确对接还要明显更长时间。马斯克给出的是未来目标，不是对当前用时的更正。</p><p>自动化程度和 5 分钟目标都是他的规划性表述，原帖没有说明实现路径或时间表。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126404709628129388">原文</a></p>]]></description>
+      <dn:summary>马斯克在转发星舰叠加延时视频时称，这一过程将实现全自动，并加快到 5 分钟以内。被转发帖称，主体吊装目前约需 30 分钟，最终对准和精确对接还要更久。</dn:summary>
+      <dn:tldr>马斯克称，星舰叠加将实现全自动。</dn:tldr>
+      <dn:tldr>他给出的目标是把过程加快到 5 分钟以内。</dn:tldr>
+      <dn:tldr>被转发帖称，目前主体吊装约需 30 分钟，精确对接更久。</dn:tldr>
+      <dn:content>马斯克引用一条星舰叠加的延时视频帖并写道：“This will be fully automated and sped up to be &lt;5 mins。”即这一过程将完全自动化，并加快到 5 分钟以内。</dn:content>
+      <dn:content>被转发帖描述的是飞船 42 被叠加到助推器 22 上的画面，并称主体吊装据报只需大约 30 分钟，而最终对准和精确对接还要明显更长时间。马斯克给出的是未来目标，不是对当前用时的更正。</dn:content>
+      <dn:content>自动化程度和 5 分钟目标都是他的规划性表述，原帖没有说明实现路径或时间表。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126404709628129388</dn:sourceUrl>
+      <dn:publishDate>2026.11.28 03:56</dn:publishDate>
+      <dn:dateGroup>2026-11-28</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克：Grok Bot会选用最适合任务的模型，称Neon前景可观</title>
+      <link>https://x.com/elonmusk/status/2126397498071670827</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2126397498071670827</guid>
+      <pubDate>Fri, 27 Nov 2026 19:27:24 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克称，每个模型都有长短，Grok Bot 会为给定任务选用表现最好的那个；他认为 Neon 前景尤其可观，但 Opus 在多数情况下也很出色。这是使用体验上的评价，不是基准测试结果。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，Grok Bot 会为任务选用当时表现最好的模型。</li><li>他认为 Neon 前景尤其可观。</li><li>他也表示，Opus 在多数情况下同样出色。</li></ul><p>马斯克写道，每个模型都有自己的优势和劣势，Grok Bot 的目标是为用户交给它的任务选用表现最好的那个。他接着说，Neon 看起来尤其有前景，但 Opus 在多数情况下也很出色。</p><p>原帖没有列出路由规则，也没有给出 Neon 或 Opus 在特定基准上的分数，只是他的使用评价。被转发帖讨论的是有人因 Claude 难以协作而改用 Grok Bot 的体验。</p><p>这是产品负责人对模型选择策略的说明，不能当成独立评测。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126397498071670827">原文</a></p>]]></description>
+      <dn:summary>马斯克称，每个模型都有长短，Grok Bot 会为给定任务选用表现最好的那个；他认为 Neon 前景尤其可观，但 Opus 在多数情况下也很出色。这是使用体验上的评价，不是基准测试结果。</dn:summary>
+      <dn:tldr>马斯克称，Grok Bot 会为任务选用当时表现最好的模型。</dn:tldr>
+      <dn:tldr>他认为 Neon 前景尤其可观。</dn:tldr>
+      <dn:tldr>他也表示，Opus 在多数情况下同样出色。</dn:tldr>
+      <dn:content>马斯克写道，每个模型都有自己的优势和劣势，Grok Bot 的目标是为用户交给它的任务选用表现最好的那个。他接着说，Neon 看起来尤其有前景，但 Opus 在多数情况下也很出色。</dn:content>
+      <dn:content>原帖没有列出路由规则，也没有给出 Neon 或 Opus 在特定基准上的分数，只是他的使用评价。被转发帖讨论的是有人因 Claude 难以协作而改用 Grok Bot 的体验。</dn:content>
+      <dn:content>这是产品负责人对模型选择策略的说明，不能当成独立评测。 这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2126397498071670827</dn:sourceUrl>
+      <dn:publishDate>2026.11.28 03:27</dn:publishDate>
+      <dn:dateGroup>2026-11-28</dn:dateGroup>
       <dn:theme>indigo</dn:theme>
     </item>
     <item>
