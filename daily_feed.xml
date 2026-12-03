@@ -4,8 +4,143 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 07:58:32 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:57:42 +0800</lastBuildDate>
     <language>zh-cn</language>
+    <item>
+      <title>Salesforce第三季改报72亿Agentic Work Units，较上季40亿上升</title>
+      <link>https://x.com/Techmeme/status/2128324060610544095</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128324060610544095</guid>
+      <pubDate>Thu, 03 Dec 2026 03:02:53 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引 Implicator.ai 报道称，Salesforce 在第三季不再像以往那样披露 Agentforce 的年经常性收入，改为报告人工智能使用量为 72 亿个 Agentic Work Units，高于第二季的 40 亿。彭博社则称，该公司当季销售展望不及预期，引发对其人工智能产品变现能力的担忧。展望的具体数字未披露。</p><p><strong>30 秒速读</strong></p><ul><li>Salesforce 第三季未再披露 Agentforce 年经常性收入，改报 72 亿个 Agentic Work Units。</li><li>该指标较第二季的 40 亿上升。</li><li>彭博社称其销售展望不及预期；具体展望数字未披露。</li></ul><p>Techmeme 援引马库斯·舒勒（Marcus Schuler）在 Implicator.ai 上的报道写道，Salesforce 在第三季没有再像此前几个季度那样披露 Agentforce 的年经常性收入（annual recurring revenue），而是报告人工智能使用量为 72 亿个 Agentic Work Units，高于第二季的 40 亿。</p><p>彭博社同一轮发帖称，Salesforce 给出的当季销售展望不及预期，加剧了投资者对这家软件公司能否有效从人工智能产品中获得收入的担忧。该帖没有写出展望的具体数字，也没有说明与预期相差多少。</p><p>目前只能确认公司更换了披露口径，以及媒体对展望不及预期的报道。后续要看财报或电话会是否重新说明 Agentforce 的收入贡献。</p><p>来源：Techmeme、Bloomberg　<a href="https://x.com/Techmeme/status/2128324060610544095">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引 Implicator.ai 报道称，Salesforce 在第三季不再像以往那样披露 Agentforce 的年经常性收入，改为报告人工智能使用量为 72 亿个 Agentic Work Units，高于第二季的 40 亿。彭博社则称，该公司当季销售展望不及预期，引发对其人工智能产品变现能力的担忧。展望的具体数字未披露。</dn:summary>
+      <dn:tldr>Salesforce 第三季未再披露 Agentforce 年经常性收入，改报 72 亿个 Agentic Work Units。</dn:tldr>
+      <dn:tldr>该指标较第二季的 40 亿上升。</dn:tldr>
+      <dn:tldr>彭博社称其销售展望不及预期；具体展望数字未披露。</dn:tldr>
+      <dn:content>Techmeme 援引马库斯·舒勒（Marcus Schuler）在 Implicator.ai 上的报道写道，Salesforce 在第三季没有再像此前几个季度那样披露 Agentforce 的年经常性收入（annual recurring revenue），而是报告人工智能使用量为 72 亿个 Agentic Work Units，高于第二季的 40 亿。</dn:content>
+      <dn:content>彭博社同一轮发帖称，Salesforce 给出的当季销售展望不及预期，加剧了投资者对这家软件公司能否有效从人工智能产品中获得收入的担忧。该帖没有写出展望的具体数字，也没有说明与预期相差多少。</dn:content>
+      <dn:content>目前只能确认公司更换了披露口径，以及媒体对展望不及预期的报道。后续要看财报或电话会是否重新说明 Agentforce 的收入贡献。</dn:content>
+      <dn:tags>新服务</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>Techmeme、Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128324060610544095</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 11:02</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>路透：议员称英伟达总法更坦白，仍未打消对华出口合规疑虑</title>
+      <link>https://x.com/Reuters/status/2128320819302641704</link>
+      <guid isPermaLink="true">https://x.com/Reuters/status/2128320819302641704</guid>
+      <pubDate>Thu, 03 Dec 2026 02:50:00 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：路透社报道，美国议员称英伟达总法律顾问蒂姆·特特在闭门问询中的回答比其上司更坦白，但仍未完全打消对该公司遵守对华高端人工智能芯片出口限制的担忧。路透社还称，鲁比奥表示英伟达已告知美国政府将配合调查。议员马斯特另据 Axios 报道指控商务部官员协助规避出口管制，帖子未显示官方认定。</p><p><strong>30 秒速读</strong></p><ul><li>议员称英伟达总法律顾问的闭门回答比黄仁勋更坦白，但仍未打消对华出口合规疑虑。</li><li>鲁比奥称，英伟达已告知美国政府将配合调查。</li><li>另有议员指控商务部官员协助规避出口管制，尚非政府认定结论。</li></ul><p>路透社报道，美国议员称，英伟达总法律顾问蒂姆·特特（Tim Teter）在闭门访谈中的回答比其上司更坦白，但并未完全消除他们对该公司是否遵守美国对华高端人工智能芯片出口限制的担忧。</p><p>同一轮路透社帖子还写道，美国国务卿鲁比奥（Marco Rubio）表示，英伟达已告知美国政府，将配合相关调查。原文没有说明调查的正式名称、范围或时间表。</p><p>Techmeme 援引 Axios 报道称，众议员布赖恩·马斯特（Brian Mast）指控商务部的杰夫·凯斯勒（Jeff Kessler）协助英伟达规避出口管制，并称黄仁勋与中国研究机构存在许多成问题的联系。这是议员的公开指控，帖子未显示政府或公司已对此作出认定。</p><p>目前只能确认这是国会跟进质询和媒体转述。后续要看是否出现正式调查结论，或英伟达、商务部的书面回应。</p><p>来源：Reuters、Techmeme　<a href="https://x.com/Reuters/status/2128320819302641704">原文</a></p>]]></description>
+      <dn:summary>路透社报道，美国议员称英伟达总法律顾问蒂姆·特特在闭门问询中的回答比其上司更坦白，但仍未完全打消对该公司遵守对华高端人工智能芯片出口限制的担忧。路透社还称，鲁比奥表示英伟达已告知美国政府将配合调查。议员马斯特另据 Axios 报道指控商务部官员协助规避出口管制，帖子未显示官方认定。</dn:summary>
+      <dn:tldr>议员称英伟达总法律顾问的闭门回答比黄仁勋更坦白，但仍未打消对华出口合规疑虑。</dn:tldr>
+      <dn:tldr>鲁比奥称，英伟达已告知美国政府将配合调查。</dn:tldr>
+      <dn:tldr>另有议员指控商务部官员协助规避出口管制，尚非政府认定结论。</dn:tldr>
+      <dn:content>路透社报道，美国议员称，英伟达总法律顾问蒂姆·特特（Tim Teter）在闭门访谈中的回答比其上司更坦白，但并未完全消除他们对该公司是否遵守美国对华高端人工智能芯片出口限制的担忧。</dn:content>
+      <dn:content>同一轮路透社帖子还写道，美国国务卿鲁比奥（Marco Rubio）表示，英伟达已告知美国政府，将配合相关调查。原文没有说明调查的正式名称、范围或时间表。</dn:content>
+      <dn:content>Techmeme 援引 Axios 报道称，众议员布赖恩·马斯特（Brian Mast）指控商务部的杰夫·凯斯勒（Jeff Kessler）协助英伟达规避出口管制，并称黄仁勋与中国研究机构存在许多成问题的联系。这是议员的公开指控，帖子未显示政府或公司已对此作出认定。</dn:content>
+      <dn:content>目前只能确认这是国会跟进质询和媒体转述。后续要看是否出现正式调查结论，或英伟达、商务部的书面回应。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Reuters、Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Reuters/status/2128320819302641704</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 10:50</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>消息称中国公司突击蒸馏 Gemini 4，谷歌已封禁可疑账号</title>
+      <link>https://x.com/Techmeme/status/2128307287219716217</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128307287219716217</guid>
+      <pubDate>Thu, 03 Dec 2026 01:56:13 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引《The Information》报道称，在 Anthropic 和 OpenAI 加强限制之后，中国人工智能公司正加紧蒸馏谷歌的 Gemini 4 Carbon 和 Neon；谷歌正在封禁可疑账号。帖子未披露涉及的公司名单、规模或封禁数量。</p><p><strong>30 秒速读</strong></p><ul><li>消息称中国公司正加紧蒸馏谷歌 Gemini 4 的 Carbon 和 Neon。</li><li>报道将这一动向与 Anthropic、OpenAI 加强限制联系起来。</li><li>谷歌正在封禁可疑账号；涉及公司与封禁数量未披露。</li></ul><p>Techmeme 援引《The Information》写道，消息人士称，在 Anthropic 和 OpenAI 收紧限制（crackdowns）之后，中国的人工智能公司正加紧蒸馏（distill）谷歌的 Gemini 4 Carbon 和 Neon。</p><p>该帖还称，谷歌正在封禁可疑账号（banning suspicious accounts）。原文没有列出具体公司名称，也没有给出蒸馏的规模、成功与否，或已被封禁的账号数量。</p><p>这是该媒体的信源报道，不是谷歌或相关中国公司的正式公告。后续要看谷歌是否就账号封禁和模型访问限制给出说明。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128307287219716217">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引《The Information》报道称，在 Anthropic 和 OpenAI 加强限制之后，中国人工智能公司正加紧蒸馏谷歌的 Gemini 4 Carbon 和 Neon；谷歌正在封禁可疑账号。帖子未披露涉及的公司名单、规模或封禁数量。</dn:summary>
+      <dn:tldr>消息称中国公司正加紧蒸馏谷歌 Gemini 4 的 Carbon 和 Neon。</dn:tldr>
+      <dn:tldr>报道将这一动向与 Anthropic、OpenAI 加强限制联系起来。</dn:tldr>
+      <dn:tldr>谷歌正在封禁可疑账号；涉及公司与封禁数量未披露。</dn:tldr>
+      <dn:content>Techmeme 援引《The Information》写道，消息人士称，在 Anthropic 和 OpenAI 收紧限制（crackdowns）之后，中国的人工智能公司正加紧蒸馏（distill）谷歌的 Gemini 4 Carbon 和 Neon。</dn:content>
+      <dn:content>该帖还称，谷歌正在封禁可疑账号（banning suspicious accounts）。原文没有列出具体公司名称，也没有给出蒸馏的规模、成功与否，或已被封禁的账号数量。</dn:content>
+      <dn:content>这是该媒体的信源报道，不是谷歌或相关中国公司的正式公告。后续要看谷歌是否就账号封禁和模型访问限制给出说明。</dn:content>
+      <dn:tags>大模型</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128307287219716217</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 09:56</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>克莱研究所讨论是否向Anthropic的Alpöge颁发黎曼猜想百万奖金</title>
+      <link>https://x.com/latepostnews/status/2128298888453099758</link>
+      <guid isPermaLink="true">https://x.com/latepostnews/status/2128298888453099758</guid>
+      <pubDate>Thu, 03 Dec 2026 01:22:51 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：晚点报道，11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布与 Claude 一起找到了黎曼猜想的一个证明，并发布约 1737 万行 Lean 文件，随后通过了第三方独立验证。Techmeme 援引 BBC 报道称，承诺提供 100 万美元奖金的克莱数学研究所正在讨论是否将其颁给 Alpöge。晚点也提到，有人质疑这不算真正完成证明。</p><p><strong>30 秒速读</strong></p><ul><li>晚点称，Alpöge 与 Claude 于 11 月 20 日发布约 1737 万行 Lean 证明文件，并称已通过第三方验证。</li><li>克莱数学研究所正讨论是否把 100 万美元黎曼猜想奖金颁给他。</li><li>有人质疑这不算真正完成证明，因为缺少可供理解的证明过程。</li></ul><p>晚点报道，11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。他们发布的是一套约 1737 万行的 Lean 文件，随后通过了第三方独立验证。</p><p>Techmeme 援引 BBC 乔·泰迪（Joe Tidy）的报道称，曾承诺向解开黎曼猜想的人提供 100 万美元奖金的克莱数学研究所（Clay Mathematics Institute）表示，正在讨论是否把这笔奖金颁给 Anthropic 的 Alpöge。</p><p>晚点写道，这种发布方式并不常规，甚至有人质疑这不算真正完成证明，因为它没有可供其他数学家理解的证明过程，也暂无法从中获得新问题和新工具。该报道还提到，从 9 月开始，OpenAI 和 Anthropic 就在展开一场数学竞赛，其中包括 OpenAI 一次性释放的 700 多篇论文，以及更早时他们声称解决了千禧年难题之一纳维-斯托克斯方程的几种情形。</p><p>目前这是媒体对证明发布和奖项讨论的报道，不是研究所已经颁奖的公告。后续要看克莱数学研究所是否作出正式决定，以及数学界如何评估这份 Lean 文件。</p><p>来源：晚点 LatePost、Techmeme　<a href="https://x.com/latepostnews/status/2128298888453099758">原文</a></p>]]></description>
+      <dn:summary>晚点报道，11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布与 Claude 一起找到了黎曼猜想的一个证明，并发布约 1737 万行 Lean 文件，随后通过了第三方独立验证。Techmeme 援引 BBC 报道称，承诺提供 100 万美元奖金的克莱数学研究所正在讨论是否将其颁给 Alpöge。晚点也提到，有人质疑这不算真正完成证明。</dn:summary>
+      <dn:tldr>晚点称，Alpöge 与 Claude 于 11 月 20 日发布约 1737 万行 Lean 证明文件，并称已通过第三方验证。</dn:tldr>
+      <dn:tldr>克莱数学研究所正讨论是否把 100 万美元黎曼猜想奖金颁给他。</dn:tldr>
+      <dn:tldr>有人质疑这不算真正完成证明，因为缺少可供理解的证明过程。</dn:tldr>
+      <dn:content>晚点报道，11 月 20 日，任职于 Anthropic 的数学家 Levent Alpöge 宣布，他和 Claude 一起找到了一个黎曼猜想的证明。他们发布的是一套约 1737 万行的 Lean 文件，随后通过了第三方独立验证。</dn:content>
+      <dn:content>Techmeme 援引 BBC 乔·泰迪（Joe Tidy）的报道称，曾承诺向解开黎曼猜想的人提供 100 万美元奖金的克莱数学研究所（Clay Mathematics Institute）表示，正在讨论是否把这笔奖金颁给 Anthropic 的 Alpöge。</dn:content>
+      <dn:content>晚点写道，这种发布方式并不常规，甚至有人质疑这不算真正完成证明，因为它没有可供其他数学家理解的证明过程，也暂无法从中获得新问题和新工具。该报道还提到，从 9 月开始，OpenAI 和 Anthropic 就在展开一场数学竞赛，其中包括 OpenAI 一次性释放的 700 多篇论文，以及更早时他们声称解决了千禧年难题之一纳维-斯托克斯方程的几种情形。</dn:content>
+      <dn:content>目前这是媒体对证明发布和奖项讨论的报道，不是研究所已经颁奖的公告。后续要看克莱数学研究所是否作出正式决定，以及数学界如何评估这份 Lean 文件。</dn:content>
+      <dn:tags>大模型</dn:tags>
+      <dn:importance>科学突破</dn:importance>
+      <dn:source>晚点 LatePost、Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/latepostnews/status/2128298888453099758</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 09:22</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>Zero-HLM提出仿真到真机框架，人形策略可先学长任务再上真机</title>
+      <link>https://x.com/jiqizhixin/status/2128296157520564572</link>
+      <guid isPermaLink="true">https://x.com/jiqizhixin/status/2128296157520564572</guid>
+      <pubDate>Thu, 03 Dec 2026 01:12:00 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：机器之心介绍，Zero-HLM 研究团队在一篇 arXiv 预印本中提出 real-to-sim-to-real 框架，称人形机器人策略可以先从仿真示范中学习长任务，再接触真实机器人。帖子提到场景构建与运动生成是协同工作的，但未披露成功率、任务长度或其他实测数字。</p><p><strong>30 秒速读</strong></p><ul><li>Zero-HLM 提出 real-to-sim-to-real 框架，见 arXiv 预印本。</li><li>该团队称，人形策略可先在仿真示范中学习长任务，再上真机。</li><li>帖子提到场景构建与运动生成协同工作；成功率等数字未披露。</li></ul><p>机器之心发帖称，人形机器人策略可以在接触真实机器人之前，先从仿真示范中学习长任务。Zero-HLM 研究团队在一篇 arXiv 预印本中提出了 real-to-sim-to-real 框架。</p><p>该帖列出的要点之一是：场景构建与运动生成是协同工作的。原文没有给出任务的具体时长、仿真到真机的成功率、对比基线，或其他评测数字。</p><p>目前只能确认这是该团队预印本的介绍。后续要看论文全文是否提供可核对的实验设置和结果。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128296157520564572">原文</a></p>]]></description>
+      <dn:summary>机器之心介绍，Zero-HLM 研究团队在一篇 arXiv 预印本中提出 real-to-sim-to-real 框架，称人形机器人策略可以先从仿真示范中学习长任务，再接触真实机器人。帖子提到场景构建与运动生成是协同工作的，但未披露成功率、任务长度或其他实测数字。</dn:summary>
+      <dn:tldr>Zero-HLM 提出 real-to-sim-to-real 框架，见 arXiv 预印本。</dn:tldr>
+      <dn:tldr>该团队称，人形策略可先在仿真示范中学习长任务，再上真机。</dn:tldr>
+      <dn:tldr>帖子提到场景构建与运动生成协同工作；成功率等数字未披露。</dn:tldr>
+      <dn:content>机器之心发帖称，人形机器人策略可以在接触真实机器人之前，先从仿真示范中学习长任务。Zero-HLM 研究团队在一篇 arXiv 预印本中提出了 real-to-sim-to-real 框架。</dn:content>
+      <dn:content>该帖列出的要点之一是：场景构建与运动生成是协同工作的。原文没有给出任务的具体时长、仿真到真机的成功率、对比基线，或其他评测数字。</dn:content>
+      <dn:content>目前只能确认这是该团队预印本的介绍。后续要看论文全文是否提供可核对的实验设置和结果。</dn:content>
+      <dn:tags>具身智能</dn:tags>
+      <dn:importance>科学突破</dn:importance>
+      <dn:source>机器之心</dn:source>
+      <dn:sourceUrl>https://x.com/jiqizhixin/status/2128296157520564572</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 09:12</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>OpenAI与SpaceX达成协议，向Grok Build（原Cursor）提供模型</title>
+      <link>https://x.com/Techmeme/status/2128284601374355597</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128284601374355597</guid>
+      <pubDate>Thu, 03 Dec 2026 00:26:05 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引路透社卡洛斯·门德斯报道称，OpenAI 与 SpaceX 达成协议，将把 OpenAI 模型接入 Grok Build（原 Cursor）。TechCrunch 也写道，尽管两家公司领导人关系长期曲折，OpenAI 决定不再放弃 Cursor。OpenAI 曾在 8 月表示计划停止向 Cursor 提供模型。协议金额未披露。</p><p><strong>30 秒速读</strong></p><ul><li>报道称 OpenAI 与 SpaceX 达成协议，向 Grok Build（原 Cursor）提供模型。</li><li>TechCrunch 称 OpenAI 决定不再放弃 Cursor。</li><li>OpenAI 曾在 8 月表示计划停止向 Cursor 提供模型；协议金额未披露。</li></ul><p>Techmeme 援引路透社卡洛斯·门德斯（Carlos Méndez）的报道写道，OpenAI 与 SpaceX 达成协议，将把 OpenAI 的模型带到 Grok Build。该帖称，Grok Build 的前身是 Cursor。</p><p>同一轮里，TechCrunch 发帖称，尽管这两家公司领导人之间有着漫长而曲折的历史，OpenAI 还是决定不再放弃（not to ditch）Cursor。</p><p>Techmeme 还提到，OpenAI 曾在 8 月表示，计划停止向 Cursor 提供模型。两则帖子都没有披露协议的金额、期限，也没有说明 Grok Build 与 Cursor 的具体衔接安排。</p><p>目前只能确认这是媒体对一项模型供应协议的报道。后续要看 OpenAI、SpaceX 或相关产品方是否给出正式说明。</p><p>来源：Techmeme、TechCrunch　<a href="https://x.com/Techmeme/status/2128284601374355597">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引路透社卡洛斯·门德斯报道称，OpenAI 与 SpaceX 达成协议，将把 OpenAI 模型接入 Grok Build（原 Cursor）。TechCrunch 也写道，尽管两家公司领导人关系长期曲折，OpenAI 决定不再放弃 Cursor。OpenAI 曾在 8 月表示计划停止向 Cursor 提供模型。协议金额未披露。</dn:summary>
+      <dn:tldr>报道称 OpenAI 与 SpaceX 达成协议，向 Grok Build（原 Cursor）提供模型。</dn:tldr>
+      <dn:tldr>TechCrunch 称 OpenAI 决定不再放弃 Cursor。</dn:tldr>
+      <dn:tldr>OpenAI 曾在 8 月表示计划停止向 Cursor 提供模型；协议金额未披露。</dn:tldr>
+      <dn:content>Techmeme 援引路透社卡洛斯·门德斯（Carlos Méndez）的报道写道，OpenAI 与 SpaceX 达成协议，将把 OpenAI 的模型带到 Grok Build。该帖称，Grok Build 的前身是 Cursor。</dn:content>
+      <dn:content>同一轮里，TechCrunch 发帖称，尽管这两家公司领导人之间有着漫长而曲折的历史，OpenAI 还是决定不再放弃（not to ditch）Cursor。</dn:content>
+      <dn:content>Techmeme 还提到，OpenAI 曾在 8 月表示，计划停止向 Cursor 提供模型。两则帖子都没有披露协议的金额、期限，也没有说明 Grok Build 与 Cursor 的具体衔接安排。</dn:content>
+      <dn:content>目前只能确认这是媒体对一项模型供应协议的报道。后续要看 OpenAI、SpaceX 或相关产品方是否给出正式说明。</dn:content>
+      <dn:tags>新业态</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme、TechCrunch</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128284601374355597</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 08:26</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
     <item>
       <title>《The Information》：马斯克把垂直整合延伸到人形机器人关节制造设备</title>
       <link>https://x.com/theinformation/status/2128263011617903027</link>
@@ -259,6 +394,28 @@
       <dn:theme>blue</dn:theme>
     </item>
     <item>
+      <title>五角大楼证实中国进行了天基武器试验，美中俄都在扩大在轨军力</title>
+      <link>https://x.com/business/status/2128184960469155957</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128184960469155957</guid>
+      <pubDate>Wed, 02 Dec 2026 17:50:08 +0000</pubDate>
+      <category>前沿科技</category>
+      <description><![CDATA[<p><strong>摘要</strong>：彭博社报道，五角大楼证实中国进行了一次天基武器试验，并称这是美国、中国和俄罗斯扩大在轨军事能力竞赛中的最新进展。帖子未披露武器类型、试验时间和地点。</p><p><strong>30 秒速读</strong></p><ul><li>五角大楼证实中国进行了一次天基武器试验。</li><li>报道称，美、中、俄都在扩大在轨军事能力。</li><li>武器类型、试验时间和地点均未披露。</li></ul><p>彭博社报道，五角大楼证实，中国进行了一次天基武器试验（a space-based weapon）。该报道称，这是美国、中国和俄罗斯扩大在轨军事能力竞赛中的最新进展。</p><p>原文没有说明所试验武器的类型、试验日期或地点，也没有给出其他技术细节。</p><p>目前只能确认这是五角大楼的公开表态经媒体转述。后续要看国防部门是否公布更具体的试验信息。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128184960469155957">原文</a></p>]]></description>
+      <dn:summary>彭博社报道，五角大楼证实中国进行了一次天基武器试验，并称这是美国、中国和俄罗斯扩大在轨军事能力竞赛中的最新进展。帖子未披露武器类型、试验时间和地点。</dn:summary>
+      <dn:tldr>五角大楼证实中国进行了一次天基武器试验。</dn:tldr>
+      <dn:tldr>报道称，美、中、俄都在扩大在轨军事能力。</dn:tldr>
+      <dn:tldr>武器类型、试验时间和地点均未披露。</dn:tldr>
+      <dn:content>彭博社报道，五角大楼证实，中国进行了一次天基武器试验（a space-based weapon）。该报道称，这是美国、中国和俄罗斯扩大在轨军事能力竞赛中的最新进展。</dn:content>
+      <dn:content>原文没有说明所试验武器的类型、试验日期或地点，也没有给出其他技术细节。</dn:content>
+      <dn:content>目前只能确认这是五角大楼的公开表态经媒体转述。后续要看国防部门是否公布更具体的试验信息。</dn:content>
+      <dn:tags>航空航天</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128184960469155957</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 01:50</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>emerald</dn:theme>
+    </item>
+    <item>
       <title>谷歌发布 Gemini 4 Live，称比 Gemini 3.8 Live 快 3 倍以上</title>
       <link>https://x.com/Techmeme/status/2128178917530083550</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128178917530083550</guid>
@@ -279,6 +436,28 @@
       <dn:publishDate>2026.12.03 01:26</dn:publishDate>
       <dn:dateGroup>2026-12-03</dn:dateGroup>
       <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>CoreWeave加速出售43亿美元贷款，订单规模超过80亿美元</title>
+      <link>https://x.com/business/status/2128177426769256543</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128177426769256543</guid>
+      <pubDate>Wed, 02 Dec 2026 17:20:12 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：彭博社报道，CoreWeave 在订单达到这笔交易两倍规模后，加快了 43 亿美元贷款的出售，显示尽管市场担心其债务负担，需求仍然强劲。报道称订单规模超过 80 亿美元。</p><p><strong>30 秒速读</strong></p><ul><li>CoreWeave 加快出售一笔 43 亿美元贷款。</li><li>报道称订单达到交易规模的两倍，超过 80 亿美元。</li><li>彭博社称，需求强劲，但市场仍担心其债务负担。</li></ul><p>彭博社报道，CoreWeave 加快了 43 亿美元贷款的出售，因为订单达到了这笔交易的两倍规模。该报道称，订单规模超过 80 亿美元。</p><p>彭博社写道，这一情况凸显出，尽管市场担心该公司的债务负担，需求仍然强劲。原文没有列出贷款利率、期限、投资人构成，也没有给出债务负担的具体数字。</p><p>目前只能确认这是媒体对这笔贷款销售进展的报道。后续要看交易是否完成，以及公司是否披露更完整的融资条款。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128177426769256543">原文</a></p>]]></description>
+      <dn:summary>彭博社报道，CoreWeave 在订单达到这笔交易两倍规模后，加快了 43 亿美元贷款的出售，显示尽管市场担心其债务负担，需求仍然强劲。报道称订单规模超过 80 亿美元。</dn:summary>
+      <dn:tldr>CoreWeave 加快出售一笔 43 亿美元贷款。</dn:tldr>
+      <dn:tldr>报道称订单达到交易规模的两倍，超过 80 亿美元。</dn:tldr>
+      <dn:tldr>彭博社称，需求强劲，但市场仍担心其债务负担。</dn:tldr>
+      <dn:content>彭博社报道，CoreWeave 加快了 43 亿美元贷款的出售，因为订单达到了这笔交易的两倍规模。该报道称，订单规模超过 80 亿美元。</dn:content>
+      <dn:content>彭博社写道，这一情况凸显出，尽管市场担心该公司的债务负担，需求仍然强劲。原文没有列出贷款利率、期限、投资人构成，也没有给出债务负担的具体数字。</dn:content>
+      <dn:content>目前只能确认这是媒体对这笔贷款销售进展的报道。后续要看交易是否完成，以及公司是否披露更完整的融资条款。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128177426769256543</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 01:20</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
     </item>
     <item>
       <title>美国会银行委员会：卢特尼克 12 月 17 日将闭门听证英伟达芯片出口</title>
@@ -633,6 +812,28 @@
       <dn:theme>blue</dn:theme>
     </item>
     <item>
+      <title>消息称特朗普解散拜登时期技术国安专案组，该组曾起诉25案</title>
+      <link>https://x.com/Techmeme/status/2128094649952920035</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128094649952920035</guid>
+      <pubDate>Wed, 02 Dec 2026 11:51:17 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引《纽约时报》报道称，消息人士表示，特朗普解散了拜登时期由司法部和商务部组成的专案组；该组曾提起 25 起技术国家安全案件。报道将此事置于人工智能实验室面临间谍活动威胁的背景之下。解散时间和后续安排未披露。</p><p><strong>30 秒速读</strong></p><ul><li>消息称特朗普解散了拜登时期司法部与商务部的技术国安专案组。</li><li>该专案组曾提起 25 起技术国家安全案件。</li><li>报道提到人工智能实验室面临间谍活动威胁；解散时间未披露。</li></ul><p>Techmeme 援引《纽约时报》写道，消息人士称，特朗普解散了一个拜登时期由司法部和商务部组成的专案组（strike force）。该帖称，这一专案组曾提起 25 起技术国家安全案件。</p><p>报道把此事放在人工智能实验室面临间谍活动威胁的背景下来写。原文没有给出解散的具体日期、专案组的正式名称，也没有说明相关职责将由哪个机构接手。</p><p>这是该报的信源报道，不是白宫或司法部的正式公告。后续要看行政部门是否确认这一调整，以及已立案案件将如何继续办理。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128094649952920035">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引《纽约时报》报道称，消息人士表示，特朗普解散了拜登时期由司法部和商务部组成的专案组；该组曾提起 25 起技术国家安全案件。报道将此事置于人工智能实验室面临间谍活动威胁的背景之下。解散时间和后续安排未披露。</dn:summary>
+      <dn:tldr>消息称特朗普解散了拜登时期司法部与商务部的技术国安专案组。</dn:tldr>
+      <dn:tldr>该专案组曾提起 25 起技术国家安全案件。</dn:tldr>
+      <dn:tldr>报道提到人工智能实验室面临间谍活动威胁；解散时间未披露。</dn:tldr>
+      <dn:content>Techmeme 援引《纽约时报》写道，消息人士称，特朗普解散了一个拜登时期由司法部和商务部组成的专案组（strike force）。该帖称，这一专案组曾提起 25 起技术国家安全案件。</dn:content>
+      <dn:content>报道把此事放在人工智能实验室面临间谍活动威胁的背景下来写。原文没有给出解散的具体日期、专案组的正式名称，也没有说明相关职责将由哪个机构接手。</dn:content>
+      <dn:content>这是该报的信源报道，不是白宫或司法部的正式公告。后续要看行政部门是否确认这一调整，以及已立案案件将如何继续办理。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128094649952920035</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 19:51</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
       <title>路透：美国司法部就芯片走私调查向英伟达发出传票</title>
       <link>https://x.com/Reuters/status/2128075485720506448</link>
       <guid isPermaLink="true">https://x.com/Reuters/status/2128075485720506448</guid>
@@ -725,6 +926,28 @@
       <dn:theme>blue</dn:theme>
     </item>
     <item>
+      <title>Stripe称黑五网一AI智能体订单约2000万美元，Shopify同比增560%</title>
+      <link>https://x.com/Techmeme/status/2128049269454352537</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128049269454352537</guid>
+      <pubDate>Wed, 02 Dec 2026 08:50:57 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引《纽约时报》报道称，Stripe 表示，从黑色星期五到网络星期一，经由 Link 的人工智能智能体订单总计仅约 2000 万美元；Shopify 则称，涉及人工智能辅助商品发现的订单同比增长 560%。两家公司的统计口径不同，不宜直接对比。</p><p><strong>30 秒速读</strong></p><ul><li>Stripe 称，黑五到网一期间经 Link 的 AI 智能体订单总计约 2000 万美元。</li><li>Shopify 称，涉及 AI 辅助商品发现的订单同比增长 560%。</li><li>两家统计口径不同，原文未给出可直接对比的基数。</li></ul><p>Techmeme 援引《纽约时报》写道，Stripe 表示，从黑色星期五到网络星期一，经由 Link 的人工智能智能体订单（AI agent orders）总计仅约 2000 万美元（just ~$20M）。</p><p>同一则帖子称，Shopify 表示，涉及人工智能辅助商品发现（AI-assisted product discovery）的订单同比增长 560%。原文没有给出 Shopify 的订单金额或绝对单量，也没有说明 Stripe 这 2000 万美元占其同期总交易额的比例。</p><p>这两项数字来自不同公司、不同口径，不能直接比较谁更高。目前只能确认这是媒体转述的节日销售数据，后续要看两家公司是否公布更完整的口径和基数。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128049269454352537">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引《纽约时报》报道称，Stripe 表示，从黑色星期五到网络星期一，经由 Link 的人工智能智能体订单总计仅约 2000 万美元；Shopify 则称，涉及人工智能辅助商品发现的订单同比增长 560%。两家公司的统计口径不同，不宜直接对比。</dn:summary>
+      <dn:tldr>Stripe 称，黑五到网一期间经 Link 的 AI 智能体订单总计约 2000 万美元。</dn:tldr>
+      <dn:tldr>Shopify 称，涉及 AI 辅助商品发现的订单同比增长 560%。</dn:tldr>
+      <dn:tldr>两家统计口径不同，原文未给出可直接对比的基数。</dn:tldr>
+      <dn:content>Techmeme 援引《纽约时报》写道，Stripe 表示，从黑色星期五到网络星期一，经由 Link 的人工智能智能体订单（AI agent orders）总计仅约 2000 万美元（just ~$20M）。</dn:content>
+      <dn:content>同一则帖子称，Shopify 表示，涉及人工智能辅助商品发现（AI-assisted product discovery）的订单同比增长 560%。原文没有给出 Shopify 的订单金额或绝对单量，也没有说明 Stripe 这 2000 万美元占其同期总交易额的比例。</dn:content>
+      <dn:content>这两项数字来自不同公司、不同口径，不能直接比较谁更高。目前只能确认这是媒体转述的节日销售数据，后续要看两家公司是否公布更完整的口径和基数。</dn:content>
+      <dn:tags>新零售</dn:tags>
+      <dn:importance>深度数据</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128049269454352537</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 16:50</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
       <title>文件显示：故障的 Waymo 加重奥斯汀、凤凰城和旧金山的城市负担</title>
       <link>https://x.com/Techmeme/status/2128027872661303648</link>
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128027872661303648</guid>
@@ -745,6 +968,28 @@
       <dn:publishDate>2026.12.02 15:25</dn:publishDate>
       <dn:dateGroup>2026-12-02</dn:dateGroup>
       <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>日经：消息称新出口管制冲击英伟达供应链，对华检查拖累出货</title>
+      <link>https://x.com/Techmeme/status/2128010251568029785</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128010251568029785</guid>
+      <pubDate>Wed, 02 Dec 2026 06:15:55 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引《日经亚洲》报道称，消息人士表示，美国新的出口管制对英伟达供应链的冲击超出预期，针对运往中国的芯片和服务器的检查正在拖累出货。帖子未披露受影响的具体产品、延误时长或金额。</p><p><strong>30 秒速读</strong></p><ul><li>消息称美国新出口管制对英伟达供应链的冲击超出预期。</li><li>报道称，对运往中国的芯片和服务器的检查正在拖累出货。</li><li>受影响产品、延误时长和金额均未披露。</li></ul><p>Techmeme 援引《日经亚洲》（Nikkei Asia）的报道写道，消息人士称，英伟达的供应链正面临美国新出口管制带来的、比预期更严重的扰动（worse-than-expected disruption）。</p><p>该帖称，针对运往中国的芯片和服务器的检查，正在拖累出货（stall shipments）。原文没有列出涉及的具体型号、检查程序、延误了多久，也没有给出对营收或出货量的数字影响。</p><p>这是媒体的信源报道，不是英伟达或美国政府的正式说明。后续要看公司或监管部门是否公布更具体的执行口径和出货数据。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128010251568029785">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引《日经亚洲》报道称，消息人士表示，美国新的出口管制对英伟达供应链的冲击超出预期，针对运往中国的芯片和服务器的检查正在拖累出货。帖子未披露受影响的具体产品、延误时长或金额。</dn:summary>
+      <dn:tldr>消息称美国新出口管制对英伟达供应链的冲击超出预期。</dn:tldr>
+      <dn:tldr>报道称，对运往中国的芯片和服务器的检查正在拖累出货。</dn:tldr>
+      <dn:tldr>受影响产品、延误时长和金额均未披露。</dn:tldr>
+      <dn:content>Techmeme 援引《日经亚洲》（Nikkei Asia）的报道写道，消息人士称，英伟达的供应链正面临美国新出口管制带来的、比预期更严重的扰动（worse-than-expected disruption）。</dn:content>
+      <dn:content>该帖称，针对运往中国的芯片和服务器的检查，正在拖累出货（stall shipments）。原文没有列出涉及的具体型号、检查程序、延误了多久，也没有给出对营收或出货量的数字影响。</dn:content>
+      <dn:content>这是媒体的信源报道，不是英伟达或美国政府的正式说明。后续要看公司或监管部门是否公布更具体的执行口径和出货数据。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128010251568029785</dn:sourceUrl>
+      <dn:publishDate>2026.12.02 14:15</dn:publishDate>
+      <dn:dateGroup>2026-12-02</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
     </item>
     <item>
       <title>路透：字节、阿里、腾讯将部分 2027 年英伟达芯片预算转向本土供应商</title>
