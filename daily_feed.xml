@@ -4,9 +4,193 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 20:02:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:55:58 +0000</lastBuildDate>
     <language>zh-cn</language>
     
+    <item>
+      <title>特斯拉董事长称主持评估与SpaceX合并的委员会，交易远未达成</title>
+      <link>https://x.com/business/status/2128636938651353272</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128636938651353272</guid>
+      <pubDate>Thu, 03 Dec 2026 23:46:08 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128636940933050368/AD0F9Z9k?format=jpg&amp;name=orig" alt="图：彭博社帖子链接卡片预览图" /></p><p><strong>摘要</strong>：彭博社称，特斯拉董事长罗宾·登霍姆（Robyn Denholm）确认，她领导评估与 SpaceX 潜在合并的特别委员会，但没有详述两家公司推进交易的进展。TechCrunch 另发帖称，登霍姆表示特斯拉与 SpaceX 还远未达成合并交易。原帖未披露估值、时间表或其他交易条款。</p><p><strong>30 秒速读</strong></p><ul><li>彭博社称，特斯拉董事长登霍姆确认，她领导评估与 SpaceX 潜在合并的特别委员会。</li><li>同一报道称，她没有详述两家公司推进交易的进展。</li><li>TechCrunch 称，登霍姆表示双方还远未达成合并交易；估值和时间表未披露。</li></ul><p>彭博社发帖称，Tesla Chair Robyn Denholm confirmed that she leads the special committee evaluating a potential merger with SpaceX while stopping short of detailing the companies’ progress toward a deal。中文意为：特斯拉董事长罗宾·登霍姆确认，她领导评估与 SpaceX 潜在合并的特别委员会，但没有详述两家公司朝交易推进的进展。</p><p>TechCrunch 另发帖称：Tesla and SpaceX aren&#x27;t close to reaching a deal to merge, Tesla board chair Robin Denholm said。中文意为：特斯拉董事长表示，特斯拉与 SpaceX 还远未达成合并交易。该帖将董事长姓名写作 Robin Denholm，彭博社写作 Robyn Denholm。</p><p>两篇原帖都没有写估值、对价、时间表或其他交易条款。以上内容均来自这次公开读取的原帖。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128636938651353272">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128636940933050368/AD0F9Z9k?format=jpg&amp;name=orig" caption="图：彭博社帖子链接卡片预览图" />
+      <dn:summary>彭博社称，特斯拉董事长罗宾·登霍姆（Robyn Denholm）确认，她领导评估与 SpaceX 潜在合并的特别委员会，但没有详述两家公司推进交易的进展。TechCrunch 另发帖称，登霍姆表示特斯拉与 SpaceX 还远未达成合并交易。原帖未披露估值、时间表或其他交易条款。</dn:summary>
+      <dn:tldr>彭博社称，特斯拉董事长登霍姆确认，她领导评估与 SpaceX 潜在合并的特别委员会。</dn:tldr>
+      <dn:tldr>同一报道称，她没有详述两家公司推进交易的进展。</dn:tldr>
+      <dn:tldr>TechCrunch 称，登霍姆表示双方还远未达成合并交易；估值和时间表未披露。</dn:tldr>
+      <dn:content>彭博社发帖称，Tesla Chair Robyn Denholm confirmed that she leads the special committee evaluating a potential merger with SpaceX while stopping short of detailing the companies’ progress toward a deal。中文意为：特斯拉董事长罗宾·登霍姆确认，她领导评估与 SpaceX 潜在合并的特别委员会，但没有详述两家公司朝交易推进的进展。</dn:content>
+      <dn:content>TechCrunch 另发帖称：Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said。中文意为：特斯拉董事长表示，特斯拉与 SpaceX 还远未达成合并交易。该帖将董事长姓名写作 Robin Denholm，彭博社写作 Robyn Denholm。</dn:content>
+      <dn:content>两篇原帖都没有写估值、对价、时间表或其他交易条款。以上内容均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128636938651353272</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 07:46</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>黄仁勋称知晓英伟达正与美国证券交易委员会沟通</title>
+      <link>https://x.com/business/status/2128627883241267564</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128627883241267564</guid>
+      <pubDate>Thu, 03 Dec 2026 23:10:10 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128627885803962368/vxkYSs8t?format=jpg&amp;name=orig" alt="图：彭博社帖子链接卡片预览图" /></p><p><strong>摘要</strong>：彭博社称，黄仁勋在被问及华尔街监管机构是否正在调查这家芯片公司时表示，他知晓英伟达正与美国证券交易委员会（SEC）沟通。原帖未说明沟通的议题，也未说明是否已经立案。</p><p><strong>30 秒速读</strong></p><ul><li>彭博社称，黄仁勋表示知晓英伟达正与美国证券交易委员会沟通。</li><li>这是他在被问及华尔街监管机构是否正在调查英伟达时作出的回应。</li><li>原帖未说明沟通议题，也未说明是否已经立案。</li></ul><p>彭博社发帖称：Jensen Huang said he is aware Nvidia is in discussions with the SEC, when asked if there is an active investigation by the Wall Street regulator into the chipmaker。中文意为：黄仁勋在被问及华尔街监管机构是否正在对这家芯片公司展开调查时表示，他知晓英伟达正与美国证券交易委员会沟通。</p><p>原帖没有写沟通的具体议题、起始时间，以及是否已进入正式调查。以上内容均来自这次公开读取的原帖。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128627883241267564">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128627885803962368/vxkYSs8t?format=jpg&amp;name=orig" caption="图：彭博社帖子链接卡片预览图" />
+      <dn:summary>彭博社称，黄仁勋在被问及华尔街监管机构是否正在调查这家芯片公司时表示，他知晓英伟达正与美国证券交易委员会（SEC）沟通。原帖未说明沟通的议题，也未说明是否已经立案。</dn:summary>
+      <dn:tldr>彭博社称，黄仁勋表示知晓英伟达正与美国证券交易委员会沟通。</dn:tldr>
+      <dn:tldr>这是他在被问及华尔街监管机构是否正在调查英伟达时作出的回应。</dn:tldr>
+      <dn:tldr>原帖未说明沟通议题，也未说明是否已经立案。</dn:tldr>
+      <dn:content>彭博社发帖称：Jensen Huang said he is aware Nvidia is in discussions with the SEC, when asked if there is an active investigation by the Wall Street regulator into the chipmaker。中文意为：黄仁勋在被问及华尔街监管机构是否正在对这家芯片公司展开调查时表示，他知晓英伟达正与美国证券交易委员会沟通。</dn:content>
+      <dn:content>原帖没有写沟通的具体议题、起始时间，以及是否已进入正式调查。以上内容均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128627883241267564</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 07:10</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>消息称英伟达向部分员工发放两年归属限制性股票，股价较10月峰值跌超30%</title>
+      <link>https://x.com/Techmeme/status/2128624409762300358</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128624409762300358</guid>
+      <pubDate>Thu, 03 Dec 2026 22:56:21 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128634168015814656/HqbIUtKW?format=jpg&amp;name=orig" alt="图：彭博社同事件帖子链接卡片预览图" /></p><p><strong>摘要</strong>：Techmeme 援引彭博社称，英伟达正向部分员工发放一次性限制性股票单位（RSU），两年归属，而非常见的四年；背景是其股价较 10 月峰值下跌超过 30%。原帖未披露发放范围、股票数量和总金额。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme 援引彭博社称，英伟达向部分员工发放一次性限制性股票，两年归属。</li><li>原帖称，常见安排是四年归属。</li><li>同一报道称，背景是英伟达股价较 10 月峰值下跌超过 30%；发放范围和金额未披露。</li></ul><p>Techmeme 发帖称：“Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak”，并标注来源为彭博社。中文意为：有消息称，英伟达正向部分员工发放一次性限制性股票单位，两年归属，而非常见的四年；此前其股价较 10 月峰值下跌超过 30%。</p><p>原帖没有写明覆盖哪些员工、发放数量、总金额，以及归属的其他条件。以上内容均来自这次公开读取的原帖。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128624409762300358">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128634168015814656/HqbIUtKW?format=jpg&amp;name=orig" caption="图：彭博社同事件帖子链接卡片预览图" />
+      <dn:summary>Techmeme 援引彭博社称，英伟达正向部分员工发放一次性限制性股票单位（RSU），两年归属，而非常见的四年；背景是其股价较 10 月峰值下跌超过 30%。原帖未披露发放范围、股票数量和总金额。</dn:summary>
+      <dn:tldr>Techmeme 援引彭博社称，英伟达向部分员工发放一次性限制性股票，两年归属。</dn:tldr>
+      <dn:tldr>原帖称，常见安排是四年归属。</dn:tldr>
+      <dn:tldr>同一报道称，背景是英伟达股价较 10 月峰值下跌超过 30%；发放范围和金额未披露。</dn:tldr>
+      <dn:content>Techmeme 发帖称：“Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak”，并标注来源为彭博社。中文意为：有消息称，英伟达正向部分员工发放一次性限制性股票单位，两年归属，而非常见的四年；此前其股价较 10 月峰值下跌超过 30%。</dn:content>
+      <dn:content>原帖没有写明覆盖哪些员工、发放数量、总金额，以及归属的其他条件。以上内容均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>组织与人事</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128624409762300358</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 06:56</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+      <dn:isRumor>true</dn:isRumor>
+      <dn:rumorLevel>B</dn:rumorLevel>
+      <dn:rumorStatus>unverified</dn:rumorStatus>
+    </item>
+    <item>
+      <title>特朗普表态支持对英伟达展开“强力、严厉且简明”的调查</title>
+      <link>https://x.com/TechCrunch/status/2128622580785459488</link>
+      <guid isPermaLink="true">https://x.com/TechCrunch/status/2128622580785459488</guid>
+      <pubDate>Thu, 03 Dec 2026 22:49:05 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：TechCrunch 称，特朗普总统表态支持对英伟达进行“强力、严厉且简明”（strong, tough, and concise）的调查。原帖还称，处境受压的英伟达首席执行官黄仁勋在本届政府期间一直是特朗普的重要盟友。原帖未说明调查将由哪个机构主导，也未给出表态的时间、场合和原文出处。</p><p><strong>30 秒速读</strong></p><ul><li>TechCrunch 称，特朗普表态支持对英伟达进行“强力、严厉且简明”的调查。</li><li>原帖称，黄仁勋在本届政府期间一直是特朗普的重要盟友。</li><li>原帖未说明调查将由哪个机构主导，也未给出表态场合。</li></ul><p>TechCrunch 发帖称：President Trump signaled that he supported a “strong, tough, and concise” probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration。中文意为：特朗普总统表态支持对英伟达进行“强力、严厉且简明”的调查；原帖并称，处境受压的英伟达首席执行官黄仁勋在本届政府期间一直是特朗普的重要盟友。</p><p>原帖没有写明调查主体、启动时间、调查范围，也没有引用特朗普表态的完整原文或场合。以上内容均来自这次公开读取的原帖。</p><p>来源：TechCrunch　<a href="https://x.com/TechCrunch/status/2128622580785459488">原文</a></p>]]></description>
+      <dn:summary>TechCrunch 称，特朗普总统表态支持对英伟达进行“强力、严厉且简明”（strong, tough, and concise）的调查。原帖还称，处境受压的英伟达首席执行官黄仁勋在本届政府期间一直是特朗普的重要盟友。原帖未说明调查将由哪个机构主导，也未给出表态的时间、场合和原文出处。</dn:summary>
+      <dn:tldr>TechCrunch 称，特朗普表态支持对英伟达进行“强力、严厉且简明”的调查。</dn:tldr>
+      <dn:tldr>原帖称，黄仁勋在本届政府期间一直是特朗普的重要盟友。</dn:tldr>
+      <dn:tldr>原帖未说明调查将由哪个机构主导，也未给出表态场合。</dn:tldr>
+      <dn:content>TechCrunch 发帖称：President Trump signaled that he supported a “strong, tough, and concise” probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration。中文意为：特朗普总统表态支持对英伟达进行“强力、严厉且简明”的调查；原帖并称，处境受压的英伟达首席执行官黄仁勋在本届政府期间一直是特朗普的重要盟友。</dn:content>
+      <dn:content>原帖没有写明调查主体、启动时间、调查范围，也没有引用特朗普表态的完整原文或场合。以上内容均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>TechCrunch</dn:source>
+      <dn:sourceUrl>https://x.com/TechCrunch/status/2128622580785459488</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 06:49</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>消息称Waymo以约1400亿美元估值洽谈约5亿美元员工股权收购</title>
+      <link>https://x.com/Techmeme/status/2128611804926574636</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128611804926574636</guid>
+      <pubDate>Thu, 03 Dec 2026 22:06:16 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128615304020246528/d36DMSVi?format=jpg&amp;name=orig" alt="图：彭博社同事件帖子链接卡片预览图" /></p><p><strong>摘要</strong>：Techmeme 援引彭博社称，Waymo 正洽谈一轮约 5 亿美元的员工股权收购（employee tender offer），估值为约 1400 亿美元，高于今年 2 月的 1260 亿美元；黑石（Blackstone）和红杉（Sequoia）可能共同牵头。原帖未披露交易是否已经敲定，也未写员工出售比例和定价细节。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme 援引彭博社称，Waymo 正洽谈约 5 亿美元的员工股权收购。</li><li>同一报道称，估值为约 1400 亿美元，高于今年 2 月的 1260 亿美元。</li><li>黑石和红杉可能共同牵头；原帖未披露交易是否已经敲定。</li></ul><p>Techmeme 发帖称：“Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender”，并标注来源为彭博社。中文意为：有消息称，Waymo 正洽谈一轮约 5 亿美元的员工股权收购，估值约 1400 亿美元，高于今年 2 月的 1260 亿美元；黑石和红杉可能共同牵头。</p><p>原帖没有写明该轮收购是否已经达成、面向哪些员工、出售比例如何，以及具体定价。以上数字均来自这次公开读取的原帖。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128611804926574636">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128615304020246528/d36DMSVi?format=jpg&amp;name=orig" caption="图：彭博社同事件帖子链接卡片预览图" />
+      <dn:summary>Techmeme 援引彭博社称，Waymo 正洽谈一轮约 5 亿美元的员工股权收购（employee tender offer），估值为约 1400 亿美元，高于今年 2 月的 1260 亿美元；黑石（Blackstone）和红杉（Sequoia）可能共同牵头。原帖未披露交易是否已经敲定，也未写员工出售比例和定价细节。</dn:summary>
+      <dn:tldr>Techmeme 援引彭博社称，Waymo 正洽谈约 5 亿美元的员工股权收购。</dn:tldr>
+      <dn:tldr>同一报道称，估值为约 1400 亿美元，高于今年 2 月的 1260 亿美元。</dn:tldr>
+      <dn:tldr>黑石和红杉可能共同牵头；原帖未披露交易是否已经敲定。</dn:tldr>
+      <dn:content>Techmeme 发帖称：“Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender”，并标注来源为彭博社。中文意为：有消息称，Waymo 正洽谈一轮约 5 亿美元的员工股权收购，估值约 1400 亿美元，高于今年 2 月的 1260 亿美元；黑石和红杉可能共同牵头。</dn:content>
+      <dn:content>原帖没有写明该轮收购是否已经达成、面向哪些员工、出售比例如何，以及具体定价。以上数字均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128611804926574636</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 06:06</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+      <dn:isRumor>true</dn:isRumor>
+      <dn:rumorLevel>B</dn:rumorLevel>
+      <dn:rumorStatus>unverified</dn:rumorStatus>
+    </item>
+    <item>
+      <title>黄仁勋披露英伟达如何怀疑Megaspeed参与芯片走私</title>
+      <link>https://x.com/business/status/2128605255206056353</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128605255206056353</guid>
+      <pubDate>Thu, 03 Dec 2026 21:40:15 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128605262105780224/Z3PSZnNn?format=jpg&amp;name=orig" alt="图：彭博社帖子链接卡片预览图" /></p><p><strong>摘要</strong>：彭博社称，英伟达首席执行官黄仁勋补充了新的细节，说明该公司如何开始怀疑 Megaspeed International 参与芯片走私。原帖没有写明这些细节的具体内容，也未给出时间点或其他涉事方。</p><p><strong>30 秒速读</strong></p><ul><li>彭博社称，黄仁勋补充了英伟达如何开始怀疑 Megaspeed International 参与芯片走私的新细节。</li><li>原帖没有写明这些细节的具体内容。</li><li>原帖也未给出时间点或其他涉事方。</li></ul><p>彭博社发帖称：Nvidia CEO Jensen Huang offered new details about how the company became suspicious that Megaspeed International was involved in chip smuggling。中文意为：英伟达首席执行官黄仁勋补充了新的细节，说明该公司如何开始怀疑 Megaspeed International 参与芯片走私。</p><p>原帖没有转述这些“新细节”的具体内容，也没有写怀疑形成的时间、涉及的货物或其他机构。以上内容均来自这次公开读取的原帖。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128605255206056353">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128605262105780224/Z3PSZnNn?format=jpg&amp;name=orig" caption="图：彭博社帖子链接卡片预览图" />
+      <dn:summary>彭博社称，英伟达首席执行官黄仁勋补充了新的细节，说明该公司如何开始怀疑 Megaspeed International 参与芯片走私。原帖没有写明这些细节的具体内容，也未给出时间点或其他涉事方。</dn:summary>
+      <dn:tldr>彭博社称，黄仁勋补充了英伟达如何开始怀疑 Megaspeed International 参与芯片走私的新细节。</dn:tldr>
+      <dn:tldr>原帖没有写明这些细节的具体内容。</dn:tldr>
+      <dn:tldr>原帖也未给出时间点或其他涉事方。</dn:tldr>
+      <dn:content>彭博社发帖称：Nvidia CEO Jensen Huang offered new details about how the company became suspicious that Megaspeed International was involved in chip smuggling。中文意为：英伟达首席执行官黄仁勋补充了新的细节，说明该公司如何开始怀疑 Megaspeed International 参与芯片走私。</dn:content>
+      <dn:content>原帖没有转述这些“新细节”的具体内容，也没有写怀疑形成的时间、涉及的货物或其他机构。以上内容均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128605255206056353</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 05:40</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>欧罗巴快船今天完成最后一次地球借力飞向木星</title>
+      <link>https://x.com/NASA/status/2128596701346767117</link>
+      <guid isPermaLink="true">https://x.com/NASA/status/2128596701346767117</guid>
+      <pubDate>Thu, 03 Dec 2026 21:06:15 +0000</pubDate>
+      <category>前沿科技</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HYpLat7WgAAOgtC.jpg" alt="图：NASA帖子配图" /></p><p><strong>摘要</strong>：NASA 发帖称，欧罗巴快船（Europa Clipper）今天最后一次飞掠地球，以获取飞向木星的引力加速。帖子介绍，该任务旨在研究木星的冰卫星，并提到相关视频《The Europa Concept》已在 YouTube 发布。原帖未披露飞掠的具体轨道参数和时间点，也未给出到达木星的日期。</p><p><strong>30 秒速读</strong></p><ul><li>NASA 称，欧罗巴快船今天最后一次飞掠地球，以获取飞向木星的引力加速。</li><li>该任务旨在研究木星的冰卫星。</li><li>原帖未披露飞掠轨道参数和抵达木星的日期。</li></ul><p>NASA 发帖称：Today, Europa Clipper is flying by Earth for the last time to get a gravitational boost toward its destination: Jupiter。中文意为：欧罗巴快船今天最后一次飞掠地球，以获取飞向目的地木星的引力加速。</p><p>同一帖子还称，相关介绍视频《The Europa Concept》已在 YouTube 发布。原帖没有写飞掠的具体时刻、轨道高度，以及预计抵达木星的时间。以上内容均来自这次公开读取的原帖。</p><p>来源：NASA　<a href="https://x.com/NASA/status/2128596701346767117">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/media/HYpLat7WgAAOgtC.jpg" caption="图：NASA帖子配图" />
+      <dn:summary>NASA 发帖称，欧罗巴快船（Europa Clipper）今天最后一次飞掠地球，以获取飞向木星的引力加速。帖子介绍，该任务旨在研究木星的冰卫星，并提到相关视频《The Europa Concept》已在 YouTube 发布。原帖未披露飞掠的具体轨道参数和时间点，也未给出到达木星的日期。</dn:summary>
+      <dn:tldr>NASA 称，欧罗巴快船今天最后一次飞掠地球，以获取飞向木星的引力加速。</dn:tldr>
+      <dn:tldr>该任务旨在研究木星的冰卫星。</dn:tldr>
+      <dn:tldr>原帖未披露飞掠轨道参数和抵达木星的日期。</dn:tldr>
+      <dn:content>NASA 发帖称：Today, Europa Clipper is flying by Earth for the last time to get a gravitational boost toward its destination: Jupiter。中文意为：欧罗巴快船今天最后一次飞掠地球，以获取飞向目的地木星的引力加速。</dn:content>
+      <dn:content>同一帖子还称，相关介绍视频《The Europa Concept》已在 YouTube 发布。原帖没有写飞掠的具体时刻、轨道高度，以及预计抵达木星的时间。以上内容均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>航空航天</dn:tags>
+      <dn:importance>深空探索</dn:importance>
+      <dn:source>NASA</dn:source>
+      <dn:sourceUrl>https://x.com/NASA/status/2128596701346767117</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 05:06</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>emerald</dn:theme>
+    </item>
+    <item>
+      <title>消息称NSA加密预警源自OpenAI与Anthropic未发表突破，未危及RSA-2048</title>
+      <link>https://x.com/Techmeme/status/2128589140015153560</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128589140015153560</guid>
+      <pubDate>Thu, 03 Dec 2026 20:36:12 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引《金融时报》称，促使美国国家安全局发布加密预警的是 OpenAI 和 Anthropic 的突破，而不是 Anthropic 已发表的论文；相关发现并未危及 RSA-2048。原帖未披露这些突破的具体内容和发现时间。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme 援引《金融时报》称，国家安全局的加密预警由 OpenAI 和 Anthropic 的突破触发。</li><li>同一报道称，触发因素不是 Anthropic 已发表的论文。</li><li>相关发现并未危及 RSA-2048；突破的具体内容未披露。</li></ul><p>Techmeme 发帖称：“Sources: OpenAI and Anthropic breakthroughs, not Anthropic&#x27;s published papers, prompted the NSA&#x27;s encryption alert; the findings did not compromise RSA-2048”，并标注来源为《金融时报》。中文意为：有消息称，促使美国国家安全局发布加密预警的是 OpenAI 和 Anthropic 的突破，而不是 Anthropic 已发表的论文；相关发现并未危及 RSA-2048。</p><p>原帖没有写这些突破的具体技术内容、发现时间，以及预警文本的更多细节。以上内容均来自这次公开读取的原帖。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128589140015153560">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引《金融时报》称，促使美国国家安全局发布加密预警的是 OpenAI 和 Anthropic 的突破，而不是 Anthropic 已发表的论文；相关发现并未危及 RSA-2048。原帖未披露这些突破的具体内容和发现时间。</dn:summary>
+      <dn:tldr>Techmeme 援引《金融时报》称，国家安全局的加密预警由 OpenAI 和 Anthropic 的突破触发。</dn:tldr>
+      <dn:tldr>同一报道称，触发因素不是 Anthropic 已发表的论文。</dn:tldr>
+      <dn:tldr>相关发现并未危及 RSA-2048；突破的具体内容未披露。</dn:tldr>
+      <dn:content>Techmeme 发帖称：“Sources: OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert; the findings did not compromise RSA-2048”，并标注来源为《金融时报》。中文意为：有消息称，促使美国国家安全局发布加密预警的是 OpenAI 和 Anthropic 的突破，而不是 Anthropic 已发表的论文；相关发现并未危及 RSA-2048。</dn:content>
+      <dn:content>原帖没有写这些突破的具体技术内容、发现时间，以及预警文本的更多细节。以上内容均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128589140015153560</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 04:36</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+      <dn:isRumor>true</dn:isRumor>
+      <dn:rumorLevel>B</dn:rumorLevel>
+      <dn:rumorStatus>unverified</dn:rumorStatus>
+    </item>
     <item>
       <title>消息称美国家安全局要求OpenAI与Anthropic暂停密码学研究</title>
       <link>https://x.com/Techmeme/status/2128577817860522329</link>

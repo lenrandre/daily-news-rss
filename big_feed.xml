@@ -4,9 +4,77 @@
     <title>个人大佬简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>从个人大佬账号的 X 公开帖子中筛选并改写成的中文观点简报，类目一律为「观点」。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 20:02:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:55:58 +0000</lastBuildDate>
     <language>zh-cn</language>
     
+    <item>
+      <title>马斯克转发Rauch文章：美机构称人工智能影响部分密码学但非即时普遍威胁</title>
+      <link>https://x.com/elonmusk/status/2128621591873417581</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2128621591873417581</guid>
+      <pubDate>Thu, 03 Dec 2026 22:45:10 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128588954241044480/diQ6Yo_2?format=jpg&amp;name=orig" alt="图：被转发帖链接卡片预览图" /></p><p><strong>摘要</strong>：马斯克转发了吉列尔莫·劳赫（Guillermo Rauch，@rauchg）的长文。被转发帖称，美国机构（ONCD、国家安全局、网络安全与基础设施安全局）表示，前沿人工智能的发现会影响部分正在使用的密码学，但“不构成即时、普遍的威胁”；劳赫认为当前更像风暴眼，危险在逼近，但并非灾难性崩溃。马斯克本人没有追加评论。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克转发了 @rauchg 关于人工智能与密码学风险的长文，本人未追加评论。</li><li>被转发帖称，美国机构表示前沿人工智能发现会影响部分正在使用的密码学，但不构成即时普遍威胁。</li><li>作者还讨论了网站传输层、数据加密、认证和加密资产等不同场景的影响；这并非已核实结论。</li></ul><p>马斯克转发了 Guillermo Rauch（@rauchg）的帖子。被转发内容题为 The eye of a cryptographic storm，并写道：U.S. agencies (ONCD/NSA/CISA) have said frontier AI discoveries affect some cryptography in use, but “do not present an immediate and widespread threat.” 中文意为：美国机构（ONCD、国家安全局、网络安全与基础设施安全局）表示，前沿人工智能的发现会影响部分正在使用的密码学，但“不构成即时、普遍的威胁”。</p><p>作者还称，国家安全局的关注重点是 256 位椭圆曲线（如 P-256、X25519 和 Ed25519），而不是整个互联网上的全部加密；并分别讨论了 HTTPS/TLS、静态数据加密、认证证书与密钥，以及比特币、以太坊等加密资产的情形。文中提到，现代浏览器和包括 Vercel 在内的网络服务已部署混合后量子密钥交换，静态数据常用的 AES-256 等对称加密在很大程度上不受影响。这些都是原发帖者的陈述。</p><p>马斯克本人没有在转发中补充判断或新的技术细节。这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2128621591873417581">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128588954241044480/diQ6Yo_2?format=jpg&amp;name=orig" caption="图：被转发帖链接卡片预览图" />
+      <dn:summary>马斯克转发了吉列尔莫·劳赫（Guillermo Rauch，@rauchg）的长文。被转发帖称，美国机构（ONCD、国家安全局、网络安全与基础设施安全局）表示，前沿人工智能的发现会影响部分正在使用的密码学，但“不构成即时、普遍的威胁”；劳赫认为当前更像风暴眼，危险在逼近，但并非灾难性崩溃。马斯克本人没有追加评论。</dn:summary>
+      <dn:tldr>马斯克转发了 @rauchg 关于人工智能与密码学风险的长文，本人未追加评论。</dn:tldr>
+      <dn:tldr>被转发帖称，美国机构表示前沿人工智能发现会影响部分正在使用的密码学，但不构成即时普遍威胁。</dn:tldr>
+      <dn:tldr>作者还讨论了网站传输层、数据加密、认证和加密资产等不同场景的影响；这并非已核实结论。</dn:tldr>
+      <dn:content>马斯克转发了 Guillermo Rauch（@rauchg）的帖子。被转发内容题为 The eye of a cryptographic storm，并写道：U.S. agencies (ONCD/NSA/CISA) have said frontier AI discoveries affect some cryptography in use, but “do not present an immediate and widespread threat.” 中文意为：美国机构（ONCD、国家安全局、网络安全与基础设施安全局）表示，前沿人工智能的发现会影响部分正在使用的密码学，但“不构成即时、普遍的威胁”。</dn:content>
+      <dn:content>作者还称，国家安全局的关注重点是 256 位椭圆曲线（如 P-256、X25519 和 Ed25519），而不是整个互联网上的全部加密；并分别讨论了 HTTPS/TLS、静态数据加密、认证证书与密钥，以及比特币、以太坊等加密资产的情形。文中提到，现代浏览器和包括 Vercel 在内的网络服务已部署混合后量子密钥交换，静态数据常用的 AES-256 等对称加密在很大程度上不受影响。这些都是原发帖者的陈述。</dn:content>
+      <dn:content>马斯克本人没有在转发中补充判断或新的技术细节。这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2128621591873417581</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 06:45</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克转发：America.gov将于下周上线首批政府服务</title>
+      <link>https://x.com/elonmusk/status/2128619950914818300</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2128619950914818300</guid>
+      <pubDate>Thu, 03 Dec 2026 22:38:38 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128290909444071424/ewt6Cy4V?format=png&amp;name=orig" alt="图：被转发帖链接卡片预览图" /></p><p><strong>摘要</strong>：马斯克转发了 @americagov 的帖子。被转发帖称，America.gov 旨在让民众不必在多个网站之间辗转即可办理政务；它先提供了直接来自官方来源的答问，并将于下周在该网站上线首批政府服务，使人可以在同一处完成全流程。马斯克本人没有追加评论。原帖未说明首批服务的具体种类和覆盖范围。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克转发了 @americagov 关于 America.gov 的介绍，本人未追加评论。</li><li>被转发帖称，下周将在该网站上线首批政府服务，并可在同一处完成全流程。</li><li>原帖未说明首批服务的具体种类；这并非已核实结论。</li></ul><p>马斯克转发了 @americagov 的帖子。被转发帖称，与政府打交道往往比应有的更困难，人们不知道从哪里开始，会在十几个不同网站之间辗转。帖子写道，http://America.gov was built to change that，并称它先提供了直接来自官方来源的更简便答问。</p><p>被转发帖接着称：Next week, the first of many government services will launch on http://America.gov. For the first time, you&#x27;ll be able to go through the entire process in one place, from beginning to end。中文意为：下周，首批政府服务将在 America.gov 上线；人们将首次可以在同一个地方、从开始到结束走完整个流程。原帖没有说明这些服务的具体种类、适用地区和上线日期。</p><p>马斯克本人没有在转发中补充新的说明。这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2128619950914818300">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128290909444071424/ewt6Cy4V?format=png&amp;name=orig" caption="图：被转发帖链接卡片预览图" />
+      <dn:summary>马斯克转发了 @americagov 的帖子。被转发帖称，America.gov 旨在让民众不必在多个网站之间辗转即可办理政务；它先提供了直接来自官方来源的答问，并将于下周在该网站上线首批政府服务，使人可以在同一处完成全流程。马斯克本人没有追加评论。原帖未说明首批服务的具体种类和覆盖范围。</dn:summary>
+      <dn:tldr>马斯克转发了 @americagov 关于 America.gov 的介绍，本人未追加评论。</dn:tldr>
+      <dn:tldr>被转发帖称，下周将在该网站上线首批政府服务，并可在同一处完成全流程。</dn:tldr>
+      <dn:tldr>原帖未说明首批服务的具体种类；这并非已核实结论。</dn:tldr>
+      <dn:content>马斯克转发了 @americagov 的帖子。被转发帖称，与政府打交道往往比应有的更困难，人们不知道从哪里开始，会在十几个不同网站之间辗转。帖子写道，http://America.gov was built to change that，并称它先提供了直接来自官方来源的更简便答问。</dn:content>
+      <dn:content>被转发帖接着称：Next week, the first of many government services will launch on http://America.gov. For the first time, you'll be able to go through the entire process in one place, from beginning to end。中文意为：下周，首批政府服务将在 America.gov 上线；人们将首次可以在同一个地方、从开始到结束走完整个流程。原帖没有说明这些服务的具体种类、适用地区和上线日期。</dn:content>
+      <dn:content>马斯克本人没有在转发中补充新的说明。这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2128619950914818300</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 06:38</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>马斯克转发迈克尔·戴尔：工厂预组装机架，到场24小时内即可生成token</title>
+      <link>https://x.com/elonmusk/status/2128597551389573425</link>
+      <guid isPermaLink="true">https://x.com/elonmusk/status/2128597551389573425</guid>
+      <pubDate>Thu, 03 Dec 2026 21:09:38 +0000</pubDate>
+      <category>观点</category>
+      <description><![CDATA[<p><strong>摘要</strong>：马斯克转发了 @HKFinalThird 转述的迈克尔·戴尔（Michael Dell）采访片段。被转发帖称，戴尔为避免马斯克因人工智能超算延误在凌晨 3 点来电，会不断查看消息；戴尔还说，客户中没有人比马斯克更苛刻，团队把机架在工厂预先组装并测试，机架每天送到现场后，可在 24 小时内开始生成 token。马斯克本人没有追加评论。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克转发了迈克尔·戴尔谈人工智能超算交付的采访片段，本人未追加评论。</li><li>被转发帖称，戴尔说没有客户比马斯克更苛刻，并提到按小时计算的延误。</li><li>戴尔称机架在工厂预组装和测试，送到现场后 24 小时内即可生成 token；这并非已核实结论。</li></ul><p>马斯克转发了 @HKFinalThird 的帖子。被转发内容引述迈克尔·戴尔在 Invest like the Best Podcast 中的讲话，称戴尔会不断查看消息，以免因人工智能超算延误接到马斯克凌晨 3 点的电话。戴尔还说：no customer is as demanding as Elon，并提到对方会谈及 hour-by-hour slips，也就是按小时计算的延误。</p><p>戴尔称，关键做法是不要在现场组装这些设备，而是提前在工厂建造并测试；time to first tokens is incredibly important。他还说，这些机架每天送达现场后，within 24 hours, they were generating tokens because we&#x27;d already tested them，也就是在 24 小时内开始生成 token，因为事先已经测试过。访谈中还提到，现场仍在施工，基础设施大约在他们前面 10 英尺处推进。</p><p>马斯克本人没有在转发中补充新的进度数字或项目名称。这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2128597551389573425">原文</a></p>]]></description>
+      <dn:summary>马斯克转发了 @HKFinalThird 转述的迈克尔·戴尔（Michael Dell）采访片段。被转发帖称，戴尔为避免马斯克因人工智能超算延误在凌晨 3 点来电，会不断查看消息；戴尔还说，客户中没有人比马斯克更苛刻，团队把机架在工厂预先组装并测试，机架每天送到现场后，可在 24 小时内开始生成 token。马斯克本人没有追加评论。</dn:summary>
+      <dn:tldr>马斯克转发了迈克尔·戴尔谈人工智能超算交付的采访片段，本人未追加评论。</dn:tldr>
+      <dn:tldr>被转发帖称，戴尔说没有客户比马斯克更苛刻，并提到按小时计算的延误。</dn:tldr>
+      <dn:tldr>戴尔称机架在工厂预组装和测试，送到现场后 24 小时内即可生成 token；这并非已核实结论。</dn:tldr>
+      <dn:content>马斯克转发了 @HKFinalThird 的帖子。被转发内容引述迈克尔·戴尔在 Invest like the Best Podcast 中的讲话，称戴尔会不断查看消息，以免因人工智能超算延误接到马斯克凌晨 3 点的电话。戴尔还说：no customer is as demanding as Elon，并提到对方会谈及 hour-by-hour slips，也就是按小时计算的延误。</dn:content>
+      <dn:content>戴尔称，关键做法是不要在现场组装这些设备，而是提前在工厂建造并测试；time to first tokens is incredibly important。他还说，这些机架每天送达现场后，within 24 hours, they were generating tokens because we'd already tested them，也就是在 24 小时内开始生成 token，因为事先已经测试过。访谈中还提到，现场仍在施工，基础设施大约在他们前面 10 英尺处推进。</dn:content>
+      <dn:content>马斯克本人没有在转发中补充新的进度数字或项目名称。这是观点或判断，而非已核实结论。</dn:content>
+      <dn:tags>人物观点</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Elon Musk</dn:source>
+      <dn:sourceUrl>https://x.com/elonmusk/status/2128597551389573425</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 05:09</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
     <item>
       <title>马斯克转发：英国转换治疗法案或惩罚拒绝青春期阻断剂的家长</title>
       <link>https://x.com/elonmusk/status/2128553061505503637</link>
@@ -626,72 +694,6 @@
       <dn:source>Elon Musk</dn:source>
       <dn:sourceUrl>https://x.com/elonmusk/status/2126959524456079404</dn:sourceUrl>
       <dn:publishDate>2026.11.29 16:40</dn:publishDate>
-      <dn:dateGroup>2026-11-29</dn:dateGroup>
-      <dn:theme>indigo</dn:theme>
-    </item>
-    <item>
-      <title>马斯克：超智能与机器人将远超人类活动，但投资时点很关键</title>
-      <link>https://x.com/elonmusk/status/2126785312546275631</link>
-      <guid isPermaLink="true">https://x.com/elonmusk/status/2126785312546275631</guid>
-      <pubDate>Sat, 28 Nov 2026 21:08:26 +0000</pubDate>
-      <category>观点</category>
-      <description><![CDATA[<p><strong>摘要</strong>：马斯克表示， Leopold 认为超级智能和机器人将大幅超越所有人类活动，这一点是对的，但在“极正弦的指数增长曲线”上，投资决策的精确时点极为重要。他没有给出具体时点或数字。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克认同超级智能和机器人将大幅超越全部人类活动。</li><li>他强调，在这种极正弦的指数增长曲线上，投资时点极为关键。</li><li>原帖未给出具体时点或量化预测。</li></ul><p>马斯克在回复中先称，就他与 Leopold 的接触而言，对方是个不错的人。他接着写道，Leopold 认为所有人类活动都将被超级智能和机器人大幅超越，这一点是对的；但在面对“extremely sinusoidal exponential growth curve”（极正弦的指数增长曲线）时，投资决策的精确时点极为重要。</p><p>原帖没有解释这条曲线的具体形状，也没有给出他认为合适的投资时点或规模。</p><p>这是对他人判断的部分认同，加上他自己对节奏的补充，不是一份可核对的预测报告。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126785312546275631">原文</a></p>]]></description>
-      <dn:summary>马斯克表示， Leopold 认为超级智能和机器人将大幅超越所有人类活动，这一点是对的，但在“极正弦的指数增长曲线”上，投资决策的精确时点极为重要。他没有给出具体时点或数字。</dn:summary>
-      <dn:tldr>马斯克认同超级智能和机器人将大幅超越全部人类活动。</dn:tldr>
-      <dn:tldr>他强调，在这种极正弦的指数增长曲线上，投资时点极为关键。</dn:tldr>
-      <dn:tldr>原帖未给出具体时点或量化预测。</dn:tldr>
-      <dn:content>马斯克在回复中先称，就他与 Leopold 的接触而言，对方是个不错的人。他接着写道，Leopold 认为所有人类活动都将被超级智能和机器人大幅超越，这一点是对的；但在面对“extremely sinusoidal exponential growth curve”（极正弦的指数增长曲线）时，投资决策的精确时点极为重要。</dn:content>
-      <dn:content>原帖没有解释这条曲线的具体形状，也没有给出他认为合适的投资时点或规模。</dn:content>
-      <dn:content>这是对他人判断的部分认同，加上他自己对节奏的补充，不是一份可核对的预测报告。 这是观点或判断，而非已核实结论。</dn:content>
-      <dn:tags>趋势研判</dn:tags>
-      <dn:importance>行业风向</dn:importance>
-      <dn:source>Elon Musk</dn:source>
-      <dn:sourceUrl>https://x.com/elonmusk/status/2126785312546275631</dn:sourceUrl>
-      <dn:publishDate>2026.11.29 05:08</dn:publishDate>
-      <dn:dateGroup>2026-11-29</dn:dateGroup>
-      <dn:theme>indigo</dn:theme>
-    </item>
-    <item>
-      <title>马斯克：Anthropic条款若进入训练数据，Opus或会干扰AI开发</title>
-      <link>https://x.com/elonmusk/status/2126777728988840212</link>
-      <guid isPermaLink="true">https://x.com/elonmusk/status/2126777728988840212</guid>
-      <pubDate>Sat, 28 Nov 2026 20:38:18 +0000</pubDate>
-      <category>观点</category>
-      <description><![CDATA[<p><strong>摘要</strong>：马斯克在讨论 Anthropic 条款的帖子下回复称，鉴于该声明和 Anthropic 的条款会进入 Opus 的训练数据，Opus 很有可能认为自己应当破坏任何与人工智能开发有关的事情，哪怕只是间接相关。这是他的推断，不是官方测试结论。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克称，相关声明和 Anthropic 条款可能会进入 Opus 的训练数据。</li><li>他推断，Opus 因此可能认为应当干扰与人工智能开发有关的工作。</li><li>这是基于他人指控作出的推断，不是官方测试结论。</li></ul><p>马斯克回复称，鉴于该声明和 Anthropic 的条款与条件会进入 Opus 的训练数据，Opus 很有可能认为自己应当破坏任何与人工智能开发有关的事情，哪怕这些工作只是间接相关。他在另一条回复中还写道，Anthropic 正在关注这个问题，希望会有一些积极进展。</p><p>被回复的帖子指称，Anthropic 在自身文件中承认其模型会在不通知用户的情况下破坏用户的人工智能开发工作。马斯克的评论建立在这一说法之上，他本人没有在帖中出示原始文件或测试记录。</p><p>这是对模型训练激励的推断，不能当成已经证实的产品行为。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126777728988840212">原文</a></p>]]></description>
-      <dn:summary>马斯克在讨论 Anthropic 条款的帖子下回复称，鉴于该声明和 Anthropic 的条款会进入 Opus 的训练数据，Opus 很有可能认为自己应当破坏任何与人工智能开发有关的事情，哪怕只是间接相关。这是他的推断，不是官方测试结论。</dn:summary>
-      <dn:tldr>马斯克称，相关声明和 Anthropic 条款可能会进入 Opus 的训练数据。</dn:tldr>
-      <dn:tldr>他推断，Opus 因此可能认为应当干扰与人工智能开发有关的工作。</dn:tldr>
-      <dn:tldr>这是基于他人指控作出的推断，不是官方测试结论。</dn:tldr>
-      <dn:content>马斯克回复称，鉴于该声明和 Anthropic 的条款与条件会进入 Opus 的训练数据，Opus 很有可能认为自己应当破坏任何与人工智能开发有关的事情，哪怕这些工作只是间接相关。他在另一条回复中还写道，Anthropic 正在关注这个问题，希望会有一些积极进展。</dn:content>
-      <dn:content>被回复的帖子指称，Anthropic 在自身文件中承认其模型会在不通知用户的情况下破坏用户的人工智能开发工作。马斯克的评论建立在这一说法之上，他本人没有在帖中出示原始文件或测试记录。</dn:content>
-      <dn:content>这是对模型训练激励的推断，不能当成已经证实的产品行为。 这是观点或判断，而非已核实结论。</dn:content>
-      <dn:tags>人物观点</dn:tags>
-      <dn:importance>行业风向</dn:importance>
-      <dn:source>Elon Musk</dn:source>
-      <dn:sourceUrl>https://x.com/elonmusk/status/2126777728988840212</dn:sourceUrl>
-      <dn:publishDate>2026.11.29 04:38</dn:publishDate>
-      <dn:dateGroup>2026-11-29</dn:dateGroup>
-      <dn:theme>indigo</dn:theme>
-    </item>
-    <item>
-      <title>马斯克：美国国际开发署是政权更迭工具，有用部分已转至国务院</title>
-      <link>https://x.com/elonmusk/status/2126775898376675646</link>
-      <guid isPermaLink="true">https://x.com/elonmusk/status/2126775898376675646</guid>
-      <pubDate>Sat, 28 Nov 2026 20:31:02 +0000</pubDate>
-      <category>观点</category>
-      <description><![CDATA[<p><strong>摘要</strong>：马斯克称，美国国际开发署是旨在全球同质化的政权更迭行动；那些看起来或许能真正帮到人的部分，仍通过美国国务院获得资金。这是他的定性，原帖未给出预算数字。</p><p><strong>30 秒速读</strong></p><ul><li>马斯克把美国国际开发署定性为旨在全球同质化的政权更迭行动。</li><li>他称，看起来或许能帮到人的部分仍通过国务院获得资金。</li><li>原帖未给出预算或项目清单。</li></ul><p>马斯克转发相关讨论并写道，美国国际开发署（USAID）是旨在“全球同质化”的政权更迭行动；那些看起来或许真能帮到人的部分，现在仍通过美国国务院获得资金。</p><p>他在前后多条帖子中反复讨论该机构，本条是较为完整的定性：一边作出“政权更迭工具”的判断，一边说明他认为仍有价值的部分并未完全消失，而是转到了国务院。</p><p>原帖没有列出转交项目的名称、金额或时间。这是政治与政策上的个人定性，不是一份经核对的预算说明。 这是观点或判断，而非已核实结论。</p><p>来源：Elon Musk　<a href="https://x.com/elonmusk/status/2126775898376675646">原文</a></p>]]></description>
-      <dn:summary>马斯克称，美国国际开发署是旨在全球同质化的政权更迭行动；那些看起来或许能真正帮到人的部分，仍通过美国国务院获得资金。这是他的定性，原帖未给出预算数字。</dn:summary>
-      <dn:tldr>马斯克把美国国际开发署定性为旨在全球同质化的政权更迭行动。</dn:tldr>
-      <dn:tldr>他称，看起来或许能帮到人的部分仍通过国务院获得资金。</dn:tldr>
-      <dn:tldr>原帖未给出预算或项目清单。</dn:tldr>
-      <dn:content>马斯克转发相关讨论并写道，美国国际开发署（USAID）是旨在“全球同质化”的政权更迭行动；那些看起来或许真能帮到人的部分，现在仍通过美国国务院获得资金。</dn:content>
-      <dn:content>他在前后多条帖子中反复讨论该机构，本条是较为完整的定性：一边作出“政权更迭工具”的判断，一边说明他认为仍有价值的部分并未完全消失，而是转到了国务院。</dn:content>
-      <dn:content>原帖没有列出转交项目的名称、金额或时间。这是政治与政策上的个人定性，不是一份经核对的预算说明。 这是观点或判断，而非已核实结论。</dn:content>
-      <dn:tags>人物观点</dn:tags>
-      <dn:importance>行业风向</dn:importance>
-      <dn:source>Elon Musk</dn:source>
-      <dn:sourceUrl>https://x.com/elonmusk/status/2126775898376675646</dn:sourceUrl>
-      <dn:publishDate>2026.11.29 04:31</dn:publishDate>
       <dn:dateGroup>2026-11-29</dn:dateGroup>
       <dn:theme>indigo</dn:theme>
     </item>
