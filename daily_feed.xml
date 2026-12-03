@@ -4,8 +4,141 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 11:59:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:05:44 +0000</lastBuildDate>
     <language>zh-cn</language>
+    
+    <item>
+      <title>消息称Nscale将IPO推迟至2027年，为Anthropic建数据中心需逾300亿美元</title>
+      <link>https://x.com/Techmeme/status/2128516287341154312</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128516287341154312</guid>
+      <pubDate>Thu, 03 Dec 2026 15:46:43 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引彭博社消息称，Nscale 将 IPO 推迟至 2027 年，时间可能在 3 月，原因是投资者对人工智能建设投入的信心动摇；该公司为 Anthropic 建设数据中心需要 300 亿美元以上资金。彭博另发帖称，这给这家英国新云厂商的融资增加了压力。其余条款未披露。</p><p><strong>30 秒速读</strong></p><ul><li>消息称 Nscale 将 IPO 推迟至 2027 年，时间可能在 3 月。</li><li>推迟背景是投资者对人工智能建设投入的信心动摇。</li><li>为 Anthropic 建设数据中心需要 300 亿美元以上资金，其余条款未披露。</li></ul><p>Techmeme 援引彭博社（Bloomberg）消息称，Nscale 已将首次公开募股（IPO）推迟至 2027 年，时间很可能在 3 月。同一条消息写道，投资者对人工智能建设投入（AI buildout）的信心出现动摇。</p><p>该报道还称，Nscale 为 Anthropic 建设一座数据中心需要 300 亿美元以上资金。彭博自己的帖子则写，Nscale 把 IPO 推迟到明年，给这家英国新云厂商（neocloud）争取融资增加了压力。</p><p>原帖没有公布数据中心地点、已到位融资、新的上市时间表是否已向监管机构提交，也没有给出 300 亿美元以上资金的构成。这是对消息源的媒体转述，后续要看公司是否正式说明。</p><p>来源：Techmeme、Bloomberg　<a href="https://x.com/Techmeme/status/2128516287341154312">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引彭博社消息称，Nscale 将 IPO 推迟至 2027 年，时间可能在 3 月，原因是投资者对人工智能建设投入的信心动摇；该公司为 Anthropic 建设数据中心需要 300 亿美元以上资金。彭博另发帖称，这给这家英国新云厂商的融资增加了压力。其余条款未披露。</dn:summary>
+      <dn:tldr>消息称 Nscale 将 IPO 推迟至 2027 年，时间可能在 3 月。</dn:tldr>
+      <dn:tldr>推迟背景是投资者对人工智能建设投入的信心动摇。</dn:tldr>
+      <dn:tldr>为 Anthropic 建设数据中心需要 300 亿美元以上资金，其余条款未披露。</dn:tldr>
+      <dn:content>Techmeme 援引彭博社（Bloomberg）消息称，Nscale 已将首次公开募股（IPO）推迟至 2027 年，时间很可能在 3 月。同一条消息写道，投资者对人工智能建设投入（AI buildout）的信心出现动摇。</dn:content>
+      <dn:content>该报道还称，Nscale 为 Anthropic 建设一座数据中心需要 300 亿美元以上资金。彭博自己的帖子则写，Nscale 把 IPO 推迟到明年，给这家英国新云厂商（neocloud）争取融资增加了压力。</dn:content>
+      <dn:content>原帖没有公布数据中心地点、已到位融资、新的上市时间表是否已向监管机构提交，也没有给出 300 亿美元以上资金的构成。这是对消息源的媒体转述，后续要看公司是否正式说明。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme、Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128516287341154312</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 23:46</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>黄仁勋出席美国参议院公开听证，议员关注对华芯片销售</title>
+      <link>https://x.com/Reuters/status/2128502061914341620</link>
+      <guid isPermaLink="true">https://x.com/Reuters/status/2128502061914341620</guid>
+      <pubDate>Thu, 03 Dec 2026 14:50:11 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：路透社报道，英伟达首席执行官黄仁勋出席美国参议院公开听证。路透称，英伟达律师表示，中国科技巨头曾就计划中的芯片销售护栏向美国政府提供反馈；议员还称，对黄仁勋和公司最高律师的问询，在出口管制程序和涉华安全做法上出现相互矛盾的说法。TechCrunch 称，参议员沃伦就其对华芯片销售等问题提出批评。听证结果未在原帖中披露。</p><p><strong>30 秒速读</strong></p><ul><li>黄仁勋出席美国参议院公开听证，这是路透所称的他首次公开国会听证。</li><li>路透称，英伟达律师表示中国科技巨头曾就芯片销售护栏向美国政府提供反馈。</li><li>议员称两次问询在出口管制程序和涉华安全做法上说法不一，听证结论未披露。</li></ul><p>路透社（Reuters）报道，英伟达（Nvidia）首席执行官黄仁勋出席美国参议院公开听证。路透在相关帖中称，这是他首次公开的国会听证，参议员、包括马萨诸塞州民主党人伊丽莎白·沃伦（Elizabeth Warren）等，预期会就其涉华问题提出质询。</p><p>路透另帖写道，英伟达律师表示，中国科技巨头曾就计划中的芯片销售护栏（guardrails）向美国政府提供反馈。还有帖称，议员表示，对黄仁勋和英伟达最高律师的问询，在该公司出口管制程序和涉华安全做法上出现了相互矛盾的说法。TechCrunch 则称，沃伦就其对华芯片销售、所谓欺骗以及与特朗普政府的关系提出批评，并将争议框定为国家安全和政治腐败问题。</p><p>上述内容均来自媒体对听证和相关问询的即时报道。原帖没有给出听证的正式结论、护栏的具体条款，也没有列出提供反馈的中国公司名单。所谓欺骗等表述来自议员或媒体转述，不是已认定的调查结论。</p><p>来源：Reuters、TechCrunch　<a href="https://x.com/Reuters/status/2128502061914341620">原文</a></p>]]></description>
+      <dn:summary>路透社报道，英伟达首席执行官黄仁勋出席美国参议院公开听证。路透称，英伟达律师表示，中国科技巨头曾就计划中的芯片销售护栏向美国政府提供反馈；议员还称，对黄仁勋和公司最高律师的问询，在出口管制程序和涉华安全做法上出现相互矛盾的说法。TechCrunch 称，参议员沃伦就其对华芯片销售等问题提出批评。听证结果未在原帖中披露。</dn:summary>
+      <dn:tldr>黄仁勋出席美国参议院公开听证，这是路透所称的他首次公开国会听证。</dn:tldr>
+      <dn:tldr>路透称，英伟达律师表示中国科技巨头曾就芯片销售护栏向美国政府提供反馈。</dn:tldr>
+      <dn:tldr>议员称两次问询在出口管制程序和涉华安全做法上说法不一，听证结论未披露。</dn:tldr>
+      <dn:content>路透社（Reuters）报道，英伟达（Nvidia）首席执行官黄仁勋出席美国参议院公开听证。路透在相关帖中称，这是他首次公开的国会听证，参议员、包括马萨诸塞州民主党人伊丽莎白·沃伦（Elizabeth Warren）等，预期会就其涉华问题提出质询。</dn:content>
+      <dn:content>路透另帖写道，英伟达律师表示，中国科技巨头曾就计划中的芯片销售护栏（guardrails）向美国政府提供反馈。还有帖称，议员表示，对黄仁勋和英伟达最高律师的问询，在该公司出口管制程序和涉华安全做法上出现了相互矛盾的说法。TechCrunch 则称，沃伦就其对华芯片销售、所谓欺骗以及与特朗普政府的关系提出批评，并将争议框定为国家安全和政治腐败问题。</dn:content>
+      <dn:content>上述内容均来自媒体对听证和相关问询的即时报道。原帖没有给出听证的正式结论、护栏的具体条款，也没有列出提供反馈的中国公司名单。所谓欺骗等表述来自议员或媒体转述，不是已认定的调查结论。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Reuters、TechCrunch</dn:source>
+      <dn:sourceUrl>https://x.com/Reuters/status/2128502061914341620</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 22:50</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>文件称长光用16张A800训练吉林一号遥感模型，伊朗2024年曾购该卫星</title>
+      <link>https://x.com/Techmeme/status/2128490989795025021</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128490989795025021</guid>
+      <pubDate>Thu, 03 Dec 2026 14:06:12 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引 CNBC 报道称，文件显示中国公司长光（Chang Guang）使用 16 张英伟达 A800 GPU，训练用于分析吉林一号卫星影像的人工智能模型；报道还称，伊朗在 2024 年购买了一颗吉林一号卫星。其余技术细节和交易条款未披露。</p><p><strong>30 秒速读</strong></p><ul><li>文件称，长光使用 16 张英伟达 A800 GPU 训练分析吉林一号影像的人工智能模型。</li><li>同一报道称，伊朗在 2024 年购买过一颗吉林一号卫星。</li><li>其余技术细节、文件出处和交易条款未披露。</li></ul><p>Techmeme 援引 CNBC 报道称，文件显示，中国公司长光（Chang Guang）使用 16 张英伟达（Nvidia）A800 GPU，训练了一个用于分析吉林一号（Jilin-1）卫星影像的人工智能模型。</p><p>同一条消息还写道，伊朗在 2024 年购买过一颗吉林一号卫星。原帖没有说明这颗卫星与上述模型是否直接相关，也没有给出模型名称、训练时间和影像用途的更多细节。</p><p>这是对文件和媒体报道的转述，不是相关公司的正式公告。文件的完整来源、购买合同金额以及其他技术参数，原帖均未披露。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128490989795025021">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引 CNBC 报道称，文件显示中国公司长光（Chang Guang）使用 16 张英伟达 A800 GPU，训练用于分析吉林一号卫星影像的人工智能模型；报道还称，伊朗在 2024 年购买了一颗吉林一号卫星。其余技术细节和交易条款未披露。</dn:summary>
+      <dn:tldr>文件称，长光使用 16 张英伟达 A800 GPU 训练分析吉林一号影像的人工智能模型。</dn:tldr>
+      <dn:tldr>同一报道称，伊朗在 2024 年购买过一颗吉林一号卫星。</dn:tldr>
+      <dn:tldr>其余技术细节、文件出处和交易条款未披露。</dn:tldr>
+      <dn:content>Techmeme 援引 CNBC 报道称，文件显示，中国公司长光（Chang Guang）使用 16 张英伟达（Nvidia）A800 GPU，训练了一个用于分析吉林一号（Jilin-1）卫星影像的人工智能模型。</dn:content>
+      <dn:content>同一条消息还写道，伊朗在 2024 年购买过一颗吉林一号卫星。原帖没有说明这颗卫星与上述模型是否直接相关，也没有给出模型名称、训练时间和影像用途的更多细节。</dn:content>
+      <dn:content>这是对文件和媒体报道的转述，不是相关公司的正式公告。文件的完整来源、购买合同金额以及其他技术参数，原帖均未披露。</dn:content>
+      <dn:tags>芯片算力</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128490989795025021</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 22:06</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>路透：美国拟议限制促使对华生物技术交易重新评估</title>
+      <link>https://x.com/Reuters/status/2128468085224915088</link>
+      <guid isPermaLink="true">https://x.com/Reuters/status/2128468085224915088</guid>
+      <pubDate>Thu, 03 Dec 2026 12:35:11 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：路透社报道称，拟议中的美国限制措施正促使对华生物技术交易被重新评估。原帖没有说明限制的具体内容、涉及的交易或公司，也没有给出金额。</p><p><strong>30 秒速读</strong></p><ul><li>路透称，拟议中的美国限制措施促使对华生物技术交易被重新评估。</li><li>限制的具体条款、涉及公司与交易金额未披露。</li><li>这是路透的一则标题式报道，后续需看完整报道或官方文本。</li></ul><p>路透社（Reuters）报道称，拟议中的美国限制措施正迫使相关方面重新评估对华生物技术交易（China biotech deals）。</p><p>原帖只有这一句话和原文链接，没有列出拟议限制的名称、监管机构、适用对象，也没有点名任何交易、公司或金额。</p><p>目前只能确认这是对一项尚未落地的政策动向的报道。后续要看完整稿件或美国官方文本，才能核对限制范围和对具体交易的影响。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128468085224915088">原文</a></p>]]></description>
+      <dn:summary>路透社报道称，拟议中的美国限制措施正促使对华生物技术交易被重新评估。原帖没有说明限制的具体内容、涉及的交易或公司，也没有给出金额。</dn:summary>
+      <dn:tldr>路透称，拟议中的美国限制措施促使对华生物技术交易被重新评估。</dn:tldr>
+      <dn:tldr>限制的具体条款、涉及公司与交易金额未披露。</dn:tldr>
+      <dn:tldr>这是路透的一则标题式报道，后续需看完整报道或官方文本。</dn:tldr>
+      <dn:content>路透社（Reuters）报道称，拟议中的美国限制措施正迫使相关方面重新评估对华生物技术交易（China biotech deals）。</dn:content>
+      <dn:content>原帖只有这一句话和原文链接，没有列出拟议限制的名称、监管机构、适用对象，也没有点名任何交易、公司或金额。</dn:content>
+      <dn:content>目前只能确认这是对一项尚未落地的政策动向的报道。后续要看完整稿件或美国官方文本，才能核对限制范围和对具体交易的影响。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Reuters</dn:source>
+      <dn:sourceUrl>https://x.com/Reuters/status/2128468085224915088</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 20:35</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>荷兰议会将敦促美国停止进一步限制阿斯麦对华出口</title>
+      <link>https://x.com/business/status/2128466817307869385</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128466817307869385</guid>
+      <pubDate>Thu, 03 Dec 2026 12:30:08 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：彭博社报道，荷兰议会将敦促美国议员停止一项会进一步限制阿斯麦（ASML）对华出口的法案，并称拟议中的 Match Act 具有强制性和经济损害。原帖未披露表决时间、票数和法案全文。</p><p><strong>30 秒速读</strong></p><ul><li>荷兰议会将敦促美国议员停止进一步限制阿斯麦对华出口的法案。</li><li>议会方面称，拟议中的 Match Act 具有强制性和经济损害。</li><li>表决时间、票数和法案全文未披露。</li></ul><p>彭博社（Bloomberg）报道，荷兰议会将敦促美国议员停止一项会进一步限制阿斯麦（ASML）对华出口的法案。</p><p>该报道写道，荷方称拟议中的 Match Act 具有强制性（coercive），并会造成经济损害（economically damaging）。原帖没有展开法案的具体条款，也没有说明荷兰议会将以何种形式向美国立法者提出这一诉求。</p><p>这是对议会动向的媒体报道，不是美国或荷兰已经通过的新法律。后续要看正式决议文本，以及美国方面是否调整相关立法安排。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128466817307869385">原文</a></p>]]></description>
+      <dn:summary>彭博社报道，荷兰议会将敦促美国议员停止一项会进一步限制阿斯麦（ASML）对华出口的法案，并称拟议中的 Match Act 具有强制性和经济损害。原帖未披露表决时间、票数和法案全文。</dn:summary>
+      <dn:tldr>荷兰议会将敦促美国议员停止进一步限制阿斯麦对华出口的法案。</dn:tldr>
+      <dn:tldr>议会方面称，拟议中的 Match Act 具有强制性和经济损害。</dn:tldr>
+      <dn:tldr>表决时间、票数和法案全文未披露。</dn:tldr>
+      <dn:content>彭博社（Bloomberg）报道，荷兰议会将敦促美国议员停止一项会进一步限制阿斯麦（ASML）对华出口的法案。</dn:content>
+      <dn:content>该报道写道，荷方称拟议中的 Match Act 具有强制性（coercive），并会造成经济损害（economically damaging）。原帖没有展开法案的具体条款，也没有说明荷兰议会将以何种形式向美国立法者提出这一诉求。</dn:content>
+      <dn:content>这是对议会动向的媒体报道，不是美国或荷兰已经通过的新法律。后续要看正式决议文本，以及美国方面是否调整相关立法安排。</dn:content>
+      <dn:tags>产业政策</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128466817307869385</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 20:30</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>MolRSI抗生素筛选实验命中率15.9%，高于专家流程的8.7%</title>
+      <link>https://x.com/jiqizhixin/status/2128459242139213840</link>
+      <guid isPermaLink="true">https://x.com/jiqizhixin/status/2128459242139213840</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:02 +0000</pubDate>
+      <category>前沿科技</category>
+      <description><![CDATA[<p><strong>摘要</strong>：机器之心介绍，MolRSI 的抗生素筛选流程实验命中率为 15.9%，高于此前专家设计流程在相同训练数据和筛选库上的 8.7%。研究人员来自东北大学、博德研究所（Broad Institute of MIT and Harvard）等机构。其余合作机构和方法细节因原帖截断未披露。</p><p><strong>30 秒速读</strong></p><ul><li>MolRSI 抗生素筛选流程的实验命中率为 15.9%。</li><li>在相同训练数据和筛选库上，此前专家设计流程的命中率为 8.7%。</li><li>研究来自东北大学、博德研究所等机构，其余细节未披露。</li></ul><p>机器之心介绍，MolRSI 的抗生素筛选流程（antibiotic screening workflow）实验命中率达到 15.9%，而此前一个由专家设计的流程，在相同的训练数据和筛选库上命中率为 8.7%。</p><p>原帖写明，研究人员来自东北大学（Northeastern University）、博德研究所（the Broad Institute of MIT and Harvard）以及其他机构。由于帖文在链接处被截断，其余合作机构的名称没有完整显示。</p><p>原帖没有给出论文标题、样本量、命中化合物的确认方式或是否已经进入后续试验。目前只能根据上述对比数字理解这项工作的实验表现，具体方法仍需对照完整论文。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128459242139213840">原文</a></p>]]></description>
+      <dn:summary>机器之心介绍，MolRSI 的抗生素筛选流程实验命中率为 15.9%，高于此前专家设计流程在相同训练数据和筛选库上的 8.7%。研究人员来自东北大学、博德研究所（Broad Institute of MIT and Harvard）等机构。其余合作机构和方法细节因原帖截断未披露。</dn:summary>
+      <dn:tldr>MolRSI 抗生素筛选流程的实验命中率为 15.9%。</dn:tldr>
+      <dn:tldr>在相同训练数据和筛选库上，此前专家设计流程的命中率为 8.7%。</dn:tldr>
+      <dn:tldr>研究来自东北大学、博德研究所等机构，其余细节未披露。</dn:tldr>
+      <dn:content>机器之心介绍，MolRSI 的抗生素筛选流程（antibiotic screening workflow）实验命中率达到 15.9%，而此前一个由专家设计的流程，在相同的训练数据和筛选库上命中率为 8.7%。</dn:content>
+      <dn:content>原帖写明，研究人员来自东北大学（Northeastern University）、博德研究所（the Broad Institute of MIT and Harvard）以及其他机构。由于帖文在链接处被截断，其余合作机构的名称没有完整显示。</dn:content>
+      <dn:content>原帖没有给出论文标题、样本量、命中化合物的确认方式或是否已经进入后续试验。目前只能根据上述对比数字理解这项工作的实验表现，具体方法仍需对照完整论文。</dn:content>
+      <dn:tags>生物技术</dn:tags>
+      <dn:importance>科学突破</dn:importance>
+      <dn:source>机器之心</dn:source>
+      <dn:sourceUrl>https://x.com/jiqizhixin/status/2128459242139213840</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 20:00</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>emerald</dn:theme>
+    </item>
     <item>
       <title>亚马逊追加采购蓝源120次新格伦发射，部署逾5000颗卫星</title>
       <link>https://x.com/Techmeme/status/2128458251566280981</link>
