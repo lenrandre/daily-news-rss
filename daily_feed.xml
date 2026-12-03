@@ -4,9 +4,54 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 16:05:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:33:56 +0000</lastBuildDate>
     <language>zh-cn</language>
     
+    <item>
+      <title>加密货币总市值跌破2万亿美元，比特币逼近5万美元</title>
+      <link>https://x.com/Reuters/status/2128524701467070479</link>
+      <guid isPermaLink="true">https://x.com/Reuters/status/2128524701467070479</guid>
+      <pubDate>Thu, 03 Dec 2026 16:20:09 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128524704201801729/Ool8xVw_?format=jpg&amp;name=orig" alt="图：路透社帖子链接卡片预览图" /></p><p><strong>摘要</strong>：路透社称，大型科技公司发出加密警告后，加密货币总市值跌破 2 万亿美元。彭博社另发帖称，比特币跌至接近 5 万美元，并跌至两年低点；美国股指期货下跌，英伟达股价在首席执行官黄仁勋继续作证前下滑。具体警告内容和跌幅未在原帖展开。</p><p><strong>30 秒速读</strong></p><ul><li>路透社称，加密货币总市值在大型科技公司发出加密警告后跌破 2 万亿美元。</li><li>彭博社称，比特币跌至接近 5 万美元，并跌至两年低点。</li><li>彭博另称，美国股指期货下跌，英伟达股价在黄仁勋继续作证前下滑。</li></ul><p>路透社发帖称：“Crypto market value plunges below $2 trillion after big tech encryption warning”，中文意为：大型科技公司发出加密警告后，加密货币总市值急剧跌破 2 万亿美元。原帖没有写明是哪家科技公司、警告具体内容，也没有给出跌破前的市值或跌幅。</p><p>彭博社几乎同时发帖称，比特币跌至接近 5 万美元，引发寻求保护的交易；另一条帖子写道，美国股指期货周四下跌，交易员撤离风险资产，比特币跌至两年低点，英伟达（Nvidia）股价在首席执行官黄仁勋（Jensen Huang）继续作证前下滑。</p><p>两家媒体都没有在帖中给出精确收盘价、触发警告的文件名称，或加密市值的统计口径。以上数字和表述均来自这次公开读取的原帖。</p><p>来源：路透社、Bloomberg　<a href="https://x.com/Reuters/status/2128524701467070479">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128524704201801729/Ool8xVw_?format=jpg&amp;name=orig" caption="图：路透社帖子链接卡片预览图" />
+      <dn:summary>路透社称，大型科技公司发出加密警告后，加密货币总市值跌破 2 万亿美元。彭博社另发帖称，比特币跌至接近 5 万美元，并跌至两年低点；美国股指期货下跌，英伟达股价在首席执行官黄仁勋继续作证前下滑。具体警告内容和跌幅未在原帖展开。</dn:summary>
+      <dn:tldr>路透社称，加密货币总市值在大型科技公司发出加密警告后跌破 2 万亿美元。</dn:tldr>
+      <dn:tldr>彭博社称，比特币跌至接近 5 万美元，并跌至两年低点。</dn:tldr>
+      <dn:tldr>彭博另称，美国股指期货下跌，英伟达股价在黄仁勋继续作证前下滑。</dn:tldr>
+      <dn:content>路透社发帖称：“Crypto market value plunges below $2 trillion after big tech encryption warning”，中文意为：大型科技公司发出加密警告后，加密货币总市值急剧跌破 2 万亿美元。原帖没有写明是哪家科技公司、警告具体内容，也没有给出跌破前的市值或跌幅。</dn:content>
+      <dn:content>彭博社几乎同时发帖称，比特币跌至接近 5 万美元，引发寻求保护的交易；另一条帖子写道，美国股指期货周四下跌，交易员撤离风险资产，比特币跌至两年低点，英伟达（Nvidia）股价在首席执行官黄仁勋（Jensen Huang）继续作证前下滑。</dn:content>
+      <dn:content>两家媒体都没有在帖中给出精确收盘价、触发警告的文件名称，或加密市值的统计口径。以上数字和表述均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>宏观经济</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>路透社、Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/Reuters/status/2128524701467070479</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 00:20</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>Baseten两轮融资30亿美元，估值分别达260亿和300亿美元</title>
+      <link>https://x.com/Techmeme/status/2128518761695318208</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128518761695318208</guid>
+      <pubDate>Thu, 03 Dec 2026 15:56:33 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引 Bloomberg 的 @nmasc_ 称，Baseten 分两轮共融资 30 亿美元，一轮估值 260 亿美元，另一轮估值 300 亿美元，累计融资超过 50 亿美元；该公司上次估值是今年 6 月的 130 亿美元。领投方和其他条款未披露。</p><p><strong>30 秒速读</strong></p><ul><li>消息称 Baseten 分两轮共融资 30 亿美元。</li><li>一轮估值 260 亿美元，另一轮估值 300 亿美元，累计融资超过 50 亿美元。</li><li>上次估值是今年 6 月的 130 亿美元，其余条款未披露。</li></ul><p>Techmeme 发帖援引 Bloomberg 的 @nmasc_ 称，Baseten raised $3B across two tranches, one at a $26B valuation and another at $30B, bringing its total funding to $5B+; it was last valued at $13B in June。中文意为：Baseten 分两轮共融资 30 亿美元，一轮估值为 260 亿美元，另一轮为 300 亿美元，累计融资超过 50 亿美元；上次估值是 6 月的 130 亿美元。</p><p>原帖没有写明两轮各自的金额、时间先后、领投或跟投机构，也没有说明这笔融资是否已经交割。Techmeme 提示完整链接在其网站，但这条公开帖本身没有给出文章地址。</p><p>以上数字全部来自这次读取的 Techmeme 原帖，是对彭博报道的转述，后续要看公司或投资方是否正式说明。</p><p>来源：Techmeme、Bloomberg　<a href="https://x.com/Techmeme/status/2128518761695318208">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引 Bloomberg 的 @nmasc_ 称，Baseten 分两轮共融资 30 亿美元，一轮估值 260 亿美元，另一轮估值 300 亿美元，累计融资超过 50 亿美元；该公司上次估值是今年 6 月的 130 亿美元。领投方和其他条款未披露。</dn:summary>
+      <dn:tldr>消息称 Baseten 分两轮共融资 30 亿美元。</dn:tldr>
+      <dn:tldr>一轮估值 260 亿美元，另一轮估值 300 亿美元，累计融资超过 50 亿美元。</dn:tldr>
+      <dn:tldr>上次估值是今年 6 月的 130 亿美元，其余条款未披露。</dn:tldr>
+      <dn:content>Techmeme 发帖援引 Bloomberg 的 @nmasc_ 称，Baseten raised $3B across two tranches, one at a $26B valuation and another at $30B, bringing its total funding to $5B+; it was last valued at $13B in June。中文意为：Baseten 分两轮共融资 30 亿美元，一轮估值为 260 亿美元，另一轮为 300 亿美元，累计融资超过 50 亿美元；上次估值是 6 月的 130 亿美元。</dn:content>
+      <dn:content>原帖没有写明两轮各自的金额、时间先后、领投或跟投机构，也没有说明这笔融资是否已经交割。Techmeme 提示完整链接在其网站，但这条公开帖本身没有给出文章地址。</dn:content>
+      <dn:content>以上数字全部来自这次读取的 Techmeme 原帖，是对彭博报道的转述，后续要看公司或投资方是否正式说明。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme、Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128518761695318208</dn:sourceUrl>
+      <dn:publishDate>2026.12.03 23:56</dn:publishDate>
+      <dn:dateGroup>2026-12-03</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
     <item>
       <title>消息称Nscale将IPO推迟至2027年，为Anthropic建数据中心需逾300亿美元</title>
       <link>https://x.com/Techmeme/status/2128516287341154312</link>
@@ -35,7 +80,8 @@
       <guid isPermaLink="true">https://x.com/Reuters/status/2128502061914341620</guid>
       <pubDate>Thu, 03 Dec 2026 14:50:11 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：路透社报道，英伟达首席执行官黄仁勋出席美国参议院公开听证。路透称，英伟达律师表示，中国科技巨头曾就计划中的芯片销售护栏向美国政府提供反馈；议员还称，对黄仁勋和公司最高律师的问询，在出口管制程序和涉华安全做法上出现相互矛盾的说法。TechCrunch 称，参议员沃伦就其对华芯片销售等问题提出批评。听证结果未在原帖中披露。</p><p><strong>30 秒速读</strong></p><ul><li>黄仁勋出席美国参议院公开听证，这是路透所称的他首次公开国会听证。</li><li>路透称，英伟达律师表示中国科技巨头曾就芯片销售护栏向美国政府提供反馈。</li><li>议员称两次问询在出口管制程序和涉华安全做法上说法不一，听证结论未披露。</li></ul><p>路透社（Reuters）报道，英伟达（Nvidia）首席执行官黄仁勋出席美国参议院公开听证。路透在相关帖中称，这是他首次公开的国会听证，参议员、包括马萨诸塞州民主党人伊丽莎白·沃伦（Elizabeth Warren）等，预期会就其涉华问题提出质询。</p><p>路透另帖写道，英伟达律师表示，中国科技巨头曾就计划中的芯片销售护栏（guardrails）向美国政府提供反馈。还有帖称，议员表示，对黄仁勋和英伟达最高律师的问询，在该公司出口管制程序和涉华安全做法上出现了相互矛盾的说法。TechCrunch 则称，沃伦就其对华芯片销售、所谓欺骗以及与特朗普政府的关系提出批评，并将争议框定为国家安全和政治腐败问题。</p><p>上述内容均来自媒体对听证和相关问询的即时报道。原帖没有给出听证的正式结论、护栏的具体条款，也没有列出提供反馈的中国公司名单。所谓欺骗等表述来自议员或媒体转述，不是已认定的调查结论。</p><p>来源：Reuters、TechCrunch　<a href="https://x.com/Reuters/status/2128502061914341620">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128502063801774080/uIcUS91f?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：路透社报道，英伟达首席执行官黄仁勋出席美国参议院公开听证。路透称，英伟达律师表示，中国科技巨头曾就计划中的芯片销售护栏向美国政府提供反馈；议员还称，对黄仁勋和公司最高律师的问询，在出口管制程序和涉华安全做法上出现相互矛盾的说法。TechCrunch 称，参议员沃伦就其对华芯片销售等问题提出批评。听证结果未在原帖中披露。</p><p><strong>30 秒速读</strong></p><ul><li>黄仁勋出席美国参议院公开听证，这是路透所称的他首次公开国会听证。</li><li>路透称，英伟达律师表示中国科技巨头曾就芯片销售护栏向美国政府提供反馈。</li><li>议员称两次问询在出口管制程序和涉华安全做法上说法不一，听证结论未披露。</li></ul><p>路透社（Reuters）报道，英伟达（Nvidia）首席执行官黄仁勋出席美国参议院公开听证。路透在相关帖中称，这是他首次公开的国会听证，参议员、包括马萨诸塞州民主党人伊丽莎白·沃伦（Elizabeth Warren）等，预期会就其涉华问题提出质询。</p><p>路透另帖写道，英伟达律师表示，中国科技巨头曾就计划中的芯片销售护栏（guardrails）向美国政府提供反馈。还有帖称，议员表示，对黄仁勋和英伟达最高律师的问询，在该公司出口管制程序和涉华安全做法上出现了相互矛盾的说法。TechCrunch 则称，沃伦就其对华芯片销售、所谓欺骗以及与特朗普政府的关系提出批评，并将争议框定为国家安全和政治腐败问题。</p><p>上述内容均来自媒体对听证和相关问询的即时报道。原帖没有给出听证的正式结论、护栏的具体条款，也没有列出提供反馈的中国公司名单。所谓欺骗等表述来自议员或媒体转述，不是已认定的调查结论。</p><p>来源：Reuters、TechCrunch　<a href="https://x.com/Reuters/status/2128502061914341620">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128502063801774080/uIcUS91f?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>路透社报道，英伟达首席执行官黄仁勋出席美国参议院公开听证。路透称，英伟达律师表示，中国科技巨头曾就计划中的芯片销售护栏向美国政府提供反馈；议员还称，对黄仁勋和公司最高律师的问询，在出口管制程序和涉华安全做法上出现相互矛盾的说法。TechCrunch 称，参议员沃伦就其对华芯片销售等问题提出批评。听证结果未在原帖中披露。</dn:summary>
       <dn:tldr>黄仁勋出席美国参议院公开听证，这是路透所称的他首次公开国会听证。</dn:tldr>
       <dn:tldr>路透称，英伟达律师表示中国科技巨头曾就芯片销售护栏向美国政府提供反馈。</dn:tldr>
@@ -79,7 +125,8 @@
       <guid isPermaLink="true">https://x.com/Reuters/status/2128468085224915088</guid>
       <pubDate>Thu, 03 Dec 2026 12:35:11 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：路透社报道称，拟议中的美国限制措施正促使对华生物技术交易被重新评估。原帖没有说明限制的具体内容、涉及的交易或公司，也没有给出金额。</p><p><strong>30 秒速读</strong></p><ul><li>路透称，拟议中的美国限制措施促使对华生物技术交易被重新评估。</li><li>限制的具体条款、涉及公司与交易金额未披露。</li><li>这是路透的一则标题式报道，后续需看完整报道或官方文本。</li></ul><p>路透社（Reuters）报道称，拟议中的美国限制措施正迫使相关方面重新评估对华生物技术交易（China biotech deals）。</p><p>原帖只有这一句话和原文链接，没有列出拟议限制的名称、监管机构、适用对象，也没有点名任何交易、公司或金额。</p><p>目前只能确认这是对一项尚未落地的政策动向的报道。后续要看完整稿件或美国官方文本，才能核对限制范围和对具体交易的影响。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128468085224915088">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128468088030916608/hwOyY3UH?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：路透社报道称，拟议中的美国限制措施正促使对华生物技术交易被重新评估。原帖没有说明限制的具体内容、涉及的交易或公司，也没有给出金额。</p><p><strong>30 秒速读</strong></p><ul><li>路透称，拟议中的美国限制措施促使对华生物技术交易被重新评估。</li><li>限制的具体条款、涉及公司与交易金额未披露。</li><li>这是路透的一则标题式报道，后续需看完整报道或官方文本。</li></ul><p>路透社（Reuters）报道称，拟议中的美国限制措施正迫使相关方面重新评估对华生物技术交易（China biotech deals）。</p><p>原帖只有这一句话和原文链接，没有列出拟议限制的名称、监管机构、适用对象，也没有点名任何交易、公司或金额。</p><p>目前只能确认这是对一项尚未落地的政策动向的报道。后续要看完整稿件或美国官方文本，才能核对限制范围和对具体交易的影响。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128468085224915088">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128468088030916608/hwOyY3UH?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>路透社报道称，拟议中的美国限制措施正促使对华生物技术交易被重新评估。原帖没有说明限制的具体内容、涉及的交易或公司，也没有给出金额。</dn:summary>
       <dn:tldr>路透称，拟议中的美国限制措施促使对华生物技术交易被重新评估。</dn:tldr>
       <dn:tldr>限制的具体条款、涉及公司与交易金额未披露。</dn:tldr>
@@ -101,7 +148,8 @@
       <guid isPermaLink="true">https://x.com/business/status/2128466817307869385</guid>
       <pubDate>Thu, 03 Dec 2026 12:30:08 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：彭博社报道，荷兰议会将敦促美国议员停止一项会进一步限制阿斯麦（ASML）对华出口的法案，并称拟议中的 Match Act 具有强制性和经济损害。原帖未披露表决时间、票数和法案全文。</p><p><strong>30 秒速读</strong></p><ul><li>荷兰议会将敦促美国议员停止进一步限制阿斯麦对华出口的法案。</li><li>议会方面称，拟议中的 Match Act 具有强制性和经济损害。</li><li>表决时间、票数和法案全文未披露。</li></ul><p>彭博社（Bloomberg）报道，荷兰议会将敦促美国议员停止一项会进一步限制阿斯麦（ASML）对华出口的法案。</p><p>该报道写道，荷方称拟议中的 Match Act 具有强制性（coercive），并会造成经济损害（economically damaging）。原帖没有展开法案的具体条款，也没有说明荷兰议会将以何种形式向美国立法者提出这一诉求。</p><p>这是对议会动向的媒体报道，不是美国或荷兰已经通过的新法律。后续要看正式决议文本，以及美国方面是否调整相关立法安排。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128466817307869385">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128466818553532416/qa_WF7jM?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：彭博社报道，荷兰议会将敦促美国议员停止一项会进一步限制阿斯麦（ASML）对华出口的法案，并称拟议中的 Match Act 具有强制性和经济损害。原帖未披露表决时间、票数和法案全文。</p><p><strong>30 秒速读</strong></p><ul><li>荷兰议会将敦促美国议员停止进一步限制阿斯麦对华出口的法案。</li><li>议会方面称，拟议中的 Match Act 具有强制性和经济损害。</li><li>表决时间、票数和法案全文未披露。</li></ul><p>彭博社（Bloomberg）报道，荷兰议会将敦促美国议员停止一项会进一步限制阿斯麦（ASML）对华出口的法案。</p><p>该报道写道，荷方称拟议中的 Match Act 具有强制性（coercive），并会造成经济损害（economically damaging）。原帖没有展开法案的具体条款，也没有说明荷兰议会将以何种形式向美国立法者提出这一诉求。</p><p>这是对议会动向的媒体报道，不是美国或荷兰已经通过的新法律。后续要看正式决议文本，以及美国方面是否调整相关立法安排。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128466817307869385">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128466818553532416/qa_WF7jM?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>彭博社报道，荷兰议会将敦促美国议员停止一项会进一步限制阿斯麦（ASML）对华出口的法案，并称拟议中的 Match Act 具有强制性和经济损害。原帖未披露表决时间、票数和法案全文。</dn:summary>
       <dn:tldr>荷兰议会将敦促美国议员停止进一步限制阿斯麦对华出口的法案。</dn:tldr>
       <dn:tldr>议会方面称，拟议中的 Match Act 具有强制性和经济损害。</dn:tldr>
@@ -123,7 +171,8 @@
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2128459242139213840</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:02 +0000</pubDate>
       <category>前沿科技</category>
-      <description><![CDATA[<p><strong>摘要</strong>：机器之心介绍，MolRSI 的抗生素筛选流程实验命中率为 15.9%，高于此前专家设计流程在相同训练数据和筛选库上的 8.7%。研究人员来自东北大学、博德研究所（Broad Institute of MIT and Harvard）等机构。其余合作机构和方法细节因原帖截断未披露。</p><p><strong>30 秒速读</strong></p><ul><li>MolRSI 抗生素筛选流程的实验命中率为 15.9%。</li><li>在相同训练数据和筛选库上，此前专家设计流程的命中率为 8.7%。</li><li>研究来自东北大学、博德研究所等机构，其余细节未披露。</li></ul><p>机器之心介绍，MolRSI 的抗生素筛选流程（antibiotic screening workflow）实验命中率达到 15.9%，而此前一个由专家设计的流程，在相同的训练数据和筛选库上命中率为 8.7%。</p><p>原帖写明，研究人员来自东北大学（Northeastern University）、博德研究所（the Broad Institute of MIT and Harvard）以及其他机构。由于帖文在链接处被截断，其余合作机构的名称没有完整显示。</p><p>原帖没有给出论文标题、样本量、命中化合物的确认方式或是否已经进入后续试验。目前只能根据上述对比数字理解这项工作的实验表现，具体方法仍需对照完整论文。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128459242139213840">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HXTywN1XAAAeMzM.png" alt="图：该帖配图" /></p><p><strong>摘要</strong>：机器之心介绍，MolRSI 的抗生素筛选流程实验命中率为 15.9%，高于此前专家设计流程在相同训练数据和筛选库上的 8.7%。研究人员来自东北大学、博德研究所（Broad Institute of MIT and Harvard）等机构。其余合作机构和方法细节因原帖截断未披露。</p><p><strong>30 秒速读</strong></p><ul><li>MolRSI 抗生素筛选流程的实验命中率为 15.9%。</li><li>在相同训练数据和筛选库上，此前专家设计流程的命中率为 8.7%。</li><li>研究来自东北大学、博德研究所等机构，其余细节未披露。</li></ul><p>机器之心介绍，MolRSI 的抗生素筛选流程（antibiotic screening workflow）实验命中率达到 15.9%，而此前一个由专家设计的流程，在相同的训练数据和筛选库上命中率为 8.7%。</p><p>原帖写明，研究人员来自东北大学（Northeastern University）、博德研究所（the Broad Institute of MIT and Harvard）以及其他机构。由于帖文在链接处被截断，其余合作机构的名称没有完整显示。</p><p>原帖没有给出论文标题、样本量、命中化合物的确认方式或是否已经进入后续试验。目前只能根据上述对比数字理解这项工作的实验表现，具体方法仍需对照完整论文。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128459242139213840">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/media/HXTywN1XAAAeMzM.png" caption="图：该帖配图" />
       <dn:summary>机器之心介绍，MolRSI 的抗生素筛选流程实验命中率为 15.9%，高于此前专家设计流程在相同训练数据和筛选库上的 8.7%。研究人员来自东北大学、博德研究所（Broad Institute of MIT and Harvard）等机构。其余合作机构和方法细节因原帖截断未披露。</dn:summary>
       <dn:tldr>MolRSI 抗生素筛选流程的实验命中率为 15.9%。</dn:tldr>
       <dn:tldr>在相同训练数据和筛选库上，此前专家设计流程的命中率为 8.7%。</dn:tldr>
@@ -233,7 +282,8 @@
       <guid isPermaLink="true">https://x.com/Reuters/status/2128429194862297125</guid>
       <pubDate>Thu, 03 Dec 2026 10:00:39 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：路透社报道称，有议员表示，英伟达为获得中国对收购迈络思（Mellanox）交易的批准，曾同意把关键技术留在美国以外。原帖没有指明议员身份，也没有列出所涉技术名称。</p><p><strong>30 秒速读</strong></p><ul><li>路透社援引议员说法，提及英伟达收购迈络思时的对华审批条件。</li><li>该议员称，英伟达曾同意把关键技术留在美国以外。</li><li>议员身份和所涉技术名称均未披露。</li></ul><p>路透社发帖称，有议员表示，英伟达为获得中国对收购迈络思（Mellanox）交易的批准，曾同意把关键技术留在美国以外。</p><p>原帖没有写出这名议员的姓名、职务或发言场合，也没有说明“关键技术”具体指哪些产品、知识产权或研发活动，更没有给出英伟达或中国监管机构的直接回应。</p><p>这是议员对一笔已完成交易附加条件的转述，不是当事方刚发布的官方文件。后续要看是否有听证会记录或公司说明可以核对。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128429194862297125">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128429196825313280/acddGq36?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：路透社报道称，有议员表示，英伟达为获得中国对收购迈络思（Mellanox）交易的批准，曾同意把关键技术留在美国以外。原帖没有指明议员身份，也没有列出所涉技术名称。</p><p><strong>30 秒速读</strong></p><ul><li>路透社援引议员说法，提及英伟达收购迈络思时的对华审批条件。</li><li>该议员称，英伟达曾同意把关键技术留在美国以外。</li><li>议员身份和所涉技术名称均未披露。</li></ul><p>路透社发帖称，有议员表示，英伟达为获得中国对收购迈络思（Mellanox）交易的批准，曾同意把关键技术留在美国以外。</p><p>原帖没有写出这名议员的姓名、职务或发言场合，也没有说明“关键技术”具体指哪些产品、知识产权或研发活动，更没有给出英伟达或中国监管机构的直接回应。</p><p>这是议员对一笔已完成交易附加条件的转述，不是当事方刚发布的官方文件。后续要看是否有听证会记录或公司说明可以核对。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128429194862297125">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128429196825313280/acddGq36?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>路透社报道称，有议员表示，英伟达为获得中国对收购迈络思（Mellanox）交易的批准，曾同意把关键技术留在美国以外。原帖没有指明议员身份，也没有列出所涉技术名称。</dn:summary>
       <dn:tldr>路透社援引议员说法，提及英伟达收购迈络思时的对华审批条件。</dn:tldr>
       <dn:tldr>该议员称，英伟达曾同意把关键技术留在美国以外。</dn:tldr>
@@ -299,7 +349,8 @@
       <guid isPermaLink="true">https://x.com/Reuters/status/2128406428289232961</guid>
       <pubDate>Thu, 03 Dec 2026 08:30:11 +0000</pubDate>
       <category>前沿商业</category>
-      <description><![CDATA[<p><strong>摘要</strong>：路透社报道称，OpenAI 撤回了切断 SpaceX 旗下 Grok Build 使用其模型权限的计划。原帖没有说明此前计划切断的原因、涉及哪些模型，也没有给出恢复使用的条件。</p><p><strong>30 秒速读</strong></p><ul><li>路透社称，OpenAI 撤回了切断 Grok Build 模型权限的计划。</li><li>Grok Build 为 SpaceX 旗下产品。</li><li>切断原因、涉及模型和恢复条件均未披露。</li></ul><p>路透社发帖称，OpenAI 撤回了切断 SpaceX 旗下 Grok Build 使用其模型权限的计划。</p><p>原帖只写了这一结果，没有解释 OpenAI 此前为何计划切断访问、涉及哪些模型或接口，也没有说明这一撤回是双方达成的新协议，还是单方面改变。</p><p>目前只能确认这是路透社对一项商业权限变动的报道。后续要看 OpenAI 或 Grok Build 方面是否公布更完整的说明。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128406428289232961">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128406430168338432/eLcgC8N4?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：路透社报道称，OpenAI 撤回了切断 SpaceX 旗下 Grok Build 使用其模型权限的计划。原帖没有说明此前计划切断的原因、涉及哪些模型，也没有给出恢复使用的条件。</p><p><strong>30 秒速读</strong></p><ul><li>路透社称，OpenAI 撤回了切断 Grok Build 模型权限的计划。</li><li>Grok Build 为 SpaceX 旗下产品。</li><li>切断原因、涉及模型和恢复条件均未披露。</li></ul><p>路透社发帖称，OpenAI 撤回了切断 SpaceX 旗下 Grok Build 使用其模型权限的计划。</p><p>原帖只写了这一结果，没有解释 OpenAI 此前为何计划切断访问、涉及哪些模型或接口，也没有说明这一撤回是双方达成的新协议，还是单方面改变。</p><p>目前只能确认这是路透社对一项商业权限变动的报道。后续要看 OpenAI 或 Grok Build 方面是否公布更完整的说明。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128406428289232961">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128406430168338432/eLcgC8N4?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>路透社报道称，OpenAI 撤回了切断 SpaceX 旗下 Grok Build 使用其模型权限的计划。原帖没有说明此前计划切断的原因、涉及哪些模型，也没有给出恢复使用的条件。</dn:summary>
       <dn:tldr>路透社称，OpenAI 撤回了切断 Grok Build 模型权限的计划。</dn:tldr>
       <dn:tldr>Grok Build 为 SpaceX 旗下产品。</dn:tldr>
@@ -390,7 +441,8 @@
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2128377694546985260</guid>
       <pubDate>Thu, 03 Dec 2026 06:36:00 +0000</pubDate>
       <category>人工智能</category>
-      <description><![CDATA[<p><strong>摘要</strong>：机器之心介绍，华为诺亚实验室 The North Star 团队在 BEHAVIOR Challenge 2026 冠军方案技术报告中提出 HiPhys-RSI：用带冻结视觉语言骨干的编程智能体，把感知、规划与控制工具装配成可复用程序，并在推理时与视觉-语言-动作策略路由切换。比较限于该挑战的环境与评估条件，构建过程允许人工修正，不能称为完全自主。</p><p><strong>30 秒速读</strong></p><ul><li>华为诺亚 The North Star 团队提出 HiPhys-RSI，探索用结构化知识支撑长程家务任务。</li><li>编程智能体根据执行反馈和视频修订代码，成功流程可复用，并可为策略微调生成轨迹。</li><li>比较限于该挑战的环境；构建过程允许人工修正，不能写成完全自主。</li></ul><p>机器之心发帖介绍，华为诺亚实验室 The North Star 团队在 BEHAVIOR Challenge 2026 冠军方案技术报告中提出 HiPhys-RSI，讨论机器人能力既可以通过可复用程序增长，也可以通过更大的学习模型增长，并探索结构化知识如何支撑长程家务任务。</p><p>该方案用一个带冻结视觉语言骨干的编程智能体，从感知、规划和控制工具中装配流水线。它会检查执行反馈和视频、诊断失败并修订代码；成功的流程、约束和条件行为会变成后续任务可复用的知识。推理时，系统在这些流水线与视觉-语言-动作（VLA）策略之间做路由，并用流水线生成的轨迹微调学习到的策略，从而把程序修订和模型训练连起来。</p><p>机器之心写明，报告是在该挑战的环境和评估条件下比较这一混合系统与端到端 VLA 方法的任务表现和泛化；框架还允许在构建过程中进行可选的人工修正，因此不能把其开发过程写成完全自主。原帖提供了技术报告和项目页面链接，没有在帖中给出具体准确率或成功率数字。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128377694546985260">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HXTyqHrW8AENGxJ.jpg" alt="图：该帖配图" /></p><p><strong>摘要</strong>：机器之心介绍，华为诺亚实验室 The North Star 团队在 BEHAVIOR Challenge 2026 冠军方案技术报告中提出 HiPhys-RSI：用带冻结视觉语言骨干的编程智能体，把感知、规划与控制工具装配成可复用程序，并在推理时与视觉-语言-动作策略路由切换。比较限于该挑战的环境与评估条件，构建过程允许人工修正，不能称为完全自主。</p><p><strong>30 秒速读</strong></p><ul><li>华为诺亚 The North Star 团队提出 HiPhys-RSI，探索用结构化知识支撑长程家务任务。</li><li>编程智能体根据执行反馈和视频修订代码，成功流程可复用，并可为策略微调生成轨迹。</li><li>比较限于该挑战的环境；构建过程允许人工修正，不能写成完全自主。</li></ul><p>机器之心发帖介绍，华为诺亚实验室 The North Star 团队在 BEHAVIOR Challenge 2026 冠军方案技术报告中提出 HiPhys-RSI，讨论机器人能力既可以通过可复用程序增长，也可以通过更大的学习模型增长，并探索结构化知识如何支撑长程家务任务。</p><p>该方案用一个带冻结视觉语言骨干的编程智能体，从感知、规划和控制工具中装配流水线。它会检查执行反馈和视频、诊断失败并修订代码；成功的流程、约束和条件行为会变成后续任务可复用的知识。推理时，系统在这些流水线与视觉-语言-动作（VLA）策略之间做路由，并用流水线生成的轨迹微调学习到的策略，从而把程序修订和模型训练连起来。</p><p>机器之心写明，报告是在该挑战的环境和评估条件下比较这一混合系统与端到端 VLA 方法的任务表现和泛化；框架还允许在构建过程中进行可选的人工修正，因此不能把其开发过程写成完全自主。原帖提供了技术报告和项目页面链接，没有在帖中给出具体准确率或成功率数字。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128377694546985260">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/media/HXTyqHrW8AENGxJ.jpg" caption="图：该帖配图" />
       <dn:summary>机器之心介绍，华为诺亚实验室 The North Star 团队在 BEHAVIOR Challenge 2026 冠军方案技术报告中提出 HiPhys-RSI：用带冻结视觉语言骨干的编程智能体，把感知、规划与控制工具装配成可复用程序，并在推理时与视觉-语言-动作策略路由切换。比较限于该挑战的环境与评估条件，构建过程允许人工修正，不能称为完全自主。</dn:summary>
       <dn:tldr>华为诺亚 The North Star 团队提出 HiPhys-RSI，探索用结构化知识支撑长程家务任务。</dn:tldr>
       <dn:tldr>编程智能体根据执行反馈和视频修订代码，成功流程可复用，并可为策略微调生成轨迹。</dn:tldr>
@@ -412,7 +464,8 @@
       <guid isPermaLink="true">https://x.com/Reuters/status/2128363653183193510</guid>
       <pubDate>Thu, 03 Dec 2026 05:40:12 +0000</pubDate>
       <category>人工智能</category>
-      <description><![CDATA[<p><strong>摘要</strong>：路透社援引《The Information》报道称，特斯拉因内存带宽问题放弃了 AI4.5 芯片。原帖没有披露该芯片的原定规格、已经投入的研发规模，也没有说明替代方案。</p><p><strong>30 秒速读</strong></p><ul><li>路透社援引《The Information》称，特斯拉放弃了 AI4.5 芯片。</li><li>报道给出的原因是内存带宽问题。</li><li>芯片规格、投入规模和替代方案均未披露。</li></ul><p>路透社发帖称，据《The Information》报道，特斯拉因内存带宽问题放弃了 AI4.5 芯片。</p><p>原帖只写了这一结论和原因，没有介绍 AI4.5 的原定用途、工艺节点、内存配置，也没有提到特斯拉是否改用现有芯片或其他代工方案。</p><p>这是对一家媒体独家报道的转述，特斯拉方面是否确认，原帖没有说明。后续要看当事方或更完整的报道是否补充技术细节。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128363653183193510">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128363654915522560/U6DedMM6?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：路透社援引《The Information》报道称，特斯拉因内存带宽问题放弃了 AI4.5 芯片。原帖没有披露该芯片的原定规格、已经投入的研发规模，也没有说明替代方案。</p><p><strong>30 秒速读</strong></p><ul><li>路透社援引《The Information》称，特斯拉放弃了 AI4.5 芯片。</li><li>报道给出的原因是内存带宽问题。</li><li>芯片规格、投入规模和替代方案均未披露。</li></ul><p>路透社发帖称，据《The Information》报道，特斯拉因内存带宽问题放弃了 AI4.5 芯片。</p><p>原帖只写了这一结论和原因，没有介绍 AI4.5 的原定用途、工艺节点、内存配置，也没有提到特斯拉是否改用现有芯片或其他代工方案。</p><p>这是对一家媒体独家报道的转述，特斯拉方面是否确认，原帖没有说明。后续要看当事方或更完整的报道是否补充技术细节。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128363653183193510">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128363654915522560/U6DedMM6?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>路透社援引《The Information》报道称，特斯拉因内存带宽问题放弃了 AI4.5 芯片。原帖没有披露该芯片的原定规格、已经投入的研发规模，也没有说明替代方案。</dn:summary>
       <dn:tldr>路透社援引《The Information》称，特斯拉放弃了 AI4.5 芯片。</dn:tldr>
       <dn:tldr>报道给出的原因是内存带宽问题。</dn:tldr>
@@ -434,7 +487,8 @@
       <guid isPermaLink="true">https://x.com/business/status/2128348539939852612</guid>
       <pubDate>Thu, 03 Dec 2026 04:40:09 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：彭博社报道，中国央行行长表示，中国的人工智能龙头企业融资基础相对稳健；与此同时，市场对美国人工智能同行所面临的债务和金融市场风险的担忧正在上升。原帖未披露行长姓名，也未给出具体融资数据。</p><p><strong>30 秒速读</strong></p><ul><li>中国央行行长称，本国人工智能龙头企业的融资基础相对稳健。</li><li>报道同时提到，市场对美国人工智能同行的债务和金融市场风险担忧上升。</li><li>原帖未披露行长姓名，也未给出具体融资数字。</li></ul><p>彭博社发帖称，中国央行行长表示，中国的人工智能龙头企业拥有相对健康的融资基础。报道同时写道，市场对美国人工智能同行所带来的债务和金融市场风险的担忧正在上升。</p><p>原帖用了“相对健康的融资基础”这一概括判断，没有列出企业名单，也没有提供负债率、融资额或比较基准等具体数字，也没有写出行长的姓名。</p><p>这是对央行负责人公开表态的转述。要评估中美人工智能企业的融资状况，还需要看完整讲话和可核对的财务数据。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128348539939852612">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128348542586531840/wEpT8EYW?format=png&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：彭博社报道，中国央行行长表示，中国的人工智能龙头企业融资基础相对稳健；与此同时，市场对美国人工智能同行所面临的债务和金融市场风险的担忧正在上升。原帖未披露行长姓名，也未给出具体融资数据。</p><p><strong>30 秒速读</strong></p><ul><li>中国央行行长称，本国人工智能龙头企业的融资基础相对稳健。</li><li>报道同时提到，市场对美国人工智能同行的债务和金融市场风险担忧上升。</li><li>原帖未披露行长姓名，也未给出具体融资数字。</li></ul><p>彭博社发帖称，中国央行行长表示，中国的人工智能龙头企业拥有相对健康的融资基础。报道同时写道，市场对美国人工智能同行所带来的债务和金融市场风险的担忧正在上升。</p><p>原帖用了“相对健康的融资基础”这一概括判断，没有列出企业名单，也没有提供负债率、融资额或比较基准等具体数字，也没有写出行长的姓名。</p><p>这是对央行负责人公开表态的转述。要评估中美人工智能企业的融资状况，还需要看完整讲话和可核对的财务数据。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128348539939852612">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128348542586531840/wEpT8EYW?format=png&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>彭博社报道，中国央行行长表示，中国的人工智能龙头企业融资基础相对稳健；与此同时，市场对美国人工智能同行所面临的债务和金融市场风险的担忧正在上升。原帖未披露行长姓名，也未给出具体融资数据。</dn:summary>
       <dn:tldr>中国央行行长称，本国人工智能龙头企业的融资基础相对稳健。</dn:tldr>
       <dn:tldr>报道同时提到，市场对美国人工智能同行的债务和金融市场风险担忧上升。</dn:tldr>
@@ -478,7 +532,8 @@
       <guid isPermaLink="true">https://x.com/business/status/2128340986791141381</guid>
       <pubDate>Thu, 03 Dec 2026 04:10:08 +0000</pubDate>
       <category>前沿商业</category>
-      <description><![CDATA[<p><strong>摘要</strong>：彭博社报道，亿万富翁普雷姆吉向一家风险投资机构注资 15 亿美元，用于支持人工智能和硬件。原帖没有写出该机构的名称，也没有说明资金是新增管理规模还是对已有基金的注资。</p><p><strong>30 秒速读</strong></p><ul><li>报道称亿万富翁普雷姆吉向一家风投机构注资 15 亿美元。</li><li>资金用途为支持人工智能和硬件。</li><li>该机构名称及注资结构未披露。</li></ul><p>彭博社发帖称，亿万富翁普雷姆吉（Premji）向一家风险投资机构注入 15 亿美元，用于支持人工智能和硬件。</p><p>原帖标题式的表述没有写出这家风投机构的名称，也没有说明这 15 亿美元是新设基金、增资已有基金，还是对管理机构本身的投入，更没有列出拟投方向的细分领域。</p><p>目前只能确认彭博社报道了这一注资金额和用途。后续要看更完整的报道是否公布机构名称和资金安排。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128340986791141381">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128340988699594753/V2Utczh2?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：彭博社报道，亿万富翁普雷姆吉向一家风险投资机构注资 15 亿美元，用于支持人工智能和硬件。原帖没有写出该机构的名称，也没有说明资金是新增管理规模还是对已有基金的注资。</p><p><strong>30 秒速读</strong></p><ul><li>报道称亿万富翁普雷姆吉向一家风投机构注资 15 亿美元。</li><li>资金用途为支持人工智能和硬件。</li><li>该机构名称及注资结构未披露。</li></ul><p>彭博社发帖称，亿万富翁普雷姆吉（Premji）向一家风险投资机构注入 15 亿美元，用于支持人工智能和硬件。</p><p>原帖标题式的表述没有写出这家风投机构的名称，也没有说明这 15 亿美元是新设基金、增资已有基金，还是对管理机构本身的投入，更没有列出拟投方向的细分领域。</p><p>目前只能确认彭博社报道了这一注资金额和用途。后续要看更完整的报道是否公布机构名称和资金安排。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128340986791141381">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128340988699594753/V2Utczh2?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>彭博社报道，亿万富翁普雷姆吉向一家风险投资机构注资 15 亿美元，用于支持人工智能和硬件。原帖没有写出该机构的名称，也没有说明资金是新增管理规模还是对已有基金的注资。</dn:summary>
       <dn:tldr>报道称亿万富翁普雷姆吉向一家风投机构注资 15 亿美元。</dn:tldr>
       <dn:tldr>资金用途为支持人工智能和硬件。</dn:tldr>
@@ -544,7 +599,8 @@
       <guid isPermaLink="true">https://x.com/Reuters/status/2128320819302641704</guid>
       <pubDate>Thu, 03 Dec 2026 02:50:00 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：路透社报道，美国议员称英伟达总法律顾问蒂姆·特特在闭门问询中的回答比其上司更坦白，但仍未完全打消对该公司遵守对华高端人工智能芯片出口限制的担忧。路透社还称，鲁比奥表示英伟达已告知美国政府将配合调查。议员马斯特另据 Axios 报道指控商务部官员协助规避出口管制，帖子未显示官方认定。</p><p><strong>30 秒速读</strong></p><ul><li>议员称英伟达总法律顾问的闭门回答比黄仁勋更坦白，但仍未打消对华出口合规疑虑。</li><li>鲁比奥称，英伟达已告知美国政府将配合调查。</li><li>另有议员指控商务部官员协助规避出口管制，尚非政府认定结论。</li></ul><p>路透社报道，美国议员称，英伟达总法律顾问蒂姆·特特（Tim Teter）在闭门访谈中的回答比其上司更坦白，但并未完全消除他们对该公司是否遵守美国对华高端人工智能芯片出口限制的担忧。</p><p>同一轮路透社帖子还写道，美国国务卿鲁比奥（Marco Rubio）表示，英伟达已告知美国政府，将配合相关调查。原文没有说明调查的正式名称、范围或时间表。</p><p>Techmeme 援引 Axios 报道称，众议员布赖恩·马斯特（Brian Mast）指控商务部的杰夫·凯斯勒（Jeff Kessler）协助英伟达规避出口管制，并称黄仁勋与中国研究机构存在许多成问题的联系。这是议员的公开指控，帖子未显示政府或公司已对此作出认定。</p><p>目前只能确认这是国会跟进质询和媒体转述。后续要看是否出现正式调查结论，或英伟达、商务部的书面回应。</p><p>来源：Reuters、Techmeme　<a href="https://x.com/Reuters/status/2128320819302641704">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HYlNPfQaoAAxsPJ.jpg" alt="图：该帖配图" /></p><p><strong>摘要</strong>：路透社报道，美国议员称英伟达总法律顾问蒂姆·特特在闭门问询中的回答比其上司更坦白，但仍未完全打消对该公司遵守对华高端人工智能芯片出口限制的担忧。路透社还称，鲁比奥表示英伟达已告知美国政府将配合调查。议员马斯特另据 Axios 报道指控商务部官员协助规避出口管制，帖子未显示官方认定。</p><p><strong>30 秒速读</strong></p><ul><li>议员称英伟达总法律顾问的闭门回答比黄仁勋更坦白，但仍未打消对华出口合规疑虑。</li><li>鲁比奥称，英伟达已告知美国政府将配合调查。</li><li>另有议员指控商务部官员协助规避出口管制，尚非政府认定结论。</li></ul><p>路透社报道，美国议员称，英伟达总法律顾问蒂姆·特特（Tim Teter）在闭门访谈中的回答比其上司更坦白，但并未完全消除他们对该公司是否遵守美国对华高端人工智能芯片出口限制的担忧。</p><p>同一轮路透社帖子还写道，美国国务卿鲁比奥（Marco Rubio）表示，英伟达已告知美国政府，将配合相关调查。原文没有说明调查的正式名称、范围或时间表。</p><p>Techmeme 援引 Axios 报道称，众议员布赖恩·马斯特（Brian Mast）指控商务部的杰夫·凯斯勒（Jeff Kessler）协助英伟达规避出口管制，并称黄仁勋与中国研究机构存在许多成问题的联系。这是议员的公开指控，帖子未显示政府或公司已对此作出认定。</p><p>目前只能确认这是国会跟进质询和媒体转述。后续要看是否出现正式调查结论，或英伟达、商务部的书面回应。</p><p>来源：Reuters、Techmeme　<a href="https://x.com/Reuters/status/2128320819302641704">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/media/HYlNPfQaoAAxsPJ.jpg" caption="图：该帖配图" />
       <dn:summary>路透社报道，美国议员称英伟达总法律顾问蒂姆·特特在闭门问询中的回答比其上司更坦白，但仍未完全打消对该公司遵守对华高端人工智能芯片出口限制的担忧。路透社还称，鲁比奥表示英伟达已告知美国政府将配合调查。议员马斯特另据 Axios 报道指控商务部官员协助规避出口管制，帖子未显示官方认定。</dn:summary>
       <dn:tldr>议员称英伟达总法律顾问的闭门回答比黄仁勋更坦白，但仍未打消对华出口合规疑虑。</dn:tldr>
       <dn:tldr>鲁比奥称，英伟达已告知美国政府将配合调查。</dn:tldr>
@@ -612,7 +668,8 @@
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2128296157520564572</guid>
       <pubDate>Thu, 03 Dec 2026 01:12:00 +0000</pubDate>
       <category>人工智能</category>
-      <description><![CDATA[<p><strong>摘要</strong>：机器之心介绍，Zero-HLM 研究团队在一篇 arXiv 预印本中提出 real-to-sim-to-real 框架，称人形机器人策略可以先从仿真示范中学习长任务，再接触真实机器人。帖子提到场景构建与运动生成是协同工作的，但未披露成功率、任务长度或其他实测数字。</p><p><strong>30 秒速读</strong></p><ul><li>Zero-HLM 提出 real-to-sim-to-real 框架，见 arXiv 预印本。</li><li>该团队称，人形策略可先在仿真示范中学习长任务，再上真机。</li><li>帖子提到场景构建与运动生成协同工作；成功率等数字未披露。</li></ul><p>机器之心发帖称，人形机器人策略可以在接触真实机器人之前，先从仿真示范中学习长任务。Zero-HLM 研究团队在一篇 arXiv 预印本中提出了 real-to-sim-to-real 框架。</p><p>该帖列出的要点之一是：场景构建与运动生成是协同工作的。原文没有给出任务的具体时长、仿真到真机的成功率、对比基线，或其他评测数字。</p><p>目前只能确认这是该团队预印本的介绍。后续要看论文全文是否提供可核对的实验设置和结果。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128296157520564572">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HXTydvwWkAAPfk2.jpg" alt="图：该帖配图" /></p><p><strong>摘要</strong>：机器之心介绍，Zero-HLM 研究团队在一篇 arXiv 预印本中提出 real-to-sim-to-real 框架，称人形机器人策略可以先从仿真示范中学习长任务，再接触真实机器人。帖子提到场景构建与运动生成是协同工作的，但未披露成功率、任务长度或其他实测数字。</p><p><strong>30 秒速读</strong></p><ul><li>Zero-HLM 提出 real-to-sim-to-real 框架，见 arXiv 预印本。</li><li>该团队称，人形策略可先在仿真示范中学习长任务，再上真机。</li><li>帖子提到场景构建与运动生成协同工作；成功率等数字未披露。</li></ul><p>机器之心发帖称，人形机器人策略可以在接触真实机器人之前，先从仿真示范中学习长任务。Zero-HLM 研究团队在一篇 arXiv 预印本中提出了 real-to-sim-to-real 框架。</p><p>该帖列出的要点之一是：场景构建与运动生成是协同工作的。原文没有给出任务的具体时长、仿真到真机的成功率、对比基线，或其他评测数字。</p><p>目前只能确认这是该团队预印本的介绍。后续要看论文全文是否提供可核对的实验设置和结果。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128296157520564572">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/media/HXTydvwWkAAPfk2.jpg" caption="图：该帖配图" />
       <dn:summary>机器之心介绍，Zero-HLM 研究团队在一篇 arXiv 预印本中提出 real-to-sim-to-real 框架，称人形机器人策略可以先从仿真示范中学习长任务，再接触真实机器人。帖子提到场景构建与运动生成是协同工作的，但未披露成功率、任务长度或其他实测数字。</dn:summary>
       <dn:tldr>Zero-HLM 提出 real-to-sim-to-real 框架，见 arXiv 预印本。</dn:tldr>
       <dn:tldr>该团队称，人形策略可先在仿真示范中学习长任务，再上真机。</dn:tldr>
@@ -729,7 +786,8 @@
       <guid isPermaLink="true">https://x.com/theinformation/status/2128245275915333679</guid>
       <pubDate>Wed, 02 Dec 2026 21:49:49 +0000</pubDate>
       <category>前沿商业</category>
-      <description><![CDATA[<p><strong>摘要</strong>：《The Information》称，OpenAI 预计今年将消耗 450 亿美元现金，这一烧钱预测比此前高出 80%，并加大了正在进行的融资压力。该数字与此前同一来源提到的“未来两年消耗 850 亿美元”不是同一口径。原文未披露新预测的完整依据。</p><p><strong>30 秒速读</strong></p><ul><li>报道称 OpenAI 预计今年烧钱 450 亿美元。</li><li>这一预测据报比此前高出 80%，并加大融资压力。</li><li>该数字与此前“未来两年 850 亿美元”不是同一口径，完整依据未披露。</li></ul><p>《The Information》称，OpenAI 预计今年将消耗 450 亿美元（$45 billion）现金。帖子还写道，这一烧钱预测比此前的预测高出 80%，也提高了该公司正在进行的融资的压力。</p><p>需要分开看的是：同一来源此前还曾提到，OpenAI 预计未来两年将消耗 850 亿美元现金。本轮帖子给出的是“今年 450 亿美元”以及“较此前预测高 80%”，原文没有说明这两个口径如何对应，也没有列出新预测所依据的收入或资本开支明细。</p><p>这是媒体对烧钱预测的报道，不是公司正式财报。后续要看 OpenAI 或投资方是否确认今年现金消耗的新预测，以及融资进展。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128245275915333679">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HYkLzJ5XAAAt6-k.jpg" alt="图：该帖配图" /></p><p><strong>摘要</strong>：《The Information》称，OpenAI 预计今年将消耗 450 亿美元现金，这一烧钱预测比此前高出 80%，并加大了正在进行的融资压力。该数字与此前同一来源提到的“未来两年消耗 850 亿美元”不是同一口径。原文未披露新预测的完整依据。</p><p><strong>30 秒速读</strong></p><ul><li>报道称 OpenAI 预计今年烧钱 450 亿美元。</li><li>这一预测据报比此前高出 80%，并加大融资压力。</li><li>该数字与此前“未来两年 850 亿美元”不是同一口径，完整依据未披露。</li></ul><p>《The Information》称，OpenAI 预计今年将消耗 450 亿美元（$45 billion）现金。帖子还写道，这一烧钱预测比此前的预测高出 80%，也提高了该公司正在进行的融资的压力。</p><p>需要分开看的是：同一来源此前还曾提到，OpenAI 预计未来两年将消耗 850 亿美元现金。本轮帖子给出的是“今年 450 亿美元”以及“较此前预测高 80%”，原文没有说明这两个口径如何对应，也没有列出新预测所依据的收入或资本开支明细。</p><p>这是媒体对烧钱预测的报道，不是公司正式财报。后续要看 OpenAI 或投资方是否确认今年现金消耗的新预测，以及融资进展。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128245275915333679">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/media/HYkLzJ5XAAAt6-k.jpg" caption="图：该帖配图" />
       <dn:summary>《The Information》称，OpenAI 预计今年将消耗 450 亿美元现金，这一烧钱预测比此前高出 80%，并加大了正在进行的融资压力。该数字与此前同一来源提到的“未来两年消耗 850 亿美元”不是同一口径。原文未披露新预测的完整依据。</dn:summary>
       <dn:tldr>报道称 OpenAI 预计今年烧钱 450 亿美元。</dn:tldr>
       <dn:tldr>这一预测据报比此前高出 80%，并加大融资压力。</dn:tldr>
@@ -751,7 +809,8 @@
       <guid isPermaLink="true">https://x.com/Reuters/status/2128241583501738244</guid>
       <pubDate>Wed, 02 Dec 2026 21:35:08 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：路透称，美国众议院定于下周就对华汽车禁令进行表决。帖子未披露议案名称、禁令适用范围、例外条款或表决日期的更精确安排。</p><p><strong>30 秒速读</strong></p><ul><li>路透称美国众议院下周将表决对华汽车禁令。</li><li>议案名称、禁令范围和例外条款未披露。</li><li>表决结果和是否能通过，仍待观察。</li></ul><p>路透（Reuters）报道称，美国众议院定于下周就对华汽车禁令（Chinese car ban）进行表决。</p><p>原文没有给出议案的正式名称、禁令覆盖的车辆类型或品牌范围，也没有说明是否设置例外条款，以及具体在下周哪一天表决。</p><p>目前只能确认这是关于议程安排的报道。后续要看议案文本、表决结果，以及参议院和行政分支是否跟进。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128241583501738244">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128241586962079744/8vAJvDtk?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：路透称，美国众议院定于下周就对华汽车禁令进行表决。帖子未披露议案名称、禁令适用范围、例外条款或表决日期的更精确安排。</p><p><strong>30 秒速读</strong></p><ul><li>路透称美国众议院下周将表决对华汽车禁令。</li><li>议案名称、禁令范围和例外条款未披露。</li><li>表决结果和是否能通过，仍待观察。</li></ul><p>路透（Reuters）报道称，美国众议院定于下周就对华汽车禁令（Chinese car ban）进行表决。</p><p>原文没有给出议案的正式名称、禁令覆盖的车辆类型或品牌范围，也没有说明是否设置例外条款，以及具体在下周哪一天表决。</p><p>目前只能确认这是关于议程安排的报道。后续要看议案文本、表决结果，以及参议院和行政分支是否跟进。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128241583501738244">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128241586962079744/8vAJvDtk?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>路透称，美国众议院定于下周就对华汽车禁令进行表决。帖子未披露议案名称、禁令适用范围、例外条款或表决日期的更精确安排。</dn:summary>
       <dn:tldr>路透称美国众议院下周将表决对华汽车禁令。</dn:tldr>
       <dn:tldr>议案名称、禁令范围和例外条款未披露。</dn:tldr>
@@ -820,7 +879,8 @@
       <guid isPermaLink="true">https://x.com/business/status/2128207625586164161</guid>
       <pubDate>Wed, 02 Dec 2026 19:20:12 +0000</pubDate>
       <category>人工智能</category>
-      <description><![CDATA[<p><strong>摘要</strong>：彭博报道称，谷歌计划在美国佐治亚州投资 170 亿美元建设新的数据中心园区，以扩大在该州的布局。报道同时提到，科技公司正在投入数十亿美元建设基础设施，以支持人工智能。帖子未披露园区容量、开工时间和建成时间。</p><p><strong>30 秒速读</strong></p><ul><li>谷歌计划在佐治亚州投资 170 亿美元建设新数据中心园区。</li><li>报道称此举是为扩大在该州布局，并服务人工智能基础设施需求。</li><li>园区容量、开工与建成时间未披露。</li></ul><p>彭博报道称，谷歌计划在美国佐治亚州（Georgia）投资 170 亿美元，建设一个新的数据中心园区，以扩大在该州的布局。</p><p>报道还写道，科技公司正在把数十亿美元投入基础设施建设，以支持人工智能。原文没有给出这座新园区的算力或电力容量，也没有写开工和建成时间。</p><p>目前只能确认这是媒体披露的投资计划，不是对容量或上线节奏的官方细目。后续要看谷歌是否公布选址细节和建设时间表。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128207625586164161">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128207627662299136/y3Dbu7Ho?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：彭博报道称，谷歌计划在美国佐治亚州投资 170 亿美元建设新的数据中心园区，以扩大在该州的布局。报道同时提到，科技公司正在投入数十亿美元建设基础设施，以支持人工智能。帖子未披露园区容量、开工时间和建成时间。</p><p><strong>30 秒速读</strong></p><ul><li>谷歌计划在佐治亚州投资 170 亿美元建设新数据中心园区。</li><li>报道称此举是为扩大在该州布局，并服务人工智能基础设施需求。</li><li>园区容量、开工与建成时间未披露。</li></ul><p>彭博报道称，谷歌计划在美国佐治亚州（Georgia）投资 170 亿美元，建设一个新的数据中心园区，以扩大在该州的布局。</p><p>报道还写道，科技公司正在把数十亿美元投入基础设施建设，以支持人工智能。原文没有给出这座新园区的算力或电力容量，也没有写开工和建成时间。</p><p>目前只能确认这是媒体披露的投资计划，不是对容量或上线节奏的官方细目。后续要看谷歌是否公布选址细节和建设时间表。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128207625586164161">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128207627662299136/y3Dbu7Ho?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>彭博报道称，谷歌计划在美国佐治亚州投资 170 亿美元建设新的数据中心园区，以扩大在该州的布局。报道同时提到，科技公司正在投入数十亿美元建设基础设施，以支持人工智能。帖子未披露园区容量、开工时间和建成时间。</dn:summary>
       <dn:tldr>谷歌计划在佐治亚州投资 170 亿美元建设新数据中心园区。</dn:tldr>
       <dn:tldr>报道称此举是为扩大在该州布局，并服务人工智能基础设施需求。</dn:tldr>
@@ -864,7 +924,8 @@
       <guid isPermaLink="true">https://x.com/business/status/2128205091987435809</guid>
       <pubDate>Wed, 02 Dec 2026 19:10:08 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：彭博引述美国司法部长托德·布兰奇称，英伟达不是司法部任何一项潜在非法芯片销售调查的对象。路透称，黄仁勋在华盛顿出席 GTC 的前一天，刚就公司 AI 芯片流入中国的担忧接受议员近 12 小时问询；鲁比奥则表示英伟达已向美国政府表明将配合调查。TechCrunch 还称，黄仁勋在闭门听证中承认存在芯片流入中国的情况，并称 JD·万斯曾向英伟达董事会施压，要求恢复他的职务。各帖均未披露调查范围和听证记录全文。</p><p><strong>30 秒速读</strong></p><ul><li>美国司法部长布兰奇称，英伟达不是潜在非法芯片销售调查的对象。</li><li>路透称黄仁勋在出席 GTC 前一天接受了近 12 小时问询，鲁比奥称英伟达将配合调查。</li><li>TechCrunch 称他承认存在芯片流入中国，并提及万斯向董事会施压；细节未披露。</li></ul><p>彭博报道称，美国司法部长托德·布兰奇（Todd Blanche）表示，英伟达不是司法部任何一项潜在非法芯片销售调查的对象。</p><p>路透则写道，英伟达首席执行官黄仁勋在华盛顿出席了公司的 GTC 开发者大会，此前一天，他刚因外界担忧公司 AI 芯片流入中国，接受美国议员近 12 小时问询。路透另引述美国国务卿鲁比奥（Rubio）的话说，英伟达已向美国政府表示将配合调查。</p><p>TechCrunch 的帖子进一步称，黄仁勋在这 12 小时闭门听证中承认存在芯片流入中国（chip diversion to China）的情况，并作证称 JD·万斯曾向英伟达董事会施压，要求恢复他的职务。原文没有解释“恢复职务”的具体指向，也没有公布听证记录。</p><p>上述说法分别来自彭博、路透和 TechCrunch 的公开帖，细节并不完整，也尚未见到官方听证记录。后续要看调查口径是否与“不是调查对象”的表述一致，以及是否出现更多可核对的正式文件。</p><p>来源：Bloomberg、Reuters、TechCrunch　<a href="https://x.com/business/status/2128205091987435809">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128205093941936128/pUYMtvK_?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：彭博引述美国司法部长托德·布兰奇称，英伟达不是司法部任何一项潜在非法芯片销售调查的对象。路透称，黄仁勋在华盛顿出席 GTC 的前一天，刚就公司 AI 芯片流入中国的担忧接受议员近 12 小时问询；鲁比奥则表示英伟达已向美国政府表明将配合调查。TechCrunch 还称，黄仁勋在闭门听证中承认存在芯片流入中国的情况，并称 JD·万斯曾向英伟达董事会施压，要求恢复他的职务。各帖均未披露调查范围和听证记录全文。</p><p><strong>30 秒速读</strong></p><ul><li>美国司法部长布兰奇称，英伟达不是潜在非法芯片销售调查的对象。</li><li>路透称黄仁勋在出席 GTC 前一天接受了近 12 小时问询，鲁比奥称英伟达将配合调查。</li><li>TechCrunch 称他承认存在芯片流入中国，并提及万斯向董事会施压；细节未披露。</li></ul><p>彭博报道称，美国司法部长托德·布兰奇（Todd Blanche）表示，英伟达不是司法部任何一项潜在非法芯片销售调查的对象。</p><p>路透则写道，英伟达首席执行官黄仁勋在华盛顿出席了公司的 GTC 开发者大会，此前一天，他刚因外界担忧公司 AI 芯片流入中国，接受美国议员近 12 小时问询。路透另引述美国国务卿鲁比奥（Rubio）的话说，英伟达已向美国政府表示将配合调查。</p><p>TechCrunch 的帖子进一步称，黄仁勋在这 12 小时闭门听证中承认存在芯片流入中国（chip diversion to China）的情况，并作证称 JD·万斯曾向英伟达董事会施压，要求恢复他的职务。原文没有解释“恢复职务”的具体指向，也没有公布听证记录。</p><p>上述说法分别来自彭博、路透和 TechCrunch 的公开帖，细节并不完整，也尚未见到官方听证记录。后续要看调查口径是否与“不是调查对象”的表述一致，以及是否出现更多可核对的正式文件。</p><p>来源：Bloomberg、Reuters、TechCrunch　<a href="https://x.com/business/status/2128205091987435809">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128205093941936128/pUYMtvK_?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>彭博引述美国司法部长托德·布兰奇称，英伟达不是司法部任何一项潜在非法芯片销售调查的对象。路透称，黄仁勋在华盛顿出席 GTC 的前一天，刚就公司 AI 芯片流入中国的担忧接受议员近 12 小时问询；鲁比奥则表示英伟达已向美国政府表明将配合调查。TechCrunch 还称，黄仁勋在闭门听证中承认存在芯片流入中国的情况，并称 JD·万斯曾向英伟达董事会施压，要求恢复他的职务。各帖均未披露调查范围和听证记录全文。</dn:summary>
       <dn:tldr>美国司法部长布兰奇称，英伟达不是潜在非法芯片销售调查的对象。</dn:tldr>
       <dn:tldr>路透称黄仁勋在出席 GTC 前一天接受了近 12 小时问询，鲁比奥称英伟达将配合调查。</dn:tldr>
@@ -909,7 +970,8 @@
       <guid isPermaLink="true">https://x.com/business/status/2128184960469155957</guid>
       <pubDate>Wed, 02 Dec 2026 17:50:08 +0000</pubDate>
       <category>前沿科技</category>
-      <description><![CDATA[<p><strong>摘要</strong>：彭博社报道，五角大楼证实中国进行了一次天基武器试验，并称这是美国、中国和俄罗斯扩大在轨军事能力竞赛中的最新进展。帖子未披露武器类型、试验时间和地点。</p><p><strong>30 秒速读</strong></p><ul><li>五角大楼证实中国进行了一次天基武器试验。</li><li>报道称，美、中、俄都在扩大在轨军事能力。</li><li>武器类型、试验时间和地点均未披露。</li></ul><p>彭博社报道，五角大楼证实，中国进行了一次天基武器试验（a space-based weapon）。该报道称，这是美国、中国和俄罗斯扩大在轨军事能力竞赛中的最新进展。</p><p>原文没有说明所试验武器的类型、试验日期或地点，也没有给出其他技术细节。</p><p>目前只能确认这是五角大楼的公开表态经媒体转述。后续要看国防部门是否公布更具体的试验信息。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128184960469155957">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128184962285228033/N9raln6B?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：彭博社报道，五角大楼证实中国进行了一次天基武器试验，并称这是美国、中国和俄罗斯扩大在轨军事能力竞赛中的最新进展。帖子未披露武器类型、试验时间和地点。</p><p><strong>30 秒速读</strong></p><ul><li>五角大楼证实中国进行了一次天基武器试验。</li><li>报道称，美、中、俄都在扩大在轨军事能力。</li><li>武器类型、试验时间和地点均未披露。</li></ul><p>彭博社报道，五角大楼证实，中国进行了一次天基武器试验（a space-based weapon）。该报道称，这是美国、中国和俄罗斯扩大在轨军事能力竞赛中的最新进展。</p><p>原文没有说明所试验武器的类型、试验日期或地点，也没有给出其他技术细节。</p><p>目前只能确认这是五角大楼的公开表态经媒体转述。后续要看国防部门是否公布更具体的试验信息。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128184960469155957">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128184962285228033/N9raln6B?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>彭博社报道，五角大楼证实中国进行了一次天基武器试验，并称这是美国、中国和俄罗斯扩大在轨军事能力竞赛中的最新进展。帖子未披露武器类型、试验时间和地点。</dn:summary>
       <dn:tldr>五角大楼证实中国进行了一次天基武器试验。</dn:tldr>
       <dn:tldr>报道称，美、中、俄都在扩大在轨军事能力。</dn:tldr>
@@ -953,7 +1015,8 @@
       <guid isPermaLink="true">https://x.com/business/status/2128177426769256543</guid>
       <pubDate>Wed, 02 Dec 2026 17:20:12 +0000</pubDate>
       <category>前沿商业</category>
-      <description><![CDATA[<p><strong>摘要</strong>：彭博社报道，CoreWeave 在订单达到这笔交易两倍规模后，加快了 43 亿美元贷款的出售，显示尽管市场担心其债务负担，需求仍然强劲。报道称订单规模超过 80 亿美元。</p><p><strong>30 秒速读</strong></p><ul><li>CoreWeave 加快出售一笔 43 亿美元贷款。</li><li>报道称订单达到交易规模的两倍，超过 80 亿美元。</li><li>彭博社称，需求强劲，但市场仍担心其债务负担。</li></ul><p>彭博社报道，CoreWeave 加快了 43 亿美元贷款的出售，因为订单达到了这笔交易的两倍规模。该报道称，订单规模超过 80 亿美元。</p><p>彭博社写道，这一情况凸显出，尽管市场担心该公司的债务负担，需求仍然强劲。原文没有列出贷款利率、期限、投资人构成，也没有给出债务负担的具体数字。</p><p>目前只能确认这是媒体对这笔贷款销售进展的报道。后续要看交易是否完成，以及公司是否披露更完整的融资条款。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128177426769256543">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128177428442861570/S6YBjntE?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：彭博社报道，CoreWeave 在订单达到这笔交易两倍规模后，加快了 43 亿美元贷款的出售，显示尽管市场担心其债务负担，需求仍然强劲。报道称订单规模超过 80 亿美元。</p><p><strong>30 秒速读</strong></p><ul><li>CoreWeave 加快出售一笔 43 亿美元贷款。</li><li>报道称订单达到交易规模的两倍，超过 80 亿美元。</li><li>彭博社称，需求强劲，但市场仍担心其债务负担。</li></ul><p>彭博社报道，CoreWeave 加快了 43 亿美元贷款的出售，因为订单达到了这笔交易的两倍规模。该报道称，订单规模超过 80 亿美元。</p><p>彭博社写道，这一情况凸显出，尽管市场担心该公司的债务负担，需求仍然强劲。原文没有列出贷款利率、期限、投资人构成，也没有给出债务负担的具体数字。</p><p>目前只能确认这是媒体对这笔贷款销售进展的报道。后续要看交易是否完成，以及公司是否披露更完整的融资条款。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128177426769256543">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128177428442861570/S6YBjntE?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>彭博社报道，CoreWeave 在订单达到这笔交易两倍规模后，加快了 43 亿美元贷款的出售，显示尽管市场担心其债务负担，需求仍然强劲。报道称订单规模超过 80 亿美元。</dn:summary>
       <dn:tldr>CoreWeave 加快出售一笔 43 亿美元贷款。</dn:tldr>
       <dn:tldr>报道称订单达到交易规模的两倍，超过 80 亿美元。</dn:tldr>
@@ -1151,7 +1214,8 @@
       <guid isPermaLink="true">https://x.com/business/status/2128147218410488187</guid>
       <pubDate>Wed, 02 Dec 2026 15:20:10 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：彭博报道，荷兰首相罗布·耶滕（Rob Jetten）称，美国拟议中的出口限制将减少阿斯麦（ASML）对华销售，并批评这一做法“极不明智”。帖子未披露限制的具体条款和可能影响的金额。</p><p><strong>30 秒速读</strong></p><ul><li>荷兰首相耶滕批评美国拟议中的出口限制“极不明智”。</li><li>他表示这些限制将减少阿斯麦对华销售。</li><li>限制条款和影响金额均未披露。</li></ul><p>彭博在 X 上报道，荷兰首相罗布·耶滕（Rob Jetten）称，美国拟议中的出口限制将减少阿斯麦（ASML）对华销售，并批评这一做法“极不明智”。</p><p>帖子只转述了这一表态，没有写拟议限制涵盖哪些设备或软件、处于哪一阶段，也没有给出可能减少的对华销售额。</p><p>这是荷兰政府对一项尚未落地的美国出口限制提议的公开批评，不是已经生效的新规。后续要看美国是否正式出台相关限制，以及荷兰和阿斯麦如何回应。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128147218410488187">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128147220880871424/sEo7C7Sf?format=png&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：彭博报道，荷兰首相罗布·耶滕（Rob Jetten）称，美国拟议中的出口限制将减少阿斯麦（ASML）对华销售，并批评这一做法“极不明智”。帖子未披露限制的具体条款和可能影响的金额。</p><p><strong>30 秒速读</strong></p><ul><li>荷兰首相耶滕批评美国拟议中的出口限制“极不明智”。</li><li>他表示这些限制将减少阿斯麦对华销售。</li><li>限制条款和影响金额均未披露。</li></ul><p>彭博在 X 上报道，荷兰首相罗布·耶滕（Rob Jetten）称，美国拟议中的出口限制将减少阿斯麦（ASML）对华销售，并批评这一做法“极不明智”。</p><p>帖子只转述了这一表态，没有写拟议限制涵盖哪些设备或软件、处于哪一阶段，也没有给出可能减少的对华销售额。</p><p>这是荷兰政府对一项尚未落地的美国出口限制提议的公开批评，不是已经生效的新规。后续要看美国是否正式出台相关限制，以及荷兰和阿斯麦如何回应。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128147218410488187">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128147220880871424/sEo7C7Sf?format=png&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>彭博报道，荷兰首相罗布·耶滕（Rob Jetten）称，美国拟议中的出口限制将减少阿斯麦（ASML）对华销售，并批评这一做法“极不明智”。帖子未披露限制的具体条款和可能影响的金额。</dn:summary>
       <dn:tldr>荷兰首相耶滕批评美国拟议中的出口限制“极不明智”。</dn:tldr>
       <dn:tldr>他表示这些限制将减少阿斯麦对华销售。</dn:tldr>
@@ -1217,7 +1281,8 @@
       <guid isPermaLink="true">https://x.com/theinformation/status/2128134625146855762</guid>
       <pubDate>Wed, 02 Dec 2026 14:30:08 +0000</pubDate>
       <category>前沿商业</category>
-      <description><![CDATA[<p><strong>摘要</strong>：《The Information》称，随着与 Anthropic 的竞争加剧，OpenAI 现在预计未来两年将消耗 850 亿美元现金。报道认为，开支上升加大了其融资和上市计划的压力。帖子未披露支出构成和融资进度。</p><p><strong>30 秒速读</strong></p><ul><li>OpenAI 预计未来两年将消耗 850 亿美元现金。</li><li>报道将这一开支与同 Anthropic 的竞争加剧联系起来。</li><li>支出构成、融资进度和上市时间表均未披露。</li></ul><p>《The Information》在 X 上写道，OpenAI 现在预计在未来两年内消耗 850 亿美元现金，并称与 Anthropic 的竞争正在加剧。</p><p>帖子认为，开支上升加大了该公司融资努力和上市目标的压力，但没有给出这 850 亿美元的分项构成，也没有写现有现金储备、已承诺融资金额或计划上市的时间窗口。</p><p>这是媒体对 OpenAI 资金规划的报道，不是公司财报或官方融资公告。后续要看 OpenAI 是否确认这一数字，以及融资能否覆盖相应开支。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128134625146855762">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2127835511301537792/6m7k1XdV?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：《The Information》称，随着与 Anthropic 的竞争加剧，OpenAI 现在预计未来两年将消耗 850 亿美元现金。报道认为，开支上升加大了其融资和上市计划的压力。帖子未披露支出构成和融资进度。</p><p><strong>30 秒速读</strong></p><ul><li>OpenAI 预计未来两年将消耗 850 亿美元现金。</li><li>报道将这一开支与同 Anthropic 的竞争加剧联系起来。</li><li>支出构成、融资进度和上市时间表均未披露。</li></ul><p>《The Information》在 X 上写道，OpenAI 现在预计在未来两年内消耗 850 亿美元现金，并称与 Anthropic 的竞争正在加剧。</p><p>帖子认为，开支上升加大了该公司融资努力和上市目标的压力，但没有给出这 850 亿美元的分项构成，也没有写现有现金储备、已承诺融资金额或计划上市的时间窗口。</p><p>这是媒体对 OpenAI 资金规划的报道，不是公司财报或官方融资公告。后续要看 OpenAI 是否确认这一数字，以及融资能否覆盖相应开支。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128134625146855762">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2127835511301537792/6m7k1XdV?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>《The Information》称，随着与 Anthropic 的竞争加剧，OpenAI 现在预计未来两年将消耗 850 亿美元现金。报道认为，开支上升加大了其融资和上市计划的压力。帖子未披露支出构成和融资进度。</dn:summary>
       <dn:tldr>OpenAI 预计未来两年将消耗 850 亿美元现金。</dn:tldr>
       <dn:tldr>报道将这一开支与同 Anthropic 的竞争加剧联系起来。</dn:tldr>
@@ -1349,7 +1414,8 @@
       <guid isPermaLink="true">https://x.com/Reuters/status/2128075485720506448</guid>
       <pubDate>Wed, 02 Dec 2026 10:35:08 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：路透援引消息人士称，美国司法部向英伟达发出传票，要求英伟达协助芯片走私相关调查。这条帖子没有写明传票涉及哪些案件、要求提供什么材料，也没有英伟达的回应。</p><p><strong>30 秒速读</strong></p><ul><li>路透称美国司法部向英伟达发出传票。</li><li>传票目的是协助芯片走私调查。</li><li>涉及案件范围和英伟达回应均未披露。</li></ul><p>路透在 X 上发帖称，美国司法部向英伟达发出传票，要求其协助芯片走私调查，并注明消息来自一名消息人士。</p><p>帖子只有这一句事实。传票数量、调查对象是否包括英伟达自身、以及是否已有执法结果，原文都没有写。</p><p>后续要看司法部或英伟达是否公开说明调查范围。在此之前，不宜把这条快讯理解成已经认定英伟达违规。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128075485720506448">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128075487574372352/sfD91JzA?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：路透援引消息人士称，美国司法部向英伟达发出传票，要求英伟达协助芯片走私相关调查。这条帖子没有写明传票涉及哪些案件、要求提供什么材料，也没有英伟达的回应。</p><p><strong>30 秒速读</strong></p><ul><li>路透称美国司法部向英伟达发出传票。</li><li>传票目的是协助芯片走私调查。</li><li>涉及案件范围和英伟达回应均未披露。</li></ul><p>路透在 X 上发帖称，美国司法部向英伟达发出传票，要求其协助芯片走私调查，并注明消息来自一名消息人士。</p><p>帖子只有这一句事实。传票数量、调查对象是否包括英伟达自身、以及是否已有执法结果，原文都没有写。</p><p>后续要看司法部或英伟达是否公开说明调查范围。在此之前，不宜把这条快讯理解成已经认定英伟达违规。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128075485720506448">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2128075487574372352/sfD91JzA?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>路透援引消息人士称，美国司法部向英伟达发出传票，要求英伟达协助芯片走私相关调查。这条帖子没有写明传票涉及哪些案件、要求提供什么材料，也没有英伟达的回应。</dn:summary>
       <dn:tldr>路透称美国司法部向英伟达发出传票。</dn:tldr>
       <dn:tldr>传票目的是协助芯片走私调查。</dn:tldr>
@@ -1395,7 +1461,8 @@
       <guid isPermaLink="true">https://x.com/latepostnews/status/2128062055085404412</guid>
       <pubDate>Wed, 02 Dec 2026 09:41:46 +0000</pubDate>
       <category>前沿商业</category>
-      <description><![CDATA[<p><strong>摘要</strong>：《晚点 LatePost》了解到，阿里计划在 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作准备的广告预算也在同一量级。算上腾讯的 WorkBuddy，三家半年广告预算合计超过 10 亿元。</p><p><strong>30 秒速读</strong></p><ul><li>阿里计划 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作的预算在同一量级。</li><li>算上腾讯 WorkBuddy，三家半年广告预算合计超过 10 亿元。</li><li>WorkBuddy 日活跃用户超过 1000 万；豆包工作日活跃用户超过 800 万。报道指出各家统计口径并不一致。</li></ul><p>《晚点 LatePost》了解到，阿里计划在 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作准备的广告预算也在同一量级。算上腾讯的 WorkBuddy，三家公司半年的广告预算合计超过 10 亿元。报道称，这比智谱、MiniMax 今年上半年的营收都多。</p><p>用户和收入数字方面，WorkBuddy 的日活跃用户超过 1000 万，腾讯总裁刘炽平说产品的年度经常性收入超过 5 亿美元。豆包工作的日活跃用户超过 800 万，企业客户年度经常性收入超过 20 亿元。QuestMobile 在 12 月 1 日发布的报告显示，千问办公月活跃用户超过 4670 万，范围包括 PC 客户端、网页端和钉钉内的调用。</p><p>报道提醒，各家口径不一样。腾讯取 WorkBuddy 收入最高的 7 天折算全年。字节的豆包工作是和企业侧的飞书联合销售。一位行业人士说，有些企业只少量用过 AI 办公功能、即使没有付费，也可能被算作客户。</p><p>一线销售的说法更谨慎。一位腾讯云销售过去 8 个月只卖出约 100 到 200 个 WorkBuddy 席位；一位火山引擎销售从 8 月豆包工作上线至今还没卖出一单。广告预算很大，和一线成交并不是同一件事。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2128062055085404412">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HYhlHpJaoAA_Bqo.jpg" alt="图：该帖配图" /></p><p><strong>摘要</strong>：《晚点 LatePost》了解到，阿里计划在 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作准备的广告预算也在同一量级。算上腾讯的 WorkBuddy，三家半年广告预算合计超过 10 亿元。</p><p><strong>30 秒速读</strong></p><ul><li>阿里计划 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作的预算在同一量级。</li><li>算上腾讯 WorkBuddy，三家半年广告预算合计超过 10 亿元。</li><li>WorkBuddy 日活跃用户超过 1000 万；豆包工作日活跃用户超过 800 万。报道指出各家统计口径并不一致。</li></ul><p>《晚点 LatePost》了解到，阿里计划在 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作准备的广告预算也在同一量级。算上腾讯的 WorkBuddy，三家公司半年的广告预算合计超过 10 亿元。报道称，这比智谱、MiniMax 今年上半年的营收都多。</p><p>用户和收入数字方面，WorkBuddy 的日活跃用户超过 1000 万，腾讯总裁刘炽平说产品的年度经常性收入超过 5 亿美元。豆包工作的日活跃用户超过 800 万，企业客户年度经常性收入超过 20 亿元。QuestMobile 在 12 月 1 日发布的报告显示，千问办公月活跃用户超过 4670 万，范围包括 PC 客户端、网页端和钉钉内的调用。</p><p>报道提醒，各家口径不一样。腾讯取 WorkBuddy 收入最高的 7 天折算全年。字节的豆包工作是和企业侧的飞书联合销售。一位行业人士说，有些企业只少量用过 AI 办公功能、即使没有付费，也可能被算作客户。</p><p>一线销售的说法更谨慎。一位腾讯云销售过去 8 个月只卖出约 100 到 200 个 WorkBuddy 席位；一位火山引擎销售从 8 月豆包工作上线至今还没卖出一单。广告预算很大，和一线成交并不是同一件事。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2128062055085404412">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/media/HYhlHpJaoAA_Bqo.jpg" caption="图：该帖配图" />
       <dn:summary>《晚点 LatePost》了解到，阿里计划在 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作准备的广告预算也在同一量级。算上腾讯的 WorkBuddy，三家半年广告预算合计超过 10 亿元。</dn:summary>
       <dn:tldr>阿里计划 2027 年上半年为千问办公投放约 4 亿元广告，字节为豆包工作的预算在同一量级。</dn:tldr>
       <dn:tldr>算上腾讯 WorkBuddy，三家半年广告预算合计超过 10 亿元。</dn:tldr>
@@ -1418,7 +1485,8 @@
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2128051560995316206</guid>
       <pubDate>Wed, 02 Dec 2026 09:00:04 +0000</pubDate>
       <category>人工智能</category>
-      <description><![CDATA[<p><strong>摘要</strong>：清华大学及合作者提出 CoACT，机器之心称原始报道显示该工作已被 ICSE 2027 接收。在 200 个 SWE-bench Verified 实例和三个智能体模型上，总 token 消耗平均下降 33.0%，平均 Pass@1 从 69.0% 变为 71.0%。</p><p><strong>30 秒速读</strong></p><ul><li>CoACT 用「是否保住智能体的下一步动作」来判断观察压缩是否可用。</li><li>200 个 SWE-bench Verified 实例、三个模型上，总 token 平均下降 33.0%。</li><li>平均 Pass@1 从 69.0% 到 71.0%；报道中的 DeepSeek 设置下降 1.5 个百分点。</li></ul><p>机器之心介绍，清华大学及合作者提出 CoACT，原始报道称该工作已被 ICSE 2027 接收。它针对编程智能体的观察压缩：更短的观察只有在智能体仍能做出正确的下一步动作时才有用。</p><p>做法上，候选摘要按是否保留下一步动作来评估，而不是只看和原文像不像。训练先在离线阶段得到压缩器，再把它对齐到包含更早压缩观察的上下文。</p><p>评测看的是完整任务。在 200 个 SWE-bench Verified 实例和三个智能体模型上，总 token 消耗平均下降 33.0%，平均 Pass@1 从 69.0% 变为 71.0%。压缩新进来的观察时，更早的对话历史得以保留，也便于复用缓存。</p><p>这个合计数不代表每个模型都变好。报道写明，其中 DeepSeek 设置下降了 1.5 个百分点，尽管平均表现仍接近未压缩的智能体。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128051560995316206">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HXTxQh7WUAA_9Vy.jpg" alt="图：该帖配图" /></p><p><strong>摘要</strong>：清华大学及合作者提出 CoACT，机器之心称原始报道显示该工作已被 ICSE 2027 接收。在 200 个 SWE-bench Verified 实例和三个智能体模型上，总 token 消耗平均下降 33.0%，平均 Pass@1 从 69.0% 变为 71.0%。</p><p><strong>30 秒速读</strong></p><ul><li>CoACT 用「是否保住智能体的下一步动作」来判断观察压缩是否可用。</li><li>200 个 SWE-bench Verified 实例、三个模型上，总 token 平均下降 33.0%。</li><li>平均 Pass@1 从 69.0% 到 71.0%；报道中的 DeepSeek 设置下降 1.5 个百分点。</li></ul><p>机器之心介绍，清华大学及合作者提出 CoACT，原始报道称该工作已被 ICSE 2027 接收。它针对编程智能体的观察压缩：更短的观察只有在智能体仍能做出正确的下一步动作时才有用。</p><p>做法上，候选摘要按是否保留下一步动作来评估，而不是只看和原文像不像。训练先在离线阶段得到压缩器，再把它对齐到包含更早压缩观察的上下文。</p><p>评测看的是完整任务。在 200 个 SWE-bench Verified 实例和三个智能体模型上，总 token 消耗平均下降 33.0%，平均 Pass@1 从 69.0% 变为 71.0%。压缩新进来的观察时，更早的对话历史得以保留，也便于复用缓存。</p><p>这个合计数不代表每个模型都变好。报道写明，其中 DeepSeek 设置下降了 1.5 个百分点，尽管平均表现仍接近未压缩的智能体。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2128051560995316206">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/media/HXTxQh7WUAA_9Vy.jpg" caption="图：该帖配图" />
       <dn:summary>清华大学及合作者提出 CoACT，机器之心称原始报道显示该工作已被 ICSE 2027 接收。在 200 个 SWE-bench Verified 实例和三个智能体模型上，总 token 消耗平均下降 33.0%，平均 Pass@1 从 69.0% 变为 71.0%。</dn:summary>
       <dn:tldr>CoACT 用「是否保住智能体的下一步动作」来判断观察压缩是否可用。</dn:tldr>
       <dn:tldr>200 个 SWE-bench Verified 实例、三个模型上，总 token 平均下降 33.0%。</dn:tldr>
@@ -1529,7 +1597,8 @@
       <guid isPermaLink="true">https://x.com/jiqizhixin/status/2127970008093610299</guid>
       <pubDate>Wed, 02 Dec 2026 03:36:00 +0000</pubDate>
       <category>人工智能</category>
-      <description><![CDATA[<p><strong>摘要</strong>：上海交通大学 AGI 研究院在 arXiv 预印本中提出 BriLLM-MetaPred，用一个持续演化的动力状态同时给出语言表示和预测。论文称其预测表现与同等规模的 GPT 基线相当。机器之心写明，这不能证明通用智能，也不能说明它在各类任务上更强。</p><p><strong>30 秒速读</strong></p><ul><li>BriLLM-MetaPred 用一个持续演化的状态同时承载表示和预测。</li><li>论文报告的预测表现与同等规模的 GPT 基线相当。</li><li>机器之心说明，这一比较不能推出通用智能或全面领先。</li></ul><p>机器之心介绍，上海交通大学 AGI 研究院在一篇 arXiv 预印本中提出 BriLLM-MetaPred。设计从作者此前的 MetaPred 框架出发，不再把上下文表示和预测当成两个分开的对象，而是维持一个持续演化的动力状态，预测从中产生。</p><p>系统通过测量自身状态来减轻有限深度带来的不一致，并用不动点形式提供内生监督。实现上，它把这一形式接到更早 BriLLM 工作的节点信号流设计上。</p><p>论文报告的证据是工程可行性：预测表现与同等规模的 GPT 基线相当。机器之心同时限定了结论：这个语言模型比较不能确立通用智能，不能验证每一条理论前提，也不能证明它在各类任务上更强。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2127970008093610299">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HXTv21CWMAAtMJk.jpg" alt="图：该帖配图" /></p><p><strong>摘要</strong>：上海交通大学 AGI 研究院在 arXiv 预印本中提出 BriLLM-MetaPred，用一个持续演化的动力状态同时给出语言表示和预测。论文称其预测表现与同等规模的 GPT 基线相当。机器之心写明，这不能证明通用智能，也不能说明它在各类任务上更强。</p><p><strong>30 秒速读</strong></p><ul><li>BriLLM-MetaPred 用一个持续演化的状态同时承载表示和预测。</li><li>论文报告的预测表现与同等规模的 GPT 基线相当。</li><li>机器之心说明，这一比较不能推出通用智能或全面领先。</li></ul><p>机器之心介绍，上海交通大学 AGI 研究院在一篇 arXiv 预印本中提出 BriLLM-MetaPred。设计从作者此前的 MetaPred 框架出发，不再把上下文表示和预测当成两个分开的对象，而是维持一个持续演化的动力状态，预测从中产生。</p><p>系统通过测量自身状态来减轻有限深度带来的不一致，并用不动点形式提供内生监督。实现上，它把这一形式接到更早 BriLLM 工作的节点信号流设计上。</p><p>论文报告的证据是工程可行性：预测表现与同等规模的 GPT 基线相当。机器之心同时限定了结论：这个语言模型比较不能确立通用智能，不能验证每一条理论前提，也不能证明它在各类任务上更强。</p><p>来源：机器之心　<a href="https://x.com/jiqizhixin/status/2127970008093610299">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/media/HXTv21CWMAAtMJk.jpg" caption="图：该帖配图" />
       <dn:summary>上海交通大学 AGI 研究院在 arXiv 预印本中提出 BriLLM-MetaPred，用一个持续演化的动力状态同时给出语言表示和预测。论文称其预测表现与同等规模的 GPT 基线相当。机器之心写明，这不能证明通用智能，也不能说明它在各类任务上更强。</dn:summary>
       <dn:tldr>BriLLM-MetaPred 用一个持续演化的状态同时承载表示和预测。</dn:tldr>
       <dn:tldr>论文报告的预测表现与同等规模的 GPT 基线相当。</dn:tldr>
@@ -1551,7 +1620,8 @@
       <guid isPermaLink="true">https://x.com/TechCrunch/status/2127901828775919813</guid>
       <pubDate>Tue, 01 Dec 2026 23:05:05 +0000</pubDate>
       <category>前沿科技</category>
-      <description><![CDATA[<p><strong>摘要</strong>：TechCrunch 称，锂离子电池价格今年上涨 5%，但自 2010 年以来仍下降 92%，这一趋势已经改变了全球能源市场。帖子没有给出价格的绝对水平和数据出处机构。</p><p><strong>30 秒速读</strong></p><ul><li>锂离子电池价格今年上涨 5%。</li><li>与 2010 年相比仍下降 92%。</li><li>绝对价格和统计机构未在帖子中写明。</li></ul><p>TechCrunch 在 X 上写道，锂离子电池价格今年上涨 5%，但自 2010 年以来仍下降 92%。</p><p>帖子把这一长期下降称为已经重塑全球能源市场的趋势。它没有给出今年或 2010 年的绝对价格，也没有点名数据来自哪家机构。</p><p>因此这里只保留这两个相对变化。要把今年 5% 的上涨理解成趋势反转，原文并没有给出依据。</p><p>来源：TechCrunch　<a href="https://x.com/TechCrunch/status/2127901828775919813">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2127901832953434112/heYD8-uU?format=jpg&amp;name=orig" alt="图：该帖链接卡片预览图" /></p><p><strong>摘要</strong>：TechCrunch 称，锂离子电池价格今年上涨 5%，但自 2010 年以来仍下降 92%，这一趋势已经改变了全球能源市场。帖子没有给出价格的绝对水平和数据出处机构。</p><p><strong>30 秒速读</strong></p><ul><li>锂离子电池价格今年上涨 5%。</li><li>与 2010 年相比仍下降 92%。</li><li>绝对价格和统计机构未在帖子中写明。</li></ul><p>TechCrunch 在 X 上写道，锂离子电池价格今年上涨 5%，但自 2010 年以来仍下降 92%。</p><p>帖子把这一长期下降称为已经重塑全球能源市场的趋势。它没有给出今年或 2010 年的绝对价格，也没有点名数据来自哪家机构。</p><p>因此这里只保留这两个相对变化。要把今年 5% 的上涨理解成趋势反转，原文并没有给出依据。</p><p>来源：TechCrunch　<a href="https://x.com/TechCrunch/status/2127901828775919813">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/news_img/2127901832953434112/heYD8-uU?format=jpg&amp;name=orig" caption="图：该帖链接卡片预览图" />
       <dn:summary>TechCrunch 称，锂离子电池价格今年上涨 5%，但自 2010 年以来仍下降 92%，这一趋势已经改变了全球能源市场。帖子没有给出价格的绝对水平和数据出处机构。</dn:summary>
       <dn:tldr>锂离子电池价格今年上涨 5%。</dn:tldr>
       <dn:tldr>与 2010 年相比仍下降 92%。</dn:tldr>
@@ -1573,7 +1643,8 @@
       <guid isPermaLink="true">https://x.com/latepostnews/status/2127360285023625593</guid>
       <pubDate>Mon, 30 Nov 2026 11:13:11 +0000</pubDate>
       <category>前沿商业</category>
-      <description><![CDATA[<p><strong>摘要</strong>：《晚点 LatePost》独家获悉，腾讯混元研究总监谭旭已加入智元机器人，负责下一代具身模型研发，管理约百人团队，向联合创始人姚卯青汇报。帖子回顾了他在微软、月之暗面和腾讯的研究经历。</p><p><strong>30 秒速读</strong></p><ul><li>谭旭已从腾讯混元加入智元机器人。</li><li>他负责下一代具身模型研发，管理约百人团队。</li><li>向智元联合创始人姚卯青汇报，加入时间只写“近日”。</li></ul><p>《晚点 LatePost》独家获悉，腾讯混元研究员谭旭已于近日加入具身智能公司智元机器人，负责下一代具身模型研发，管理一支约百人规模的团队，并向智元联合创始人姚卯青汇报。标题中称其为腾讯混元研究总监。</p><p>帖子介绍，谭旭此前曾任微软亚洲研究院首席研究经理、月之暗面多模态研究副总裁，长期做文本、语音、视频等多模态模型研究，研究成果引用约 3 万次。2024 年 6 月他从微软加入月之暗面，主要负责端到端语音模型；随后在腾讯混元做多模态研究，2025 年底转入前沿探索中心（后更名为 X Center）从事具身模型研究。</p><p>原文没有写他离开腾讯和入职智元的具体日期，也没有智元或腾讯的官方确认。后续要看两家公司是否回应这一人事变动。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2127360285023625593">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/media/HYXm5cxbAAAy-IO.jpg" alt="图：该帖配图" /></p><p><strong>摘要</strong>：《晚点 LatePost》独家获悉，腾讯混元研究总监谭旭已加入智元机器人，负责下一代具身模型研发，管理约百人团队，向联合创始人姚卯青汇报。帖子回顾了他在微软、月之暗面和腾讯的研究经历。</p><p><strong>30 秒速读</strong></p><ul><li>谭旭已从腾讯混元加入智元机器人。</li><li>他负责下一代具身模型研发，管理约百人团队。</li><li>向智元联合创始人姚卯青汇报，加入时间只写“近日”。</li></ul><p>《晚点 LatePost》独家获悉，腾讯混元研究员谭旭已于近日加入具身智能公司智元机器人，负责下一代具身模型研发，管理一支约百人规模的团队，并向智元联合创始人姚卯青汇报。标题中称其为腾讯混元研究总监。</p><p>帖子介绍，谭旭此前曾任微软亚洲研究院首席研究经理、月之暗面多模态研究副总裁，长期做文本、语音、视频等多模态模型研究，研究成果引用约 3 万次。2024 年 6 月他从微软加入月之暗面，主要负责端到端语音模型；随后在腾讯混元做多模态研究，2025 年底转入前沿探索中心（后更名为 X Center）从事具身模型研究。</p><p>原文没有写他离开腾讯和入职智元的具体日期，也没有智元或腾讯的官方确认。后续要看两家公司是否回应这一人事变动。</p><p>来源：晚点 LatePost　<a href="https://x.com/latepostnews/status/2127360285023625593">原文</a></p>]]></description>
+            <dn:image url="https://pbs.twimg.com/media/HYXm5cxbAAAy-IO.jpg" caption="图：该帖配图" />
       <dn:summary>《晚点 LatePost》独家获悉，腾讯混元研究总监谭旭已加入智元机器人，负责下一代具身模型研发，管理约百人团队，向联合创始人姚卯青汇报。帖子回顾了他在微软、月之暗面和腾讯的研究经历。</dn:summary>
       <dn:tldr>谭旭已从腾讯混元加入智元机器人。</dn:tldr>
       <dn:tldr>他负责下一代具身模型研发，管理约百人团队。</dn:tldr>
