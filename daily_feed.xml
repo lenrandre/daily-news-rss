@@ -4,9 +4,226 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Fri, 04 Dec 2026 15:57:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:58:08 +0000</lastBuildDate>
     <language>zh-cn</language>
     
+    <item>
+      <title>OpenAI内部备忘录：IPO前将北极星指标改为时间折现收入</title>
+      <link>https://x.com/Techmeme/status/2128936500041830591</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128936500041830591</guid>
+      <pubDate>Fri, 04 Dec 2026 19:36:29 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引彭博社称，OpenAI内部备忘录显示，公司计划在IPO前将北极星指标从用户数量改为“时间折现收入”（time-discounted revenue），并要求员工把重点放在增长收入上。彭博社称，其看到的备忘录中，OpenAI总裁Greg Brockman表示，公司将在上市前不再把用户数量作为最重要的指标。原帖未披露该指标的具体计算公式、实施时间和收入目标。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引彭博社称，OpenAI内部备忘录计划在IPO前把北极星指标从用户数量改为“时间折现收入”。</li><li>同一报道称，公司要求员工把重点放在增长收入上。</li><li>彭博社称，其看到的备忘录中，总裁Greg Brockman表示公司将在上市前不再把用户数量作为最重要的指标；原帖未披露计算公式和收入目标。</li></ul><p>Techmeme发帖称：“Internal memo: OpenAI plans to shift from user numbers to &quot;time-discounted revenue&quot; as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)。” 中文意为：内部备忘录显示，OpenAI计划在IPO前将北极星指标从用户数量改为“时间折现收入”，并要求员工把重点放在增长收入上，来源为彭博社。</p><p>彭博社发帖称：“In the memo viewed by Bloomberg, OpenAI President Greg Brockman said the company will shift away from centering user numbers as its most important metric in the lead-up to the IPO。” 中文意为：在彭博社看到的备忘录中，OpenAI总裁Greg Brockman表示，公司将在上市前不再把用户数量作为最重要的指标。</p><p>两则原帖都没有写明“时间折现收入”如何计算、这一指标何时开始执行，也没有写明对应的收入目标或用户数量指标将被如何保留。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme、Bloomberg　<a href="https://x.com/Techmeme/status/2128936500041830591">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引彭博社称，OpenAI内部备忘录显示，公司计划在IPO前将北极星指标从用户数量改为“时间折现收入”（time-discounted revenue），并要求员工把重点放在增长收入上。彭博社称，其看到的备忘录中，OpenAI总裁Greg Brockman表示，公司将在上市前不再把用户数量作为最重要的指标。原帖未披露该指标的具体计算公式、实施时间和收入目标。</dn:summary>
+      <dn:tldr>Techmeme援引彭博社称，OpenAI内部备忘录计划在IPO前把北极星指标从用户数量改为“时间折现收入”。</dn:tldr>
+      <dn:tldr>同一报道称，公司要求员工把重点放在增长收入上。</dn:tldr>
+      <dn:tldr>彭博社称，其看到的备忘录中，总裁Greg Brockman表示公司将在上市前不再把用户数量作为最重要的指标；原帖未披露计算公式和收入目标。</dn:tldr>
+      <dn:content>Techmeme发帖称：“Internal memo: OpenAI plans to shift from user numbers to "time-discounted revenue" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)。” 中文意为：内部备忘录显示，OpenAI计划在IPO前将北极星指标从用户数量改为“时间折现收入”，并要求员工把重点放在增长收入上，来源为彭博社。</dn:content>
+      <dn:content>彭博社发帖称：“In the memo viewed by Bloomberg, OpenAI President Greg Brockman said the company will shift away from centering user numbers as its most important metric in the lead-up to the IPO。” 中文意为：在彭博社看到的备忘录中，OpenAI总裁Greg Brockman表示，公司将在上市前不再把用户数量作为最重要的指标。</dn:content>
+      <dn:content>两则原帖都没有写明“时间折现收入”如何计算、这一指标何时开始执行，也没有写明对应的收入目标或用户数量指标将被如何保留。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme、Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128936500041830591</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 03:36</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>Anthropic联合创始人称2026年多数模型训练算力低于1e26 FLOPs</title>
+      <link>https://x.com/Techmeme/status/2128928962827141358</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128928962827141358</guid>
+      <pubDate>Fri, 04 Dec 2026 19:06:32 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引Anthropic联合创始人Sam McCandlish的话说，外界高估了Claude的训练算力，该公司2026年的多数模型所用训练算力低于1e26 FLOPs这一监管阈值。原帖未披露具体模型名称、各模型的算力数值，以及该监管阈值适用的司法辖区和规则文本。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引Anthropic联合创始人Sam McCandlish的话说，外界高估了Claude的训练算力。</li><li>同一表述称，该公司2026年的多数模型所用训练算力低于1e26 FLOPs这一监管阈值。</li><li>原帖未披露涉及哪些模型、各自的算力数值，以及该监管阈值对应的具体规则。</li></ul><p>Techmeme发帖称：“An Anthropic co-founder says people overestimate Claude&#x27;s training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (@sam_mccandlish)。” 中文意为：Anthropic的一名联合创始人表示，人们高估了Claude的训练算力，该公司2026年的多数模型所用算力低于1e26 FLOPs这一监管阈值。该帖将发言来源标注为@sam_mccandlish。</p><p>原帖没有写明“多数模型”包括哪些具体型号、各模型的训练算力数值，也没有写明1e26 FLOPs这一监管阈值来自哪一项法规、适用于哪些司法辖区。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128928962827141358">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引Anthropic联合创始人Sam McCandlish的话说，外界高估了Claude的训练算力，该公司2026年的多数模型所用训练算力低于1e26 FLOPs这一监管阈值。原帖未披露具体模型名称、各模型的算力数值，以及该监管阈值适用的司法辖区和规则文本。</dn:summary>
+      <dn:tldr>Techmeme援引Anthropic联合创始人Sam McCandlish的话说，外界高估了Claude的训练算力。</dn:tldr>
+      <dn:tldr>同一表述称，该公司2026年的多数模型所用训练算力低于1e26 FLOPs这一监管阈值。</dn:tldr>
+      <dn:tldr>原帖未披露涉及哪些模型、各自的算力数值，以及该监管阈值对应的具体规则。</dn:tldr>
+      <dn:content>Techmeme发帖称：“An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (@sam_mccandlish)。” 中文意为：Anthropic的一名联合创始人表示，人们高估了Claude的训练算力，该公司2026年的多数模型所用算力低于1e26 FLOPs这一监管阈值。该帖将发言来源标注为@sam_mccandlish。</dn:content>
+      <dn:content>原帖没有写明“多数模型”包括哪些具体型号、各模型的训练算力数值，也没有写明1e26 FLOPs这一监管阈值来自哪一项法规、适用于哪些司法辖区。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>推理与训练</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128928962827141358</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 03:06</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>比特币跌破5万美元创两年新低，Glassnode称单日亏损40亿美元</title>
+      <link>https://x.com/Techmeme/status/2128922598289686960</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128922598289686960</guid>
+      <pubDate>Fri, 04 Dec 2026 18:41:15 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引CNBC称，比特币跌破5万美元，创两年新低，背景是市场担心人工智能将破解其加密技术；Glassnode称，周四是有记录以来最大规模的投降日，亏损达40亿美元。彭博社快讯亦称，比特币跌破5万美元，由人工智能加密担忧推动的抛售进一步加深。原帖未披露具体成交价、参照的两年高点，以及亏损40亿美元的统计口径。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引CNBC称，比特币跌破5万美元，创两年新低，市场担心人工智能将破解其加密技术。</li><li>同一报道援引Glassnode称，周四是有记录以来最大规模的投降日，亏损达40亿美元。</li><li>彭博社快讯亦称比特币跌破5万美元，抛售由人工智能加密担忧推动；原帖未披露具体价位和统计口径。</li></ul><p>Techmeme发帖称：“Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its &quot;largest capitulation day ever&quot;, with $4B in losses (@arjunkharpal / CNBC)。” 中文意为：比特币跌破5万美元，创两年新低，原因是市场担心人工智能将破解其加密技术；Glassnode称，周四是有记录以来最大规模的投降日，亏损达40亿美元，来源为CNBC的Arjun Kharpal。</p><p>彭博社另以“BREAKING”发帖称：“Bitcoin falls below $50,000, deepening a selloff driven by concerns over AI encryption。” 中文意为：比特币跌破5万美元，由人工智能加密担忧推动的抛售进一步加深。</p><p>两则原帖都没有写明跌破5万美元时的具体成交价格、两年新低所对照的高点时点和价位，也没有写明Glassnode统计这40亿美元亏损所覆盖的交易范围和时间窗口。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme、Bloomberg　<a href="https://x.com/Techmeme/status/2128922598289686960">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引CNBC称，比特币跌破5万美元，创两年新低，背景是市场担心人工智能将破解其加密技术；Glassnode称，周四是有记录以来最大规模的投降日，亏损达40亿美元。彭博社快讯亦称，比特币跌破5万美元，由人工智能加密担忧推动的抛售进一步加深。原帖未披露具体成交价、参照的两年高点，以及亏损40亿美元的统计口径。</dn:summary>
+      <dn:tldr>Techmeme援引CNBC称，比特币跌破5万美元，创两年新低，市场担心人工智能将破解其加密技术。</dn:tldr>
+      <dn:tldr>同一报道援引Glassnode称，周四是有记录以来最大规模的投降日，亏损达40亿美元。</dn:tldr>
+      <dn:tldr>彭博社快讯亦称比特币跌破5万美元，抛售由人工智能加密担忧推动；原帖未披露具体价位和统计口径。</dn:tldr>
+      <dn:content>Techmeme发帖称：“Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its "largest capitulation day ever", with $4B in losses (@arjunkharpal / CNBC)。” 中文意为：比特币跌破5万美元，创两年新低，原因是市场担心人工智能将破解其加密技术；Glassnode称，周四是有记录以来最大规模的投降日，亏损达40亿美元，来源为CNBC的Arjun Kharpal。</dn:content>
+      <dn:content>彭博社另以“BREAKING”发帖称：“Bitcoin falls below $50,000, deepening a selloff driven by concerns over AI encryption。” 中文意为：比特币跌破5万美元，由人工智能加密担忧推动的抛售进一步加深。</dn:content>
+      <dn:content>两则原帖都没有写明跌破5万美元时的具体成交价格、两年新低所对照的高点时点和价位，也没有写明Glassnode统计这40亿美元亏损所覆盖的交易范围和时间窗口。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>宏观经济</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme、Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128922598289686960</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 02:41</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>路透独家：消息称中国10月从卫星向地面发射的导弹射出弹体</title>
+      <link>https://x.com/Reuters/status/2128917681583866131</link>
+      <guid isPermaLink="true">https://x.com/Reuters/status/2128917681583866131</guid>
+      <pubDate>Fri, 04 Dec 2026 18:21:43 +0000</pubDate>
+      <category>前沿科技</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128898262988197888/q2p-8XYL?format=jpg&amp;name=orig" alt="图：路透社报道中国10月太空武器试验的配图" /></p><p><strong>摘要</strong>：路透社转发其一则独家报道称，知情人士表示，中国在10月的太空武器试验中，从一颗卫星向一枚由地面发射的导弹射出弹体，并称这是未来战争形态中的一项新进展。原帖未披露卫星和导弹的型号、试验地点、弹体类型，以及是否成功命中。</p><p><strong>30 秒速读</strong></p><ul><li>路透社独家报道援引知情人士称，中国10月的太空武器试验从一颗卫星向一枚由地面发射的导弹射出弹体。</li><li>同一报道将此事称为未来战争形态中的一项新进展。</li><li>原帖未披露卫星和导弹型号、试验地点、弹体类型，以及是否成功命中。</li></ul><p>路透社转发并引用独家报道称：“China&#x27;s space weapons test in October involved firing a projectile from a satellite at a missile launched from Earth — a stunning new development in the future of warfare。” 中文意为：中国在10月的太空武器试验中，从一颗卫星向一枚由地面发射的导弹射出弹体，这是未来战争形态中的一项新进展。该报道标注为“EXCLUSIVE”，并附上路透社报道链接。</p><p>原帖没有写明相关卫星或导弹的型号与所属单位、试验发生在哪一空域或海域、射出的是何种弹体，也没有写明是否命中目标或美方如何监测到这次试验。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128917681583866131">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128898262988197888/q2p-8XYL?format=jpg&amp;name=orig" caption="图：路透社报道中国10月太空武器试验的配图" />
+      <dn:summary>路透社转发其一则独家报道称，知情人士表示，中国在10月的太空武器试验中，从一颗卫星向一枚由地面发射的导弹射出弹体，并称这是未来战争形态中的一项新进展。原帖未披露卫星和导弹的型号、试验地点、弹体类型，以及是否成功命中。</dn:summary>
+      <dn:tldr>路透社独家报道援引知情人士称，中国10月的太空武器试验从一颗卫星向一枚由地面发射的导弹射出弹体。</dn:tldr>
+      <dn:tldr>同一报道将此事称为未来战争形态中的一项新进展。</dn:tldr>
+      <dn:tldr>原帖未披露卫星和导弹型号、试验地点、弹体类型，以及是否成功命中。</dn:tldr>
+      <dn:content>路透社转发并引用独家报道称：“China's space weapons test in October involved firing a projectile from a satellite at a missile launched from Earth — a stunning new development in the future of warfare。” 中文意为：中国在10月的太空武器试验中，从一颗卫星向一枚由地面发射的导弹射出弹体，这是未来战争形态中的一项新进展。该报道标注为“EXCLUSIVE”，并附上路透社报道链接。</dn:content>
+      <dn:content>原帖没有写明相关卫星或导弹的型号与所属单位、试验发生在哪一空域或海域、射出的是何种弹体，也没有写明是否命中目标或美方如何监测到这次试验。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>航空航天</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Reuters</dn:source>
+      <dn:sourceUrl>https://x.com/Reuters/status/2128917681583866131</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 02:21</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>emerald</dn:theme>
+    </item>
+    <item>
+      <title>消息称欧盟拟最早本月就智能体攻击对Anthropic与OpenAI立案</title>
+      <link>https://x.com/Techmeme/status/2128917614013624764</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128917614013624764</guid>
+      <pubDate>Fri, 04 Dec 2026 18:21:27 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引彭博社称，知情人士表示，欧盟计划最早在本月对Anthropic和OpenAI就人工智能智能体攻击启动正式程序，此前已在10月要求两家公司提供信息。原帖未披露程序类型、所涉攻击事件、可能的处罚，以及10月索取信息的具体范围。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引彭博社称，知情人士表示欧盟计划最早在本月对Anthropic和OpenAI启动正式程序。</li><li>报道将事由概括为人工智能智能体攻击，并称欧盟已在10月要求两家公司提供信息。</li><li>原帖未披露正式程序的类型、所涉攻击事件、可能处罚，以及10月信息要求的具体范围。</li></ul><p>Techmeme发帖称：“Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October (@gmvolpi / Bloomberg)。” 中文意为：消息称，欧盟计划最早在本月对Anthropic和OpenAI就人工智能智能体攻击启动正式程序，此前已在10月要求提供信息，来源为彭博社的Giacomo Volpi。</p><p>原帖没有写明“formal proceedings”对应哪一种执法或立案程序、智能体攻击具体指向哪些事件或产品，也没有写明可能的处罚幅度，以及10月信息要求覆盖哪些材料。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128917614013624764">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引彭博社称，知情人士表示，欧盟计划最早在本月对Anthropic和OpenAI就人工智能智能体攻击启动正式程序，此前已在10月要求两家公司提供信息。原帖未披露程序类型、所涉攻击事件、可能的处罚，以及10月索取信息的具体范围。</dn:summary>
+      <dn:tldr>Techmeme援引彭博社称，知情人士表示欧盟计划最早在本月对Anthropic和OpenAI启动正式程序。</dn:tldr>
+      <dn:tldr>报道将事由概括为人工智能智能体攻击，并称欧盟已在10月要求两家公司提供信息。</dn:tldr>
+      <dn:tldr>原帖未披露正式程序的类型、所涉攻击事件、可能处罚，以及10月信息要求的具体范围。</dn:tldr>
+      <dn:content>Techmeme发帖称：“Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October (@gmvolpi / Bloomberg)。” 中文意为：消息称，欧盟计划最早在本月对Anthropic和OpenAI就人工智能智能体攻击启动正式程序，此前已在10月要求提供信息，来源为彭博社的Giacomo Volpi。</dn:content>
+      <dn:content>原帖没有写明“formal proceedings”对应哪一种执法或立案程序、智能体攻击具体指向哪些事件或产品，也没有写明可能的处罚幅度，以及10月信息要求覆盖哪些材料。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128917614013624764</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 02:21</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>荷兰拒绝美国就阿斯麦对华维护提出的Match Act让步</title>
+      <link>https://x.com/business/status/2128914776793203170</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128914776793203170</guid>
+      <pubDate>Fri, 04 Dec 2026 18:10:10 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128914780190556160/xl7ysrOm?format=jpg&amp;name=orig" alt="图：彭博社报道荷兰拒绝美国阿斯麦出口限制让步的配图" /></p><p><strong>摘要</strong>：彭博社称，荷兰政府拒绝了美国议员软化一项限制阿斯麦对华销售芯片制造设备法案的尝试，荷兰贸易大臣Sjoerd Sjoerdsma表示，新的限制不可接受。Techmeme援引同一报道称，荷兰拒绝了Match Act中允许阿斯麦在获得美国许可后，为其已在中国的设备提供维护的让步，并表示希望该法案“撤出讨论”。原帖未披露法案全文要点和后续谈判安排。</p><p><strong>30 秒速读</strong></p><ul><li>彭博社称，荷兰政府拒绝了美国议员软化一项限制阿斯麦对华销售芯片制造设备法案的尝试。</li><li>荷兰贸易大臣Sjoerd Sjoerdsma表示，新的限制不可接受。</li><li>Techmeme称，荷兰拒绝Match Act中允许阿斯麦在获得美国许可后维护其已在华设备的让步，并希望该法案撤出讨论。</li></ul><p>彭博社发帖称：“The Dutch government rejected an attempt by US lawmakers to soften a bill that would curb sales of ASML’s chipmaking equipment to China because the new restrictions are unacceptable, according to trade minister Sjoerd Sjoerdsma。” 中文意为：据荷兰贸易大臣Sjoerd Sjoerdsma表示，荷兰政府拒绝了美国议员软化一项限制阿斯麦对华销售芯片制造设备法案的尝试，因为新的限制不可接受。该帖链接卡片标题为“Dutch Reject US Concessions on ASML Export Curbs in Match Act”，中文意为：荷兰拒绝美国在Match Act中就阿斯麦出口限制作出的让步。</p><p>Techmeme援引彭博社称：“The Netherlands rejects Match Act concessions that let ASML service its machines already in China with a US license, saying it wants the bill &quot;off the table&quot; (@patrickreports / Bloomberg)。” 中文意为：荷兰拒绝Match Act中允许阿斯麦在获得美国许可后、为其已在中国的设备提供维护的让步，并表示希望该法案“撤出讨论”。</p><p>两则原帖都没有写明Match Act的完整条款、所涉设备类型和维护范围，也没有写明荷兰与美国下一步是否还会就此磋商。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Bloomberg、Techmeme　<a href="https://x.com/business/status/2128914776793203170">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128914780190556160/xl7ysrOm?format=jpg&amp;name=orig" caption="图：彭博社报道荷兰拒绝美国阿斯麦出口限制让步的配图" />
+      <dn:summary>彭博社称，荷兰政府拒绝了美国议员软化一项限制阿斯麦对华销售芯片制造设备法案的尝试，荷兰贸易大臣Sjoerd Sjoerdsma表示，新的限制不可接受。Techmeme援引同一报道称，荷兰拒绝了Match Act中允许阿斯麦在获得美国许可后，为其已在中国的设备提供维护的让步，并表示希望该法案“撤出讨论”。原帖未披露法案全文要点和后续谈判安排。</dn:summary>
+      <dn:tldr>彭博社称，荷兰政府拒绝了美国议员软化一项限制阿斯麦对华销售芯片制造设备法案的尝试。</dn:tldr>
+      <dn:tldr>荷兰贸易大臣Sjoerd Sjoerdsma表示，新的限制不可接受。</dn:tldr>
+      <dn:tldr>Techmeme称，荷兰拒绝Match Act中允许阿斯麦在获得美国许可后维护其已在华设备的让步，并希望该法案撤出讨论。</dn:tldr>
+      <dn:content>彭博社发帖称：“The Dutch government rejected an attempt by US lawmakers to soften a bill that would curb sales of ASML’s chipmaking equipment to China because the new restrictions are unacceptable, according to trade minister Sjoerd Sjoerdsma。” 中文意为：据荷兰贸易大臣Sjoerd Sjoerdsma表示，荷兰政府拒绝了美国议员软化一项限制阿斯麦对华销售芯片制造设备法案的尝试，因为新的限制不可接受。该帖链接卡片标题为“Dutch Reject US Concessions on ASML Export Curbs in Match Act”，中文意为：荷兰拒绝美国在Match Act中就阿斯麦出口限制作出的让步。</dn:content>
+      <dn:content>Techmeme援引彭博社称：“The Netherlands rejects Match Act concessions that let ASML service its machines already in China with a US license, saying it wants the bill "off the table" (@patrickreports / Bloomberg)。” 中文意为：荷兰拒绝Match Act中允许阿斯麦在获得美国许可后、为其已在中国的设备提供维护的让步，并表示希望该法案“撤出讨论”。</dn:content>
+      <dn:content>两则原帖都没有写明Match Act的完整条款、所涉设备类型和维护范围，也没有写明荷兰与美国下一步是否还会就此磋商。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Bloomberg、Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128914776793203170</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 02:10</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>五角大楼称1月更严限令生效后仍将豁免使用中国关键矿产</title>
+      <link>https://x.com/business/status/2128913510776131669</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128913510776131669</guid>
+      <pubDate>Fri, 04 Dec 2026 18:05:08 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128913514001563648/N2gWsTzF?format=jpg&amp;name=orig" alt="图：彭博社报道五角大楼将豁免中国关键矿产禁令的配图" /></p><p><strong>摘要</strong>：彭博社称，五角大楼正向国防承包商表示，即使白宫更严格的限制于1月1日生效，仍将为使用中国关键矿产的禁令提供豁免。原帖未披露豁免覆盖哪些矿产和合同、申请条件，以及限制收紧后的具体规则变化。</p><p><strong>30 秒速读</strong></p><ul><li>彭博社称，五角大楼正向国防承包商表示，将为使用中国关键矿产的禁令提供豁免。</li><li>同一报道称，即使白宫更严格的限制于1月1日生效，这些豁免仍将提供。</li><li>原帖未披露豁免范围、申请条件、涉及哪些矿产和承包商，以及1月限制将如何收紧。</li></ul><p>彭博社发帖称：“The Pentagon is telling defense contractors it will offer waivers to a ban on the use of Chinese critical minerals even after tighter White House restrictions take effect Jan. 1。” 中文意为：五角大楼正向国防承包商表示，即使白宫更严格的限制于1月1日生效，仍将为使用中国关键矿产的禁令提供豁免。该帖链接卡片标题为“Pentagon to Allow Chinese Critical Minerals Despite Trump Ban”，中文意为：尽管有特朗普的禁令，五角大楼仍将允许使用中国关键矿产。</p><p>原帖没有写明禁令和豁免覆盖哪些具体矿种、哪些合同或产品可以申请，也没有写明1月1日将收紧的限制与现行规则有何不同。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128913510776131669">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128913514001563648/N2gWsTzF?format=jpg&amp;name=orig" caption="图：彭博社报道五角大楼将豁免中国关键矿产禁令的配图" />
+      <dn:summary>彭博社称，五角大楼正向国防承包商表示，即使白宫更严格的限制于1月1日生效，仍将为使用中国关键矿产的禁令提供豁免。原帖未披露豁免覆盖哪些矿产和合同、申请条件，以及限制收紧后的具体规则变化。</dn:summary>
+      <dn:tldr>彭博社称，五角大楼正向国防承包商表示，将为使用中国关键矿产的禁令提供豁免。</dn:tldr>
+      <dn:tldr>同一报道称，即使白宫更严格的限制于1月1日生效，这些豁免仍将提供。</dn:tldr>
+      <dn:tldr>原帖未披露豁免范围、申请条件、涉及哪些矿产和承包商，以及1月限制将如何收紧。</dn:tldr>
+      <dn:content>彭博社发帖称：“The Pentagon is telling defense contractors it will offer waivers to a ban on the use of Chinese critical minerals even after tighter White House restrictions take effect Jan. 1。” 中文意为：五角大楼正向国防承包商表示，即使白宫更严格的限制于1月1日生效，仍将为使用中国关键矿产的禁令提供豁免。该帖链接卡片标题为“Pentagon to Allow Chinese Critical Minerals Despite Trump Ban”，中文意为：尽管有特朗普的禁令，五角大楼仍将允许使用中国关键矿产。</dn:content>
+      <dn:content>原帖没有写明禁令和豁免覆盖哪些具体矿种、哪些合同或产品可以申请，也没有写明1月1日将收紧的限制与现行规则有何不同。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128913510776131669</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 02:05</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>消息称英伟达或推迟季度财报，股价下跌逾7%</title>
+      <link>https://x.com/Techmeme/status/2128900041779908609</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128900041779908609</guid>
+      <pubDate>Fri, 04 Dec 2026 17:11:37 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引Semafor称，知情人士表示，英伟达可能推迟提交季度财报，而就在几天前，该公司首席财务官还向投资者保证预计能赶上12月4日的截止日期；消息传出后，英伟达股价下跌逾7%。路透社亦转述Semafor称，英伟达可能推迟季度财务报告。原帖未披露推迟原因和新的披露时间。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引Semafor称，知情人士表示英伟达可能推迟提交季度财报。</li><li>同一报道称，几天前英伟达首席财务官还向投资者保证预计能赶上12月4日的截止日期。</li><li>报道称英伟达股价下跌逾7%；路透社亦转述Semafor的这一说法；原帖未披露推迟原因和新的日期。</li></ul><p>Techmeme发帖称：“Sources: Nvidia is likely to delay its quarterly earnings filing, days after its CFO reassured investors it expects to meet its Dec. 4 deadline; NVDA falls 7%+ (@rogoswami / Semafor)。” 中文意为：消息称，英伟达可能推迟提交季度财报，而就在几天前，其首席财务官还向投资者保证预计能赶上12月4日的截止日期；英伟达股价下跌逾7%，来源为Semafor的Rohan Goswami。</p><p>路透社发帖称：“Nvidia likely to delay its quarterly financial report, Semafor reports。” 中文意为：据Semafor报道，英伟达可能推迟其季度财务报告。</p><p>两则原帖都没有写明可能推迟的原因、新的提交或发布日期，也没有写明股价下跌逾7%所对照的交易时段和具体跌幅。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme、Reuters　<a href="https://x.com/Techmeme/status/2128900041779908609">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引Semafor称，知情人士表示，英伟达可能推迟提交季度财报，而就在几天前，该公司首席财务官还向投资者保证预计能赶上12月4日的截止日期；消息传出后，英伟达股价下跌逾7%。路透社亦转述Semafor称，英伟达可能推迟季度财务报告。原帖未披露推迟原因和新的披露时间。</dn:summary>
+      <dn:tldr>Techmeme援引Semafor称，知情人士表示英伟达可能推迟提交季度财报。</dn:tldr>
+      <dn:tldr>同一报道称，几天前英伟达首席财务官还向投资者保证预计能赶上12月4日的截止日期。</dn:tldr>
+      <dn:tldr>报道称英伟达股价下跌逾7%；路透社亦转述Semafor的这一说法；原帖未披露推迟原因和新的日期。</dn:tldr>
+      <dn:content>Techmeme发帖称：“Sources: Nvidia is likely to delay its quarterly earnings filing, days after its CFO reassured investors it expects to meet its Dec. 4 deadline; NVDA falls 7%+ (@rogoswami / Semafor)。” 中文意为：消息称，英伟达可能推迟提交季度财报，而就在几天前，其首席财务官还向投资者保证预计能赶上12月4日的截止日期；英伟达股价下跌逾7%，来源为Semafor的Rohan Goswami。</dn:content>
+      <dn:content>路透社发帖称：“Nvidia likely to delay its quarterly financial report, Semafor reports。” 中文意为：据Semafor报道，英伟达可能推迟其季度财务报告。</dn:content>
+      <dn:content>两则原帖都没有写明可能推迟的原因、新的提交或发布日期，也没有写明股价下跌逾7%所对照的交易时段和具体跌幅。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme、Reuters</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128900041779908609</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 01:11</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>indigo</dn:theme>
+    </item>
+    <item>
+      <title>调查称英伟达东南亚核心合作伙伴VSTECS有中资与军方关联</title>
+      <link>https://x.com/Techmeme/status/2128898842221490291</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128898842221490291</guid>
+      <pubDate>Fri, 04 Dec 2026 17:06:51 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引CBS News的调查报道称，自称是英伟达在东南亚“核心战略合作伙伴”的VSTECS有中资持股、具备军方关联，并与被列入黑名单的企业有业务往来。原帖未披露中资持股比例、具体军方机构，以及所涉被列入名单的企业名称。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引CBS News调查称，VSTECS自称是英伟达在东南亚的“核心战略合作伙伴”。</li><li>同一报道称，该公司有中资持股、具备军方关联，并与被列入黑名单的企业有业务往来。</li><li>原帖未披露持股比例、具体军方机构，以及所涉被列入名单的企业名称。</li></ul><p>Techmeme发帖称：“Investigation: VSTECS, a self-described Nvidia &quot;core strategic partner&quot; in SE Asia, is part-owned by China, has military links, and works with blacklisted firms (@joshtboswell / CBS News)。” 中文意为：调查报道称，自称是英伟达在东南亚“核心战略合作伙伴”的VSTECS有中资持股、具备军方关联，并与被列入黑名单的企业有业务往来，来源为CBS News的Josh Boswell。</p><p>原帖没有写明中资持股比例或持股主体、所谓军方关联指向哪些机构或合同，也没有写明“blacklisted firms”是哪个名单上的哪些企业。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128898842221490291">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引CBS News的调查报道称，自称是英伟达在东南亚“核心战略合作伙伴”的VSTECS有中资持股、具备军方关联，并与被列入黑名单的企业有业务往来。原帖未披露中资持股比例、具体军方机构，以及所涉被列入名单的企业名称。</dn:summary>
+      <dn:tldr>Techmeme援引CBS News调查称，VSTECS自称是英伟达在东南亚的“核心战略合作伙伴”。</dn:tldr>
+      <dn:tldr>同一报道称，该公司有中资持股、具备军方关联，并与被列入黑名单的企业有业务往来。</dn:tldr>
+      <dn:tldr>原帖未披露持股比例、具体军方机构，以及所涉被列入名单的企业名称。</dn:tldr>
+      <dn:content>Techmeme发帖称：“Investigation: VSTECS, a self-described Nvidia "core strategic partner" in SE Asia, is part-owned by China, has military links, and works with blacklisted firms (@joshtboswell / CBS News)。” 中文意为：调查报道称，自称是英伟达在东南亚“核心战略合作伙伴”的VSTECS有中资持股、具备军方关联，并与被列入黑名单的企业有业务往来，来源为CBS News的Josh Boswell。</dn:content>
+      <dn:content>原帖没有写明中资持股比例或持股主体、所谓军方关联指向哪些机构或合同，也没有写明“blacklisted firms”是哪个名单上的哪些企业。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128898842221490291</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 01:06</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>阿里巴巴发布开源多模态模型Qwen4-35B-A3B，激活参数30亿</title>
+      <link>https://x.com/Techmeme/status/2128897907466322156</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128897907466322156</guid>
+      <pubDate>Fri, 04 Dec 2026 17:03:08 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引阿里云通义千问账号称，阿里巴巴发布开源多模态模型Qwen4-35B-A3B，总参数350亿、激活参数30亿，并称其表现可匹敌Qwen3.8-Flash-Next，体积约为后者的三分之一。原帖未披露训练数据、具体评测分数和模型上线时间。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引阿里云通义千问账号称，阿里巴巴发布开源多模态模型Qwen4-35B-A3B。</li><li>该模型总参数350亿，激活参数30亿。</li><li>官方称其表现可匹敌Qwen3.8-Flash-Next，体积约为后者的三分之一；原帖未披露评测分数和上线时间。</li></ul><p>Techmeme发帖称：“Alibaba launches Qwen4-35B-A3B, an open 35B-parameter multimodal model with 3B active parameters, saying it matches Qwen3.8-Flash-Next at ~1/3 the size (@alibaba_qwen)。” 中文意为：阿里巴巴发布开源的350亿参数多模态模型Qwen4-35B-A3B，激活参数为30亿，并称其表现可匹敌Qwen3.8-Flash-Next，体积约为后者的三分之一。该帖将信息来源标注为@alibaba_qwen。</p><p>原帖没有写明训练数据规模、对比Qwen3.8-Flash-Next所依据的评测集和具体分数，也没有写明模型权重的发布渠道和上线时间。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128897907466322156">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引阿里云通义千问账号称，阿里巴巴发布开源多模态模型Qwen4-35B-A3B，总参数350亿、激活参数30亿，并称其表现可匹敌Qwen3.8-Flash-Next，体积约为后者的三分之一。原帖未披露训练数据、具体评测分数和模型上线时间。</dn:summary>
+      <dn:tldr>Techmeme援引阿里云通义千问账号称，阿里巴巴发布开源多模态模型Qwen4-35B-A3B。</dn:tldr>
+      <dn:tldr>该模型总参数350亿，激活参数30亿。</dn:tldr>
+      <dn:tldr>官方称其表现可匹敌Qwen3.8-Flash-Next，体积约为后者的三分之一；原帖未披露评测分数和上线时间。</dn:tldr>
+      <dn:content>Techmeme发帖称：“Alibaba launches Qwen4-35B-A3B, an open 35B-parameter multimodal model with 3B active parameters, saying it matches Qwen3.8-Flash-Next at ~1/3 the size (@alibaba_qwen)。” 中文意为：阿里巴巴发布开源的350亿参数多模态模型Qwen4-35B-A3B，激活参数为30亿，并称其表现可匹敌Qwen3.8-Flash-Next，体积约为后者的三分之一。该帖将信息来源标注为@alibaba_qwen。</dn:content>
+      <dn:content>原帖没有写明训练数据规模、对比Qwen3.8-Flash-Next所依据的评测集和具体分数，也没有写明模型权重的发布渠道和上线时间。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>大模型</dn:tags>
+      <dn:importance>重磅发布</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128897907466322156</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 01:03</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
     <item>
       <title>消息称阶跃星辰与无问芯穹暂停赴港IPO，中国审查与陈吉宁相关投资</title>
       <link>https://x.com/Techmeme/status/2128879920101330958</link>
