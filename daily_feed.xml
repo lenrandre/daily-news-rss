@@ -4,9 +4,120 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Thu, 03 Dec 2026 23:55:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:19:50 +0000</lastBuildDate>
     <language>zh-cn</language>
     
+    <item>
+      <title>消息称至少一名英伟达董事曾要求黄仁勋辞职，否则可能被解职</title>
+      <link>https://x.com/Techmeme/status/2128667146100339100</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128667146100339100</guid>
+      <pubDate>Fri, 04 Dec 2026 01:46:11 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引 Semafor 称，至少一名英伟达董事曾在 11 月要求黄仁勋辞职，否则可能被解职；黄仁勋对国会表示，董事会并未要求他离开。原帖未披露提出要求的董事姓名，也未说明董事会此后是否形成正式决议。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme 援引 Semafor 称，至少一名英伟达董事曾在 11 月要求黄仁勋辞职，否则可能被解职。</li><li>同一报道称，黄仁勋对国会表示，董事会并未要求他离开。</li><li>原帖未披露该名董事的身份，也未说明董事会是否形成正式决议。</li></ul><p>Techmeme 发帖称：“Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn&#x27;t ask him to leave”，并标注来源为 @rogoswami / Semafor。中文意为：有消息称，至少一名英伟达董事曾在 11 月要求黄仁勋辞职，否则可能被解职；黄仁勋对国会称，董事会并没有要求他离开。</p><p>原帖没有写明提出这一要求的董事是谁、是否得到其他董事支持，以及此后有没有形成解职或留任的正式决定。以上表述均来自这次公开读取的原帖。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128667146100339100">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引 Semafor 称，至少一名英伟达董事曾在 11 月要求黄仁勋辞职，否则可能被解职；黄仁勋对国会表示，董事会并未要求他离开。原帖未披露提出要求的董事姓名，也未说明董事会此后是否形成正式决议。</dn:summary>
+      <dn:tldr>Techmeme 援引 Semafor 称，至少一名英伟达董事曾在 11 月要求黄仁勋辞职，否则可能被解职。</dn:tldr>
+      <dn:tldr>同一报道称，黄仁勋对国会表示，董事会并未要求他离开。</dn:tldr>
+      <dn:tldr>原帖未披露该名董事的身份，也未说明董事会是否形成正式决议。</dn:tldr>
+      <dn:content>Techmeme 发帖称：“Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave”，并标注来源为 @rogoswami / Semafor。中文意为：有消息称，至少一名英伟达董事曾在 11 月要求黄仁勋辞职，否则可能被解职；黄仁勋对国会称，董事会并没有要求他离开。</dn:content>
+      <dn:content>原帖没有写明提出这一要求的董事是谁、是否得到其他董事支持，以及此后有没有形成解职或留任的正式决定。以上表述均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>组织与人事</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128667146100339100</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 09:46</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+      <dn:isRumor>true</dn:isRumor>
+      <dn:rumorLevel>B</dn:rumorLevel>
+      <dn:rumorStatus>unverified</dn:rumorStatus>
+    </item>
+    <item>
+      <title>Energy Transfer申请加速批准管道，为甲骨文1650亿美元数据中心供气</title>
+      <link>https://x.com/business/status/2128663155513438357</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128663155513438357</guid>
+      <pubDate>Fri, 04 Dec 2026 01:30:19 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：彭博社称，Energy Transfer 已请求联邦监管机构尽快批准一条计划建设的天然气管道，为甲骨文在新墨西哥州、规模约 1650 亿美元的数据中心供电，并表示继续延误会威胁项目时间表。原帖未说明监管机构名称和当前审批进度。</p><p><strong>30 秒速读</strong></p><ul><li>彭博社称，Energy Transfer 已请求联邦监管机构尽快批准一条天然气管道。</li><li>该管道计划为甲骨文在新墨西哥州、规模约 1650 亿美元的数据中心供电。</li><li>公司称继续延误会威胁项目时间表；原帖未说明当前审批进度。</li></ul><p>彭博社发帖称：Energy Transfer has asked federal regulators to quickly approve a natural gas pipeline it is planning to build to power Oracle’s $165 billion data center facility in New Mexico, saying further delays threaten the project’s timeline。中文意为：Energy Transfer 已请求联邦监管机构尽快批准一条它计划建设的天然气管道，为甲骨文在新墨西哥州、规模约 1650 亿美元的数据中心供电，并称继续延误会威胁项目时间表。</p><p>原帖没有写明受理申请的具体监管机构、管道的长度与输气规模，以及当前审批卡在哪一步。1650 亿美元这一数字来自这次公开读取的原帖。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128663155513438357">原文</a></p>]]></description>
+      <dn:summary>彭博社称，Energy Transfer 已请求联邦监管机构尽快批准一条计划建设的天然气管道，为甲骨文在新墨西哥州、规模约 1650 亿美元的数据中心供电，并表示继续延误会威胁项目时间表。原帖未说明监管机构名称和当前审批进度。</dn:summary>
+      <dn:tldr>彭博社称，Energy Transfer 已请求联邦监管机构尽快批准一条天然气管道。</dn:tldr>
+      <dn:tldr>该管道计划为甲骨文在新墨西哥州、规模约 1650 亿美元的数据中心供电。</dn:tldr>
+      <dn:tldr>公司称继续延误会威胁项目时间表；原帖未说明当前审批进度。</dn:tldr>
+      <dn:content>彭博社发帖称：Energy Transfer has asked federal regulators to quickly approve a natural gas pipeline it is planning to build to power Oracle’s $165 billion data center facility in New Mexico, saying further delays threaten the project’s timeline。中文意为：Energy Transfer 已请求联邦监管机构尽快批准一条它计划建设的天然气管道，为甲骨文在新墨西哥州、规模约 1650 亿美元的数据中心供电，并称继续延误会威胁项目时间表。</dn:content>
+      <dn:content>原帖没有写明受理申请的具体监管机构、管道的长度与输气规模，以及当前审批卡在哪一步。1650 亿美元这一数字来自这次公开读取的原帖。</dn:content>
+      <dn:tags>AI 基础设施</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128663155513438357</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 09:30</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>消息称白宫与AI公司约定12月31日前沿实验室完成安全团队与外部审计</title>
+      <link>https://x.com/Techmeme/status/2128660959292240211</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128660959292240211</guid>
+      <pubDate>Fri, 04 Dec 2026 01:21:35 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引 Semafor 称，白宫人工智能工作组与人工智能公司已同意，前沿实验室须在 12 月 31 日前设立安全团队，并引入外部审计。原帖未列出参与约定的公司名单，也未说明审计范围和约束力。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme 援引 Semafor 称，白宫人工智能工作组与人工智能公司已同意一项 12 月 31 日截止日期。</li><li>同一报道称，前沿实验室须在该日期前设立安全团队，并引入外部审计。</li><li>原帖未列出参与公司名单，也未说明审计范围和约束力。</li></ul><p>Techmeme 发帖称：“Source: the White House&#x27;s AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors”，并标注来源为 @ashleyrgold / Semafor。中文意为：有消息称，白宫人工智能工作组与人工智能公司已同意，前沿实验室须在 12 月 31 日前设立安全团队，并引入外部审计。</p><p>原帖没有列出参与这一约定的具体公司、安全团队的职责，以及外部审计是自愿安排还是具有强制约束。以上内容均来自这次公开读取的原帖。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128660959292240211">原文</a></p>]]></description>
+      <dn:summary>Techmeme 援引 Semafor 称，白宫人工智能工作组与人工智能公司已同意，前沿实验室须在 12 月 31 日前设立安全团队，并引入外部审计。原帖未列出参与约定的公司名单，也未说明审计范围和约束力。</dn:summary>
+      <dn:tldr>Techmeme 援引 Semafor 称，白宫人工智能工作组与人工智能公司已同意一项 12 月 31 日截止日期。</dn:tldr>
+      <dn:tldr>同一报道称，前沿实验室须在该日期前设立安全团队，并引入外部审计。</dn:tldr>
+      <dn:tldr>原帖未列出参与公司名单，也未说明审计范围和约束力。</dn:tldr>
+      <dn:content>Techmeme 发帖称：“Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors”，并标注来源为 @ashleyrgold / Semafor。中文意为：有消息称，白宫人工智能工作组与人工智能公司已同意，前沿实验室须在 12 月 31 日前设立安全团队，并引入外部审计。</dn:content>
+      <dn:content>原帖没有列出参与这一约定的具体公司、安全团队的职责，以及外部审计是自愿安排还是具有强制约束。以上内容均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128660959292240211</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 09:21</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+      <dn:isRumor>true</dn:isRumor>
+      <dn:rumorLevel>B</dn:rumorLevel>
+      <dn:rumorStatus>unverified</dn:rumorStatus>
+    </item>
+    <item>
+      <title>T. Rowe Price筹资约8.8亿美元，拟在Anthropic等上市前入股</title>
+      <link>https://x.com/TechCrunch/status/2128650270158590115</link>
+      <guid isPermaLink="true">https://x.com/TechCrunch/status/2128650270158590115</guid>
+      <pubDate>Fri, 04 Dec 2026 00:39:07 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：TechCrunch 称，以共同基金见长、已有 89 年历史的 T. Rowe Price 刚筹集约 8.8 亿美元，用于在 Anthropic、Databricks 等大型初创公司上市前入股。原帖未披露该基金的正式名称、其他投资对象和持股比例。</p><p><strong>30 秒速读</strong></p><ul><li>TechCrunch 称，T. Rowe Price 刚筹集约 8.8 亿美元。</li><li>同一报道称，资金将用于在 Anthropic、Databricks 等大型初创公司上市前入股。</li><li>原帖未披露基金正式名称、其他投资对象和持股比例。</li></ul><p>TechCrunch 发帖称：“T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.” 中文意为：以共同基金见长、已有 89 年历史的 T. Rowe Price，刚筹集约 8.8 亿美元，用于在 Anthropic、Databricks 等大型初创公司上市前入股。</p><p>原帖没有写明这只基金的正式名称、除上述两家以外还覆盖哪些公司，以及拟持有的股份比例。8.8 亿美元为约数，来自这次公开读取的原帖。</p><p>来源：TechCrunch　<a href="https://x.com/TechCrunch/status/2128650270158590115">原文</a></p>]]></description>
+      <dn:summary>TechCrunch 称，以共同基金见长、已有 89 年历史的 T. Rowe Price 刚筹集约 8.8 亿美元，用于在 Anthropic、Databricks 等大型初创公司上市前入股。原帖未披露该基金的正式名称、其他投资对象和持股比例。</dn:summary>
+      <dn:tldr>TechCrunch 称，T. Rowe Price 刚筹集约 8.8 亿美元。</dn:tldr>
+      <dn:tldr>同一报道称，资金将用于在 Anthropic、Databricks 等大型初创公司上市前入股。</dn:tldr>
+      <dn:tldr>原帖未披露基金正式名称、其他投资对象和持股比例。</dn:tldr>
+      <dn:content>TechCrunch 发帖称：“T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.” 中文意为：以共同基金见长、已有 89 年历史的 T. Rowe Price，刚筹集约 8.8 亿美元，用于在 Anthropic、Databricks 等大型初创公司上市前入股。</dn:content>
+      <dn:content>原帖没有写明这只基金的正式名称、除上述两家以外还覆盖哪些公司，以及拟持有的股份比例。8.8 亿美元为约数，来自这次公开读取的原帖。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>TechCrunch</dn:source>
+      <dn:sourceUrl>https://x.com/TechCrunch/status/2128650270158590115</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 08:39</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>参议院银行委员会民主党领袖拟商讨将黄仁勋移交司法部</title>
+      <link>https://x.com/TechCrunch/status/2128645225010679997</link>
+      <guid isPermaLink="true">https://x.com/TechCrunch/status/2128645225010679997</guid>
+      <pubDate>Fri, 04 Dec 2026 00:19:04 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：TechCrunch 称，参议院银行委员会的首席民主党人表示，她将与同僚商讨是否把黄仁勋移交司法部，以考虑可能的刑事起诉。原帖未写出该议员姓名，也未说明讨论是否已经形成正式转介。</p><p><strong>30 秒速读</strong></p><ul><li>TechCrunch 称，参议院银行委员会首席民主党人表示，将与同僚商讨是否把黄仁勋移交司法部。</li><li>同一报道称，此举是为了考虑可能的刑事起诉。</li><li>原帖未写出该议员姓名，也未说明是否已经形成正式转介。</li></ul><p>TechCrunch 发帖称：“The Senate Banking Committee&#x27;s top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.” 中文意为：参议院银行委员会的首席民主党人表示，她将与同僚商讨是否把黄仁勋移交司法部，以考虑可能的刑事起诉。</p><p>原帖没有写出这位议员的姓名、拟依据的具体指控，以及讨论是否已经变成正式的移送决定。以上表述均来自这次公开读取的原帖。</p><p>来源：TechCrunch　<a href="https://x.com/TechCrunch/status/2128645225010679997">原文</a></p>]]></description>
+      <dn:summary>TechCrunch 称，参议院银行委员会的首席民主党人表示，她将与同僚商讨是否把黄仁勋移交司法部，以考虑可能的刑事起诉。原帖未写出该议员姓名，也未说明讨论是否已经形成正式转介。</dn:summary>
+      <dn:tldr>TechCrunch 称，参议院银行委员会首席民主党人表示，将与同僚商讨是否把黄仁勋移交司法部。</dn:tldr>
+      <dn:tldr>同一报道称，此举是为了考虑可能的刑事起诉。</dn:tldr>
+      <dn:tldr>原帖未写出该议员姓名，也未说明是否已经形成正式转介。</dn:tldr>
+      <dn:content>TechCrunch 发帖称：“The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.” 中文意为：参议院银行委员会的首席民主党人表示，她将与同僚商讨是否把黄仁勋移交司法部，以考虑可能的刑事起诉。</dn:content>
+      <dn:content>原帖没有写出这位议员的姓名、拟依据的具体指控，以及讨论是否已经变成正式的移送决定。以上表述均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>TechCrunch</dn:source>
+      <dn:sourceUrl>https://x.com/TechCrunch/status/2128645225010679997</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 08:19</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
     <item>
       <title>特斯拉董事长称主持评估与SpaceX合并的委员会，交易远未达成</title>
       <link>https://x.com/business/status/2128636938651353272</link>
