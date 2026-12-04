@@ -4,9 +4,53 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Fri, 04 Dec 2026 07:56:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:55:56 +0000</lastBuildDate>
     <language>zh-cn</language>
     
+    <item>
+      <title>路透：美国新芯片出口管制致亚洲AI数据中心融资审查趋严</title>
+      <link>https://x.com/Reuters/status/2128786386979315970</link>
+      <guid isPermaLink="true">https://x.com/Reuters/status/2128786386979315970</guid>
+      <pubDate>Fri, 04 Dec 2026 09:40:00 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><strong>摘要</strong>：路透社称，华盛顿新的芯片出口管制已导致银行加强对借款人的审查，并推迟银团贷款安排，因为银行在权衡亚洲部分人工智能基础设施公司可能拿不到所需许可。同日稍后另一则路透社帖用标题概括为：美国新芯片管制促使银行收紧亚洲人工智能数据中心融资审查。原帖未披露涉及的银行、公司名单和推迟规模。</p><p><strong>30 秒速读</strong></p><ul><li>路透社称，华盛顿新的芯片出口管制已导致银行加强对借款人的审查，并推迟银团贷款安排。</li><li>同一报道称，银行在权衡亚洲部分人工智能基础设施公司可能拿不到所需许可。</li><li>路透社稍后又以标题概括称，美国新芯片管制促使银行收紧亚洲人工智能数据中心融资审查；原帖未披露银行、公司名单和推迟规模。</li></ul><p>路透社发帖称：“Washington&#x27;s new chip export controls have led to more scrutiny of borrowers and delays to loan syndication plans as banks weigh the possibility that some AI infrastructure firms in Asia may not get the licenses they need, people with knowledge of the matter said。” 中文意为：知情人士称，华盛顿新的芯片出口管制已导致银行加强对借款人的审查，并推迟银团贷款安排，因为银行在权衡亚洲部分人工智能基础设施公司可能拿不到所需许可。</p><p>路透社稍后另发帖称：“New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing。” 中文意为：美国新的芯片管制促使银行收紧对亚洲人工智能数据中心融资的审查。两则原帖都没有写明涉及哪些银行或公司、审查的具体标准，以及银团贷款被推迟的规模或期限。以上表述均来自这次公开读取的原帖。</p><p>来源：Reuters　<a href="https://x.com/Reuters/status/2128786386979315970">原文</a></p>]]></description>
+      <dn:summary>路透社称，华盛顿新的芯片出口管制已导致银行加强对借款人的审查，并推迟银团贷款安排，因为银行在权衡亚洲部分人工智能基础设施公司可能拿不到所需许可。同日稍后另一则路透社帖用标题概括为：美国新芯片管制促使银行收紧亚洲人工智能数据中心融资审查。原帖未披露涉及的银行、公司名单和推迟规模。</dn:summary>
+      <dn:tldr>路透社称，华盛顿新的芯片出口管制已导致银行加强对借款人的审查，并推迟银团贷款安排。</dn:tldr>
+      <dn:tldr>同一报道称，银行在权衡亚洲部分人工智能基础设施公司可能拿不到所需许可。</dn:tldr>
+      <dn:tldr>路透社稍后又以标题概括称，美国新芯片管制促使银行收紧亚洲人工智能数据中心融资审查；原帖未披露银行、公司名单和推迟规模。</dn:tldr>
+      <dn:content>路透社发帖称：“Washington's new chip export controls have led to more scrutiny of borrowers and delays to loan syndication plans as banks weigh the possibility that some AI infrastructure firms in Asia may not get the licenses they need, people with knowledge of the matter said。” 中文意为：知情人士称，华盛顿新的芯片出口管制已导致银行加强对借款人的审查，并推迟银团贷款安排，因为银行在权衡亚洲部分人工智能基础设施公司可能拿不到所需许可。</dn:content>
+      <dn:content>路透社稍后另发帖称：“New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing。” 中文意为：美国新的芯片管制促使银行收紧对亚洲人工智能数据中心融资的审查。两则原帖都没有写明涉及哪些银行或公司、审查的具体标准，以及银团贷款被推迟的规模或期限。以上表述均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Reuters</dn:source>
+      <dn:sourceUrl>https://x.com/Reuters/status/2128786386979315970</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 17:40</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>铠侠拟回购最高2.2万亿日元（约137亿美元）股份并提交ADS草案</title>
+      <link>https://x.com/business/status/2128775093526450341</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128775093526450341</guid>
+      <pubDate>Fri, 04 Dec 2026 08:55:07 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128775095308976128/I8LDe9Dy?format=jpg&amp;name=orig" alt="图：彭博社报道铠侠计划回购股份并提交美国存托凭证草案的配图" /></p><p><strong>摘要</strong>：彭博社称，日本存储芯片制造商铠侠（Kioxia Holdings Corp.）将回购最高2.2万亿日元（约137亿美元）股份，并已为其计划中的美国存托凭证提交登记草案。Techmeme援引彭博社称，回购是为了抵消此次上市可能带来的稀释。原帖未披露回购期限和ADS发行规模。</p><p><strong>30 秒速读</strong></p><ul><li>彭博社称，铠侠将回购最高2.2万亿日元股份，约合137亿美元。</li><li>同一报道称，公司已为计划中的美国存托凭证提交登记草案。</li><li>Techmeme援引彭博社称，回购旨在抵消此次上市可能带来的稀释；原帖未披露回购期限和发行规模。</li></ul><p>彭博社发帖称：“Japanese memory chipmaker Kioxia Holdings Corp. said it will buy back up to ¥2.2 trillion ($13.7 billion) of shares, and that it has submitted a draft registration statement for its planned American depositary shares。” 中文意为：日本存储芯片制造商铠侠表示，将回购最高2.2万亿日元（约137亿美元）股份，并已为其计划中的美国存托凭证提交登记草案。该帖所附链接卡片还写道，回购是为了抵消此次计划中的美国存托凭证上市可能带来的稀释。</p><p>Techmeme稍后发帖称：“Filing: NAND maker Kioxia says it plans to buy back up to ~$13.7B of shares to offset possible dilution from its forthcoming American depositary shares listing (Bloomberg)。” 中文意为：文件显示，NAND制造商铠侠称计划回购最高约137亿美元股份，以抵消其即将进行的美国存托凭证上市可能带来的稀释，来源为彭博社。</p><p>两则原帖都没有写明回购的起止时间、拟发行美国存托凭证的规模，以及登记草案提交给哪一家监管机构。2.2万亿日元和约137亿美元这两个数字均来自这次公开读取的原帖。</p><p>来源：Bloomberg　<a href="https://x.com/business/status/2128775093526450341">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128775095308976128/I8LDe9Dy?format=jpg&amp;name=orig" caption="图：彭博社报道铠侠计划回购股份并提交美国存托凭证草案的配图" />
+      <dn:summary>彭博社称，日本存储芯片制造商铠侠（Kioxia Holdings Corp.）将回购最高2.2万亿日元（约137亿美元）股份，并已为其计划中的美国存托凭证提交登记草案。Techmeme援引彭博社称，回购是为了抵消此次上市可能带来的稀释。原帖未披露回购期限和ADS发行规模。</dn:summary>
+      <dn:tldr>彭博社称，铠侠将回购最高2.2万亿日元股份，约合137亿美元。</dn:tldr>
+      <dn:tldr>同一报道称，公司已为计划中的美国存托凭证提交登记草案。</dn:tldr>
+      <dn:tldr>Techmeme援引彭博社称，回购旨在抵消此次上市可能带来的稀释；原帖未披露回购期限和发行规模。</dn:tldr>
+      <dn:content>彭博社发帖称：“Japanese memory chipmaker Kioxia Holdings Corp. said it will buy back up to ¥2.2 trillion ($13.7 billion) of shares, and that it has submitted a draft registration statement for its planned American depositary shares。” 中文意为：日本存储芯片制造商铠侠表示，将回购最高2.2万亿日元（约137亿美元）股份，并已为其计划中的美国存托凭证提交登记草案。该帖所附链接卡片还写道，回购是为了抵消此次计划中的美国存托凭证上市可能带来的稀释。</dn:content>
+      <dn:content>Techmeme稍后发帖称：“Filing: NAND maker Kioxia says it plans to buy back up to ~$13.7B of shares to offset possible dilution from its forthcoming American depositary shares listing (Bloomberg)。” 中文意为：文件显示，NAND制造商铠侠称计划回购最高约137亿美元股份，以抵消其即将进行的美国存托凭证上市可能带来的稀释，来源为彭博社。</dn:content>
+      <dn:content>两则原帖都没有写明回购的起止时间、拟发行美国存托凭证的规模，以及登记草案提交给哪一家监管机构。2.2万亿日元和约137亿美元这两个数字均来自这次公开读取的原帖。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128775093526450341</dn:sourceUrl>
+      <dn:publishDate>2026.12.04 16:55</dn:publishDate>
+      <dn:dateGroup>2026-12-04</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
     <item>
       <title>美国政府官员周四与人工智能协议签署方会面</title>
       <link>https://x.com/Reuters/status/2128756225043026093</link>
@@ -382,7 +426,8 @@
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128692359873605757</guid>
       <pubDate>Fri, 04 Dec 2026 03:26:22 +0000</pubDate>
       <category>前沿商业</category>
-      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引《华尔街日报》称，有消息称 OpenAI 在 11 月底的年化营收为 500 亿美元，约与两个月前持平，并比其对该季度的内部展望低 20%。原帖未披露同期利润、付费用户规模和内部展望的具体数字。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme 援引《华尔街日报》称，有消息称 OpenAI 在 11 月底的年化营收为 500 亿美元。</li><li>同一报道称，这一规模约与两个月前持平，并比其对该季度的内部展望低 20%。</li><li>原帖未披露同期利润、付费用户规模和内部展望的具体数字。</li></ul><p>Techmeme 发帖称：“Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter”，并标注来源为 Wall Street Journal。中文意为：有消息称，OpenAI 在 11 月底的年化营收为 500 亿美元，约与两个月前持平，并比其对该季度的内部展望低 20%。</p><p>原帖没有写明 500 亿美元是否包含全部业务线、两个月前的精确对照口径，以及内部展望的具体目标值。以上数字均来自这次公开读取的原帖。</p><p>来源：The Wall Street Journal　<a href="https://x.com/Techmeme/status/2128692359873605757">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128771335329370112/DJyGxlws?format=jpg&amp;name=orig" alt="图：路透社转述《华尔街日报》报道OpenAI收入落后内部目标的配图" /></p><p><strong>摘要</strong>：Techmeme 援引《华尔街日报》称，有消息称 OpenAI 在 11 月底的年化营收为 500 亿美元，约与两个月前持平，并比其对该季度的内部展望低 20%。原帖未披露同期利润、付费用户规模和内部展望的具体数字。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme 援引《华尔街日报》称，有消息称 OpenAI 在 11 月底的年化营收为 500 亿美元。</li><li>同一报道称，这一规模约与两个月前持平，并比其对该季度的内部展望低 20%。</li><li>原帖未披露同期利润、付费用户规模和内部展望的具体数字。</li></ul><p>Techmeme 发帖称：“Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter”，并标注来源为 Wall Street Journal。中文意为：有消息称，OpenAI 在 11 月底的年化营收为 500 亿美元，约与两个月前持平，并比其对该季度的内部展望低 20%。</p><p>原帖没有写明 500 亿美元是否包含全部业务线、两个月前的精确对照口径，以及内部展望的具体目标值。以上数字均来自这次公开读取的原帖。</p><p>来源：The Wall Street Journal　<a href="https://x.com/Techmeme/status/2128692359873605757">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128771335329370112/DJyGxlws?format=jpg&amp;name=orig" caption="图：路透社转述《华尔街日报》报道OpenAI收入落后内部目标的配图" />
       <dn:summary>Techmeme 援引《华尔街日报》称，有消息称 OpenAI 在 11 月底的年化营收为 500 亿美元，约与两个月前持平，并比其对该季度的内部展望低 20%。原帖未披露同期利润、付费用户规模和内部展望的具体数字。</dn:summary>
       <dn:tldr>Techmeme 援引《华尔街日报》称，有消息称 OpenAI 在 11 月底的年化营收为 500 亿美元。</dn:tldr>
       <dn:tldr>同一报道称，这一规模约与两个月前持平，并比其对该季度的内部展望低 20%。</dn:tldr>
@@ -1215,7 +1260,8 @@
       <guid isPermaLink="true">https://x.com/Techmeme/status/2128455736552522198</guid>
       <pubDate>Thu, 03 Dec 2026 11:46:07 +0000</pubDate>
       <category>财经政策</category>
-      <description><![CDATA[<p><strong>摘要</strong>：Techmeme 援引《纽约时报》瑞安·麦卡锡报道称，欧盟委员会发布《数字服务法》初步裁定，警告 Meta 必须整顿 Facebook 和 Instagram 上欺骗性人工智能诈骗广告的防护措施，否则将面临处罚。处罚金额和其他整改期限未披露。</p><p><strong>30 秒速读</strong></p><ul><li>欧盟委员会发布《数字服务法》初步裁定，警告 Meta 整顿相关防护。</li><li>针对的是 Facebook 和 Instagram 上欺骗性人工智能诈骗广告。</li><li>原帖称否则将面临处罚，但处罚金额和整改期限未披露。</li></ul><p>Techmeme 援引瑞安·麦卡锡（@rmac18）在《纽约时报》（New York Times）上的报道写道，欧盟委员会发布了一项《数字服务法》（DSA）初步裁定，警告 Meta 必须整顿 Facebook 和 Instagram 上针对欺骗性人工智能诈骗广告的防护措施，否则将面临处罚。</p><p>原帖没有列出裁定的正式文号、整改时限、处罚上限，也没有说明 Meta 是否已经作出回应，或这些“欺骗性人工智能诈骗广告”具体涵盖哪些形态。</p><p>这是一项初步裁定，不是最终处罚决定。后续要看欧盟是否公布完整决定，以及 Meta 是否按要求调整广告审核措施。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128455736552522198">原文</a></p>]]></description>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128809077350268928/MAY8ifKc?format=jpg&amp;name=orig" alt="图：彭博社同事件报道欧盟就AI广告诈骗调查Meta的配图" /></p><p><strong>摘要</strong>：Techmeme 援引《纽约时报》瑞安·麦卡锡报道称，欧盟委员会发布《数字服务法》初步裁定，警告 Meta 必须整顿 Facebook 和 Instagram 上欺骗性人工智能诈骗广告的防护措施，否则将面临处罚。处罚金额和其他整改期限未披露。</p><p><strong>30 秒速读</strong></p><ul><li>欧盟委员会发布《数字服务法》初步裁定，警告 Meta 整顿相关防护。</li><li>针对的是 Facebook 和 Instagram 上欺骗性人工智能诈骗广告。</li><li>原帖称否则将面临处罚，但处罚金额和整改期限未披露。</li></ul><p>Techmeme 援引瑞安·麦卡锡（@rmac18）在《纽约时报》（New York Times）上的报道写道，欧盟委员会发布了一项《数字服务法》（DSA）初步裁定，警告 Meta 必须整顿 Facebook 和 Instagram 上针对欺骗性人工智能诈骗广告的防护措施，否则将面临处罚。</p><p>原帖没有列出裁定的正式文号、整改时限、处罚上限，也没有说明 Meta 是否已经作出回应，或这些“欺骗性人工智能诈骗广告”具体涵盖哪些形态。</p><p>这是一项初步裁定，不是最终处罚决定。后续要看欧盟是否公布完整决定，以及 Meta 是否按要求调整广告审核措施。</p><p>来源：Techmeme　<a href="https://x.com/Techmeme/status/2128455736552522198">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128809077350268928/MAY8ifKc?format=jpg&amp;name=orig" caption="图：彭博社同事件报道欧盟就AI广告诈骗调查Meta的配图" />
       <dn:summary>Techmeme 援引《纽约时报》瑞安·麦卡锡报道称，欧盟委员会发布《数字服务法》初步裁定，警告 Meta 必须整顿 Facebook 和 Instagram 上欺骗性人工智能诈骗广告的防护措施，否则将面临处罚。处罚金额和其他整改期限未披露。</dn:summary>
       <dn:tldr>欧盟委员会发布《数字服务法》初步裁定，警告 Meta 整顿相关防护。</dn:tldr>
       <dn:tldr>针对的是 Facebook 和 Instagram 上欺骗性人工智能诈骗广告。</dn:tldr>
