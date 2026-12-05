@@ -4,9 +4,187 @@
     <title>Daily News 简报</title>
     <link>https://lenrandre.github.io/daily-news-rss/</link>
     <description>按 daily-news-brief 的选题和写作口径，从 feed.xml 的 X 公开帖子中筛选并改写成中文简报。类目：人工智能、前沿科技、前沿商业、财经政策。</description>
-    <lastBuildDate>Fri, 04 Dec 2026 19:58:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:19 +0000</lastBuildDate>
     <language>zh-cn</language>
     
+    <item>
+      <title>金融时报：安全评估称Anthropic与OpenAI模型仍难防权重窃取</title>
+      <link>https://x.com/Techmeme/status/2129001791325090154</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2129001791325090154</guid>
+      <pubDate>Fri, 04 Dec 2026 23:55:56 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引《金融时报》称，安全评估发现Anthropic和OpenAI的模型仍易受民族国家黑客攻击，缺乏足以抵御窃取模型权重的保护。原帖未披露评估机构、评估时间、所涉具体模型，以及“缺乏足够保护”的判定标准。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引《金融时报》称，安全评估发现Anthropic和OpenAI的模型仍易受民族国家黑客攻击。</li><li>同一报道称，这些模型缺乏足以抵御窃取模型权重攻击的保护。</li><li>原帖未披露评估机构、评估时间、所涉具体模型，以及判定标准。</li></ul><p>Techmeme发帖称：“Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)。” 中文意为：安全评估发现，Anthropic和OpenAI的模型仍易受民族国家黑客攻击，缺乏足以抵御窃取权重攻击的保护，来源为《金融时报》。</p><p>原帖没有写明是哪些机构做了这些安全评估、评估在何时进行、覆盖了哪些具体模型，也没有写明“缺乏足够保护”所依据的测试方法和通过标准。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme、Financial Times　<a href="https://x.com/Techmeme/status/2129001791325090154">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引《金融时报》称，安全评估发现Anthropic和OpenAI的模型仍易受民族国家黑客攻击，缺乏足以抵御窃取模型权重的保护。原帖未披露评估机构、评估时间、所涉具体模型，以及“缺乏足够保护”的判定标准。</dn:summary>
+      <dn:tldr>Techmeme援引《金融时报》称，安全评估发现Anthropic和OpenAI的模型仍易受民族国家黑客攻击。</dn:tldr>
+      <dn:tldr>同一报道称，这些模型缺乏足以抵御窃取模型权重攻击的保护。</dn:tldr>
+      <dn:tldr>原帖未披露评估机构、评估时间、所涉具体模型，以及判定标准。</dn:tldr>
+      <dn:content>Techmeme发帖称：“Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)。” 中文意为：安全评估发现，Anthropic和OpenAI的模型仍易受民族国家黑客攻击，缺乏足以抵御窃取权重攻击的保护，来源为《金融时报》。</dn:content>
+      <dn:content>原帖没有写明是哪些机构做了这些安全评估、评估在何时进行、覆盖了哪些具体模型，也没有写明“缺乏足够保护”所依据的测试方法和通过标准。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>AI 安全</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme、Financial Times</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2129001791325090154</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 07:55</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>消息称三星接近以约150亿美元收购数据中心冷却公司Modexus</title>
+      <link>https://x.com/business/status/2128995329454334260</link>
+      <guid isPermaLink="true">https://x.com/business/status/2128995329454334260</guid>
+      <pubDate>Fri, 04 Dec 2026 23:30:16 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128995331366965248/LibQfsw5?format=jpg&amp;name=orig" alt="图：彭博社原帖链接卡片预览图" /></p><p><strong>摘要</strong>：彭博社援引知情人士称，三星正就以约150亿美元收购冷却系统制造商Modexus进行深入谈判，若完成将成为韩国企业规模最大的海外收购。Techmeme援引同一报道称，Modexus是美国数据中心冷却系统制造商，上个月刚由Modine更名。原帖未披露谈判是否已签署协议、交易完成时间，以及融资安排。</p><p><strong>30 秒速读</strong></p><ul><li>彭博社援引知情人士称，三星正就以约150亿美元收购冷却系统制造商Modexus进行深入谈判。</li><li>同一报道称，若完成，这将是韩国企业规模最大的海外收购。</li><li>Techmeme称Modexus是美国数据中心冷却系统制造商，上个月由Modine更名；原帖未披露协议签署情况和完成时间。</li></ul><p>彭博社发帖称：“Samsung is in advanced talks to acquire cooling-systems maker Modexus for approximately $15 billion, according to people familiar with the matter, in what would be the biggest overseas takeover by a South Korean company。” 中文意为：知情人士表示，三星正就以约150亿美元收购冷却系统制造商Modexus进行深入谈判，若完成将成为韩国企业规模最大的海外收购。</p><p>Techmeme发帖称：“Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)。” 中文意为：消息人士称，三星正就以约150亿美元收购Modexus进行深入谈判；该公司是美国数据中心冷却系统制造商，上个月刚由Modine更名，来源为彭博社。</p><p>两则原帖都没有写明双方是否已签署协议、交易预计何时完成，也没有写明这约150亿美元对价的支付方式和融资安排。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Bloomberg、Techmeme　<a href="https://x.com/business/status/2128995329454334260">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128995331366965248/LibQfsw5?format=jpg&amp;name=orig" caption="图：彭博社原帖链接卡片预览图" />
+      <dn:summary>彭博社援引知情人士称，三星正就以约150亿美元收购冷却系统制造商Modexus进行深入谈判，若完成将成为韩国企业规模最大的海外收购。Techmeme援引同一报道称，Modexus是美国数据中心冷却系统制造商，上个月刚由Modine更名。原帖未披露谈判是否已签署协议、交易完成时间，以及融资安排。</dn:summary>
+      <dn:tldr>彭博社援引知情人士称，三星正就以约150亿美元收购冷却系统制造商Modexus进行深入谈判。</dn:tldr>
+      <dn:tldr>同一报道称，若完成，这将是韩国企业规模最大的海外收购。</dn:tldr>
+      <dn:tldr>Techmeme称Modexus是美国数据中心冷却系统制造商，上个月由Modine更名；原帖未披露协议签署情况和完成时间。</dn:tldr>
+      <dn:content>彭博社发帖称：“Samsung is in advanced talks to acquire cooling-systems maker Modexus for approximately $15 billion, according to people familiar with the matter, in what would be the biggest overseas takeover by a South Korean company。” 中文意为：知情人士表示，三星正就以约150亿美元收购冷却系统制造商Modexus进行深入谈判，若完成将成为韩国企业规模最大的海外收购。</dn:content>
+      <dn:content>Techmeme发帖称：“Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)。” 中文意为：消息人士称，三星正就以约150亿美元收购Modexus进行深入谈判；该公司是美国数据中心冷却系统制造商，上个月刚由Modine更名，来源为彭博社。</dn:content>
+      <dn:content>两则原帖都没有写明双方是否已签署协议、交易预计何时完成，也没有写明这约150亿美元对价的支付方式和融资安排。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>融资并购</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Bloomberg、Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/business/status/2128995329454334260</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 07:30</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>台积电再向美国加码1000亿美元，累计投资升至3650亿美元</title>
+      <link>https://x.com/Reuters/status/2128995265545966028</link>
+      <guid isPermaLink="true">https://x.com/Reuters/status/2128995265545966028</guid>
+      <pubDate>Fri, 04 Dec 2026 23:30:00 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/amplify_video_thumb/2128984368832184320/img/LVdcFu-o9XNjubl8.jpg" alt="图：路透社原帖所附视频预览图" /></p><p><strong>摘要</strong>：路透社称，特朗普出席台积电亚利桑那州芯片生产园区第五期开工仪式；首席执行官魏哲家宣布再投资1000亿美元，使台积电在美国的总投资达到3650亿美元。彭博社称，该工厂将增加公司在美国生产人工智能芯片的产能。原帖未披露第五期的工艺节点、产能规模和投资到位时间。</p><p><strong>30 秒速读</strong></p><ul><li>路透社称，特朗普出席台积电亚利桑那州园区第五期开工仪式，首席执行官魏哲家宣布再投资1000亿美元。</li><li>同一报道称，此举使台积电在美国的总投资达到3650亿美元。</li><li>彭博社称该工厂将增加其在美国生产人工智能芯片的产能；原帖未披露工艺节点、产能和投资到位时间。</li></ul><p>路透社发帖称：“President Trump marked the groundbreaking of the fifth phase of TSMC&#x27;s sprawling chip production Arizona campus, as CEO C.C. Wei announced the chipmaker will invest an additional $100 billion, taking TSMC&#x27;s total investment in the US to $365 billion。” 中文意为：特朗普出席台积电亚利桑那州大型芯片生产园区第五期开工仪式，首席执行官魏哲家宣布该公司将再投资1000亿美元，使台积电在美国的总投资达到3650亿美元。</p><p>彭博社发帖称：“TSMC is boosting its US investment pledge to $365 billion, President Trump said at a groundbreaking ceremony for a new chipmaking plant in Arizona that would increase the company’s capacity for making AI chips in the US。” 中文意为：特朗普在亚利桑那州一座新芯片厂的开工仪式上表示，台积电将对美投资承诺提高至3650亿美元，该工厂将增加公司在美国生产人工智能芯片的产能。TechCrunch和Techmeme亦报道了再投资1000亿美元、园区第五期开工，以及该园区于2024年开始生产芯片等表述。</p><p>各原帖都没有写明第五期将采用的工艺节点、设计产能，也没有写明这1000亿美元的到位时间和分年安排。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Reuters、Bloomberg、TechCrunch、Techmeme　<a href="https://x.com/Reuters/status/2128995265545966028">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/amplify_video_thumb/2128984368832184320/img/LVdcFu-o9XNjubl8.jpg" caption="图：路透社原帖所附视频预览图" />
+      <dn:summary>路透社称，特朗普出席台积电亚利桑那州芯片生产园区第五期开工仪式；首席执行官魏哲家宣布再投资1000亿美元，使台积电在美国的总投资达到3650亿美元。彭博社称，该工厂将增加公司在美国生产人工智能芯片的产能。原帖未披露第五期的工艺节点、产能规模和投资到位时间。</dn:summary>
+      <dn:tldr>路透社称，特朗普出席台积电亚利桑那州园区第五期开工仪式，首席执行官魏哲家宣布再投资1000亿美元。</dn:tldr>
+      <dn:tldr>同一报道称，此举使台积电在美国的总投资达到3650亿美元。</dn:tldr>
+      <dn:tldr>彭博社称该工厂将增加其在美国生产人工智能芯片的产能；原帖未披露工艺节点、产能和投资到位时间。</dn:tldr>
+      <dn:content>路透社发帖称：“President Trump marked the groundbreaking of the fifth phase of TSMC's sprawling chip production Arizona campus, as CEO C.C. Wei announced the chipmaker will invest an additional $100 billion, taking TSMC's total investment in the US to $365 billion。” 中文意为：特朗普出席台积电亚利桑那州大型芯片生产园区第五期开工仪式，首席执行官魏哲家宣布该公司将再投资1000亿美元，使台积电在美国的总投资达到3650亿美元。</dn:content>
+      <dn:content>彭博社发帖称：“TSMC is boosting its US investment pledge to $365 billion, President Trump said at a groundbreaking ceremony for a new chipmaking plant in Arizona that would increase the company’s capacity for making AI chips in the US。” 中文意为：特朗普在亚利桑那州一座新芯片厂的开工仪式上表示，台积电将对美投资承诺提高至3650亿美元，该工厂将增加公司在美国生产人工智能芯片的产能。TechCrunch和Techmeme亦报道了再投资1000亿美元、园区第五期开工，以及该园区于2024年开始生产芯片等表述。</dn:content>
+      <dn:content>各原帖都没有写明第五期将采用的工艺节点、设计产能，也没有写明这1000亿美元的到位时间和分年安排。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>半导体制造</dn:tags>
+      <dn:importance>重磅头条</dn:importance>
+      <dn:source>Reuters、Bloomberg、TechCrunch、Techmeme</dn:source>
+      <dn:sourceUrl>https://x.com/Reuters/status/2128995265545966028</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 07:30</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>黄仁勋将于12月10日闭门听证，消息称Q级许可已收回</title>
+      <link>https://x.com/Techmeme/status/2128979135334904152</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128979135334904152</guid>
+      <pubDate>Fri, 04 Dec 2026 22:25:55 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128987793271451648/cjcm2MqQ?format=jpg&amp;name=orig" alt="图：彭博社报道黄仁勋将向众议院情报委员会作证的原帖预览图" /></p><p><strong>摘要</strong>：Techmeme援引CNBC称，美国众议院情报委员会表示，黄仁勋将于12月10日出席闭门听证。彭博社称，该委员会主席表示黄仁勋已同意作证。另一则Techmeme援引CBS News称，能源部国家核安全局在黄仁勋辞去首席执行官后不久收回了其Q级许可。这与上一轮“2019年起持有能源部Q级许可”的报道相比，补充了许可已被收回的新进展。原帖未披露听证议题、辞职时间，以及收回许可的书面理由。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引CNBC称，美国众议院情报委员会表示黄仁勋将于12月10日出席闭门听证。</li><li>彭博社称，该委员会主席表示黄仁勋已同意作证。</li><li>Techmeme援引CBS News称，能源部国家核安全局在其辞去首席执行官后不久收回了Q级许可；原帖未披露听证议题和收回理由。</li></ul><p>Techmeme发帖称：“The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)。” 中文意为：美国众议院情报委员会表示，黄仁勋将于12月10日出席一场闭门听证，来源为CNBC。彭博社发帖称，该委员会主席表示，英伟达首席执行官黄仁勋已同意在众议院情报委员会作证。</p><p>Techmeme另发帖称：“Sources: Jensen Huang&#x27;s Q-level clearance was rescinded by the Energy Department&#x27;s National Nuclear Security Agency shortly after he resigned as CEO (@jenniferjjacobs / CBS News)。” 中文意为：消息人士称，能源部国家核安全局在黄仁勋辞去首席执行官后不久收回了其Q级许可，来源为CBS News的Jennifer Jacobs。彭博社另援引一名资深议员星期五的话说，黄仁勋曾持有的高级别安全许可已于11月结束，该身份本来要求他向美国政府披露与Alice Huang的密切关系。</p><p>各原帖都没有写明12月10日闭门听证将询问哪些议题，也没有写明黄仁勋辞去首席执行官的具体时间，以及国家核安全局收回Q级许可的书面理由。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme、CNBC、Bloomberg、CBS News　<a href="https://x.com/Techmeme/status/2128979135334904152">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128987793271451648/cjcm2MqQ?format=jpg&amp;name=orig" caption="图：彭博社报道黄仁勋将向众议院情报委员会作证的原帖预览图" />
+      <dn:summary>Techmeme援引CNBC称，美国众议院情报委员会表示，黄仁勋将于12月10日出席闭门听证。彭博社称，该委员会主席表示黄仁勋已同意作证。另一则Techmeme援引CBS News称，能源部国家核安全局在黄仁勋辞去首席执行官后不久收回了其Q级许可。这与上一轮“2019年起持有能源部Q级许可”的报道相比，补充了许可已被收回的新进展。原帖未披露听证议题、辞职时间，以及收回许可的书面理由。</dn:summary>
+      <dn:tldr>Techmeme援引CNBC称，美国众议院情报委员会表示黄仁勋将于12月10日出席闭门听证。</dn:tldr>
+      <dn:tldr>彭博社称，该委员会主席表示黄仁勋已同意作证。</dn:tldr>
+      <dn:tldr>Techmeme援引CBS News称，能源部国家核安全局在其辞去首席执行官后不久收回了Q级许可；原帖未披露听证议题和收回理由。</dn:tldr>
+      <dn:content>Techmeme发帖称：“The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)。” 中文意为：美国众议院情报委员会表示，黄仁勋将于12月10日出席一场闭门听证，来源为CNBC。彭博社发帖称，该委员会主席表示，英伟达首席执行官黄仁勋已同意在众议院情报委员会作证。</dn:content>
+      <dn:content>Techmeme另发帖称：“Sources: Jensen Huang's Q-level clearance was rescinded by the Energy Department's National Nuclear Security Agency shortly after he resigned as CEO (@jenniferjjacobs / CBS News)。” 中文意为：消息人士称，能源部国家核安全局在黄仁勋辞去首席执行官后不久收回了其Q级许可，来源为CBS News的Jennifer Jacobs。彭博社另援引一名资深议员星期五的话说，黄仁勋曾持有的高级别安全许可已于11月结束，该身份本来要求他向美国政府披露与Alice Huang的密切关系。</dn:content>
+      <dn:content>各原帖都没有写明12月10日闭门听证将询问哪些议题，也没有写明黄仁勋辞去首席执行官的具体时间，以及国家核安全局收回Q级许可的书面理由。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme、CNBC、Bloomberg、CBS News</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128979135334904152</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 06:25</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>英伟达推迟提交10-Q并称内控存在重大缺陷，股价收跌7.8%</title>
+      <link>https://x.com/Techmeme/status/2128974583449764262</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128974583449764262</guid>
+      <pubDate>Fri, 04 Dec 2026 22:07:49 +0000</pubDate>
+      <category>财经政策</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128997840823140352/DBMNzcRi?format=jpg&amp;name=orig" alt="图：彭博社报道英伟达推迟向美国证券交易委员会提交季报的原帖预览图" /></p><p><strong>摘要</strong>：Techmeme援引CNBC称，英伟达表示无法赶上10-Q提交期限，已向美国证券交易委员会申请延期，董事会正在调查黄仁勋与员工的关系，英伟达股价收跌7.8%。同一聚合还援引《华尔街日报》称，公司在识别出财务报告内部控制的“重大缺陷”后未提交10-Q，并正在调查Ajay Puri的关系。相比上一轮“消息称英伟达或推迟季度财报”的转述，本轮出现了公司无法按期提交、申请延期和内控重大缺陷等更具体表述。原帖未披露延期时长、重大缺陷的具体内容和调查范围。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引CNBC称，英伟达表示无法赶上10-Q提交期限，已向美国证券交易委员会申请延期，股价收跌7.8%。</li><li>同一聚合援引《华尔街日报》称，公司在识别出财务报告内部控制“重大缺陷”后未提交10-Q，并正在调查Ajay Puri的关系。</li><li>彭博社称董事会独立调查的对象包括首席执行官黄仁勋和前销售负责人Jay Puri；原帖未披露延期时长和缺陷的具体内容。</li></ul><p>Techmeme发帖称：“Nvidia says it can&#x27;t meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang&#x27;s relationships with staffers; NVDA closed down 7.8% (@jordannovet / CNBC)。” 中文意为：英伟达表示无法赶上10-Q提交期限，已向美国证券交易委员会申请延期，同时董事会正在调查黄仁勋与员工的关系；英伟达股价收跌7.8%，来源为CNBC的Jordan Novet。</p><p>Techmeme另援引《华尔街日报》称：“Nvidia didn&#x27;t file 10-Q after identifying &quot;material weaknesses in its internal control over financial reporting&quot;; it is investigating Ajay Puri&#x27;s relationship (@anissagardizy8 / Wall Street Journal)。” 中文意为：英伟达在识别出财务报告内部控制的“重大缺陷”后未提交10-Q，并正在调查Ajay Puri的关系。Semafor的转述则称，英伟达内部对10-Q所用措辞以及黄仁勋周四证词的分歧，促成了推迟提交的决定。</p><p>彭博社发帖称，英伟达披露，首席执行官黄仁勋和前销售负责人Jay Puri都是一项独立调查的对象，该调查于上个月在黄仁勋承认与一名涉嫌中国间谍有染后开始。原帖没有写明向美国证券交易委员会申请的延期有多长、内部控制“重大缺陷”具体指向哪些流程，也没有写明对黄仁勋和Puri的调查范围与时间表。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme、CNBC、Wall Street Journal、Semafor、Bloomberg　<a href="https://x.com/Techmeme/status/2128974583449764262">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128997840823140352/DBMNzcRi?format=jpg&amp;name=orig" caption="图：彭博社报道英伟达推迟向美国证券交易委员会提交季报的原帖预览图" />
+      <dn:summary>Techmeme援引CNBC称，英伟达表示无法赶上10-Q提交期限，已向美国证券交易委员会申请延期，董事会正在调查黄仁勋与员工的关系，英伟达股价收跌7.8%。同一聚合还援引《华尔街日报》称，公司在识别出财务报告内部控制的“重大缺陷”后未提交10-Q，并正在调查Ajay Puri的关系。相比上一轮“消息称英伟达或推迟季度财报”的转述，本轮出现了公司无法按期提交、申请延期和内控重大缺陷等更具体表述。原帖未披露延期时长、重大缺陷的具体内容和调查范围。</dn:summary>
+      <dn:tldr>Techmeme援引CNBC称，英伟达表示无法赶上10-Q提交期限，已向美国证券交易委员会申请延期，股价收跌7.8%。</dn:tldr>
+      <dn:tldr>同一聚合援引《华尔街日报》称，公司在识别出财务报告内部控制“重大缺陷”后未提交10-Q，并正在调查Ajay Puri的关系。</dn:tldr>
+      <dn:tldr>彭博社称董事会独立调查的对象包括首席执行官黄仁勋和前销售负责人Jay Puri；原帖未披露延期时长和缺陷的具体内容。</dn:tldr>
+      <dn:content>Techmeme发帖称：“Nvidia says it can't meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang's relationships with staffers; NVDA closed down 7.8% (@jordannovet / CNBC)。” 中文意为：英伟达表示无法赶上10-Q提交期限，已向美国证券交易委员会申请延期，同时董事会正在调查黄仁勋与员工的关系；英伟达股价收跌7.8%，来源为CNBC的Jordan Novet。</dn:content>
+      <dn:content>Techmeme另援引《华尔街日报》称：“Nvidia didn't file 10-Q after identifying "material weaknesses in its internal control over financial reporting"; it is investigating Ajay Puri's relationship (@anissagardizy8 / Wall Street Journal)。” 中文意为：英伟达在识别出财务报告内部控制的“重大缺陷”后未提交10-Q，并正在调查Ajay Puri的关系。Semafor的转述则称，英伟达内部对10-Q所用措辞以及黄仁勋周四证词的分歧，促成了推迟提交的决定。</dn:content>
+      <dn:content>彭博社发帖称，英伟达披露，首席执行官黄仁勋和前销售负责人Jay Puri都是一项独立调查的对象，该调查于上个月在黄仁勋承认与一名涉嫌中国间谍有染后开始。原帖没有写明向美国证券交易委员会申请的延期有多长、内部控制“重大缺陷”具体指向哪些流程，也没有写明对黄仁勋和Puri的调查范围与时间表。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>监管与合规</dn:tags>
+      <dn:importance>重磅快讯</dn:importance>
+      <dn:source>Techmeme、CNBC、Wall Street Journal、Semafor、Bloomberg</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128974583449764262</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 06:07</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>cyan</dn:theme>
+    </item>
+    <item>
+      <title>YouTube停止向人工智能生成音乐支付订阅分成</title>
+      <link>https://x.com/Techmeme/status/2128969104312963231</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128969104312963231</guid>
+      <pubDate>Fri, 04 Dec 2026 21:46:03 +0000</pubDate>
+      <category>前沿商业</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引《金融时报》称，YouTube切断了人工智能生成音乐的订阅分成，并表示已出现大量“低投入音乐”，正在把钱从人类艺术家那边抽走。原帖未披露新规生效时间、判定人工智能生成音乐的标准，以及受影响的作品数量和金额。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引《金融时报》称，YouTube切断了人工智能生成音乐的订阅分成。</li><li>同一报道称，YouTube表示已出现大量“低投入音乐”，正在把钱从人类艺术家那边抽走。</li><li>原帖未披露新规生效时间、判定标准，以及受影响的作品数量和金额。</li></ul><p>Techmeme发帖称：“YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of &quot;low-effort music&quot; that is pulling &quot;money away from human artists&quot; (@annaknicolaou / Financial Times)。” 中文意为：YouTube切断了人工智能生成音乐的订阅分成，并称已出现大量“低投入音乐”，正在把钱从人类艺术家那边抽走，来源为《金融时报》的Anna Nicolaou。</p><p>原帖没有写明这项调整何时生效、YouTube如何判定一首作品属于人工智能生成音乐，也没有写明受影响的曲目数量或被切断的分成金额。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme、Financial Times　<a href="https://x.com/Techmeme/status/2128969104312963231">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引《金融时报》称，YouTube切断了人工智能生成音乐的订阅分成，并表示已出现大量“低投入音乐”，正在把钱从人类艺术家那边抽走。原帖未披露新规生效时间、判定人工智能生成音乐的标准，以及受影响的作品数量和金额。</dn:summary>
+      <dn:tldr>Techmeme援引《金融时报》称，YouTube切断了人工智能生成音乐的订阅分成。</dn:tldr>
+      <dn:tldr>同一报道称，YouTube表示已出现大量“低投入音乐”，正在把钱从人类艺术家那边抽走。</dn:tldr>
+      <dn:tldr>原帖未披露新规生效时间、判定标准，以及受影响的作品数量和金额。</dn:tldr>
+      <dn:content>Techmeme发帖称：“YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of "low-effort music" that is pulling "money away from human artists" (@annaknicolaou / Financial Times)。” 中文意为：YouTube切断了人工智能生成音乐的订阅分成，并称已出现大量“低投入音乐”，正在把钱从人类艺术家那边抽走，来源为《金融时报》的Anna Nicolaou。</dn:content>
+      <dn:content>原帖没有写明这项调整何时生效、YouTube如何判定一首作品属于人工智能生成音乐，也没有写明受影响的曲目数量或被切断的分成金额。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>新业态</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme、Financial Times</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128969104312963231</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 05:46</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>amber</dn:theme>
+    </item>
+    <item>
+      <title>消息称中国关联黑客使用AI工具入侵美中情局与联邦调查局</title>
+      <link>https://x.com/Techmeme/status/2128950226702811261</link>
+      <guid isPermaLink="true">https://x.com/Techmeme/status/2128950226702811261</guid>
+      <pubDate>Fri, 04 Dec 2026 20:31:02 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><strong>摘要</strong>：Techmeme援引《纽约时报》称，消息人士表示，使用人工智能工具、与中国有关联的黑客，最有可能对包括中央情报局和联邦调查局在内的若干政府系统近期遭入侵负责。原帖未披露入侵时间、被访问的系统范围、所使用的人工智能工具，以及美方的应对措施。</p><p><strong>30 秒速读</strong></p><ul><li>Techmeme援引《纽约时报》称，消息人士认为，使用人工智能工具、与中国有关联的黑客最有可能对此负责。</li><li>同一报道称，近期遭入侵的政府系统包括中央情报局和联邦调查局。</li><li>原帖未披露入侵时间、被访问的系统范围、所使用的工具，以及美方的应对措施。</li></ul><p>Techmeme发帖称：“Sources: China-affiliated hackers using AI tools are most likely responsible for several recent hacks of government systems, including at the CIA and the FBI (New York Times)。” 中文意为：消息人士称，使用人工智能工具、与中国有关联的黑客，最有可能对包括中央情报局和联邦调查局在内的若干政府系统近期遭入侵负责，来源为《纽约时报》。</p><p>原帖没有写明这些入侵发生在什么时间、攻击进入了哪些具体系统、使用了哪些人工智能工具，也没有写明美国政府是否已公开归因或采取了哪些应对措施。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：Techmeme、New York Times　<a href="https://x.com/Techmeme/status/2128950226702811261">原文</a></p>]]></description>
+      <dn:summary>Techmeme援引《纽约时报》称，消息人士表示，使用人工智能工具、与中国有关联的黑客，最有可能对包括中央情报局和联邦调查局在内的若干政府系统近期遭入侵负责。原帖未披露入侵时间、被访问的系统范围、所使用的人工智能工具，以及美方的应对措施。</dn:summary>
+      <dn:tldr>Techmeme援引《纽约时报》称，消息人士认为，使用人工智能工具、与中国有关联的黑客最有可能对此负责。</dn:tldr>
+      <dn:tldr>同一报道称，近期遭入侵的政府系统包括中央情报局和联邦调查局。</dn:tldr>
+      <dn:tldr>原帖未披露入侵时间、被访问的系统范围、所使用的工具，以及美方的应对措施。</dn:tldr>
+      <dn:content>Techmeme发帖称：“Sources: China-affiliated hackers using AI tools are most likely responsible for several recent hacks of government systems, including at the CIA and the FBI (New York Times)。” 中文意为：消息人士称，使用人工智能工具、与中国有关联的黑客，最有可能对包括中央情报局和联邦调查局在内的若干政府系统近期遭入侵负责，来源为《纽约时报》。</dn:content>
+      <dn:content>原帖没有写明这些入侵发生在什么时间、攻击进入了哪些具体系统、使用了哪些人工智能工具，也没有写明美国政府是否已公开归因或采取了哪些应对措施。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>AI 安全</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>Techmeme、New York Times</dn:source>
+      <dn:sourceUrl>https://x.com/Techmeme/status/2128950226702811261</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 04:31</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
+    <item>
+      <title>亚马逊用英伟达GPU预训练开源权重模型Ergo，Trainium优先用于提效</title>
+      <link>https://x.com/theinformation/status/2128949995361493013</link>
+      <guid isPermaLink="true">https://x.com/theinformation/status/2128949995361493013</guid>
+      <pubDate>Fri, 04 Dec 2026 20:30:07 +0000</pubDate>
+      <category>人工智能</category>
+      <description><![CDATA[<p><img src="https://pbs.twimg.com/news_img/2128949999610265600/iRfEqx8w?format=jpg&amp;name=orig" alt="图：《The Information》报道亚马逊Ergo模型的原帖预览图" /></p><p><strong>摘要</strong>：《The Information》称，亚马逊使用英伟达GPU预训练了新的开源权重人工智能模型Ergo；亚马逊云科技首席技术官Matt Wood表示，公司的Trainium芯片供应固定，并优先用这些芯片让模型更高效地运行。另一则帖文称，随着软件改进且英伟达GPU相对稀缺，亚马逊的Trainium芯片正在获得开发者采用。原帖未披露Ergo的参数规模、预训练所用GPU数量，以及Trainium的供应量。</p><p><strong>30 秒速读</strong></p><ul><li>《The Information》称，亚马逊使用英伟达GPU预训练了新的开源权重人工智能模型Ergo。</li><li>亚马逊云科技首席技术官Matt Wood表示，Trainium芯片供应固定，并优先用于让模型更高效运行。</li><li>另一则帖文称Trainium正在获得开发者采用；原帖未披露Ergo的参数规模和所用芯片数量。</li></ul><p>《The Information》发帖称：“Amazon used Nvidia GPUs to pretrain Ergo, its new open-weight AI model. AWS CTO Matt Wood said Amazon had a fixed supply of Trainium chips and prioritized using them to make the model run more efficiently。” 中文意为：亚马逊使用英伟达GPU预训练了新的开源权重人工智能模型Ergo；亚马逊云科技首席技术官Matt Wood表示，公司的Trainium芯片供应是固定的，并优先用这些芯片让模型更高效地运行。</p><p>同一账号另发帖称：“Amazon’s Trainium AI chips are gaining traction with developers as the company improves its software and Nvidia GPUs remain relatively scarce. Its latest chip system is designed to make AI applications run faster, a key advantage as Amazon tries to catch up with Google。” 中文意为：随着公司改进软件且英伟达GPU相对稀缺，亚马逊的Trainium人工智能芯片正在获得开发者采用；其最新芯片系统旨在让人工智能应用运行更快，这是亚马逊试图追赶谷歌的一项关键优势。</p><p>两则原帖都没有写明Ergo的参数规模、预训练使用了多少英伟达GPU，也没有写明Trainium的具体供应量和“更高效运行”的量化结果。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</p><p>来源：The Information　<a href="https://x.com/theinformation/status/2128949995361493013">原文</a></p>]]></description>
+      <dn:image url="https://pbs.twimg.com/news_img/2128949999610265600/iRfEqx8w?format=jpg&amp;name=orig" caption="图：《The Information》报道亚马逊Ergo模型的原帖预览图" />
+      <dn:summary>《The Information》称，亚马逊使用英伟达GPU预训练了新的开源权重人工智能模型Ergo；亚马逊云科技首席技术官Matt Wood表示，公司的Trainium芯片供应固定，并优先用这些芯片让模型更高效地运行。另一则帖文称，随着软件改进且英伟达GPU相对稀缺，亚马逊的Trainium芯片正在获得开发者采用。原帖未披露Ergo的参数规模、预训练所用GPU数量，以及Trainium的供应量。</dn:summary>
+      <dn:tldr>《The Information》称，亚马逊使用英伟达GPU预训练了新的开源权重人工智能模型Ergo。</dn:tldr>
+      <dn:tldr>亚马逊云科技首席技术官Matt Wood表示，Trainium芯片供应固定，并优先用于让模型更高效运行。</dn:tldr>
+      <dn:tldr>另一则帖文称Trainium正在获得开发者采用；原帖未披露Ergo的参数规模和所用芯片数量。</dn:tldr>
+      <dn:content>《The Information》发帖称：“Amazon used Nvidia GPUs to pretrain Ergo, its new open-weight AI model. AWS CTO Matt Wood said Amazon had a fixed supply of Trainium chips and prioritized using them to make the model run more efficiently。” 中文意为：亚马逊使用英伟达GPU预训练了新的开源权重人工智能模型Ergo；亚马逊云科技首席技术官Matt Wood表示，公司的Trainium芯片供应是固定的，并优先用这些芯片让模型更高效地运行。</dn:content>
+      <dn:content>同一账号另发帖称：“Amazon’s Trainium AI chips are gaining traction with developers as the company improves its software and Nvidia GPUs remain relatively scarce. Its latest chip system is designed to make AI applications run faster, a key advantage as Amazon tries to catch up with Google。” 中文意为：随着公司改进软件且英伟达GPU相对稀缺，亚马逊的Trainium人工智能芯片正在获得开发者采用；其最新芯片系统旨在让人工智能应用运行更快，这是亚马逊试图追赶谷歌的一项关键优势。</dn:content>
+      <dn:content>两则原帖都没有写明Ergo的参数规模、预训练使用了多少英伟达GPU，也没有写明Trainium的具体供应量和“更高效运行”的量化结果。以上表述均来自这次公开读取的原帖，未披露的内容不予补全。</dn:content>
+      <dn:tags>芯片算力</dn:tags>
+      <dn:importance>行业风向</dn:importance>
+      <dn:source>The Information</dn:source>
+      <dn:sourceUrl>https://x.com/theinformation/status/2128949995361493013</dn:sourceUrl>
+      <dn:publishDate>2026.12.05 04:30</dn:publishDate>
+      <dn:dateGroup>2026-12-05</dn:dateGroup>
+      <dn:theme>blue</dn:theme>
+    </item>
     <item>
       <title>OpenAI内部备忘录：IPO前将北极星指标改为时间折现收入</title>
       <link>https://x.com/Techmeme/status/2128936500041830591</link>
